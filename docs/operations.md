@@ -4,9 +4,7 @@
 
 Requires Python 3.10+ and internet access to GitHub and Reddit public RSS.
 
-    python scripts/update_research.py
-    python scripts/collect_reddit.py
-    python -m unittest discover -s tests -v
+    python scripts/run_research.py
 
 The GitHub updater downloads the latest configured repository metadata, pins the All-in-One provider repository to a commit SHA, fetches its manifest and listed provider files as text, computes hashes, and regenerates:
 - latest/sources.json
@@ -53,7 +51,6 @@ The static CI workflow separately runs unit tests on code changes.
     git clone https://github.com/Reyatsu99/nuvio-provider-security-audit.git
     cd nuvio-provider-security-audit
     python -m unittest discover -s tests -v
-    python scripts/update_research.py
-    python scripts/collect_reddit.py
+    python scripts/run_research.py
 
-The project has no third-party Python package dependencies. Git and Python 3.10+ are sufficient for local static research.
+The project has no third-party Python package dependencies. Git and Python 3.10+ are sufficient for local static research. On Windows, use py -3 scripts/run_research.py; on Linux/macOS, use python3 scripts/run_research.py. A Makefile is also provided for Linux/macOS.
