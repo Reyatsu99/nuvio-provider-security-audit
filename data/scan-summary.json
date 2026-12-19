@@ -183,5 +183,7 @@
     "Literal URL extraction does not resolve DNS or test endpoints.",
     "No provider code was executed.",
     "No behavioural verdict is inferred from obfuscation, crypto, or API use alone."
-  ]
+  ],
+  "interpretation_note": "First-pass regex counts are indicators only. Manual spot checks found likely false positives: eval(function...) markers in AnimeKai/AnimePahe/Anime-Sama are strings handled by unpackers, and an innerHTML assignment pattern in HDHub4U appears inside a regex used to parse scraped page text. Do not treat these as executable eval or DOM injection without tracing the exact call site.",
+  "next_validation": "The improved scanner and regression tests were committed after this baseline scan. Re-run the scanner against a local checkout of the exact pinned upstream commit to produce a new rule-by-rule report."
 }
