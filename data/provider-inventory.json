@@ -1,33 +1,1939 @@
 {
   "upstream_repository": "https://github.com/NuvioPlugin/All-in-One-Nuvio",
-  "branch_reviewed": "main",
-  "inventory_status": "provisional",
-  "provider_count_reported_in_prior_manifest_review": 66,
-  "note": "Provisional count from prior review, not a refreshed manifest snapshot. Populate exact IDs, paths, and source hashes from a pinned upstream revision before treating this as complete.",
-  "reviewed_in_depth": [
-    "peachify",
-    "vixsrc",
-    "desiflix",
-    "moviebox",
-    "vidsrc",
-    "vidlink"
-  ],
-  "manually_triaged_readable_subset": [
-    "4KHDHub",
-    "Anime-Sama",
-    "AnimeDekho",
-    "AnimePahe",
-    "AnimeSalt",
-    "AniZone",
-    "FibWatch",
-    "HDHub4U",
-    "Mapple",
-    "MovieBox",
-    "MoviesDrive",
-    "MoviesMod",
-    "NetMirror",
-    "Reanime",
-    "UHDMovies"
-  ],
-  "not_fully_reviewed": "Remaining provider files, especially compressed or obfuscated files, require manual behavioural review."
+  "upstream_branch": "main",
+  "upstream_commit": "3f09a6ff4360498895e622877af7a32212f75038",
+  "manifest_blob_sha": "6cd7241cdd8ef6b597e7704f2ee6de4657fc83a1",
+  "manifest_version": "1.0.0",
+  "provider_count": 66,
+  "enabled_count": 66,
+  "source_files_scanned": 66,
+  "duplicate_ids": [],
+  "duplicate_paths": [],
+  "providers": [
+    {
+      "id": "allanime",
+      "name": "AllAnime",
+      "version": "1.0.0",
+      "filename": "providers/allanime.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "ja"
+      ],
+      "source_blob_sha": "525db1280a967f65c6effbb63db1644aad0dbbb1",
+      "source_bytes": 19281,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": true,
+        "base64": false,
+        "generated_identifiers": 789,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "4khdhub",
+      "name": "4KHDHub",
+      "version": "1.0.3",
+      "filename": "providers/4khdhub.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mkv"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "source_blob_sha": "f9b3fd230444743806c86aa9aa5284c746722e9c",
+      "source_bytes": 18427,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": true,
+        "generated_identifiers": 0,
+        "huge_one_line": false
+      }
+    },
+    {
+      "id": "1shows",
+      "name": "1Shows",
+      "version": "1.0.0",
+      "filename": "providers/1shows.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mkv",
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "source_blob_sha": "9f01c530862e808a362866f2030cc47ab70e288f",
+      "source_bytes": 53816,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": true,
+        "base64": false,
+        "generated_identifiers": 2640,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "allwish",
+      "name": "🌟 All-Wish",
+      "version": "1.0.1",
+      "filename": "providers/allwish.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "ja"
+      ],
+      "source_blob_sha": "aac3c86fbb6d10af8ed541e5a4c8c685213e8501",
+      "source_bytes": 28681,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": true,
+        "base64": false,
+        "generated_identifiers": 1279,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "animekai",
+      "name": "AnimeKai",
+      "version": "1.0.0",
+      "filename": "providers/animekai.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "source_blob_sha": "bbc36809cdc88e867270f3cd7cd559868bea34bd",
+      "source_bytes": 24779,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": true,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 1309,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "anizone",
+      "name": "AniZone",
+      "version": "1.0.2",
+      "filename": "providers/anizone.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "ja"
+      ],
+      "source_blob_sha": "4adac706180d16390fab4adf836b33423de98083",
+      "source_bytes": 29139,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 0,
+        "huge_one_line": false
+      }
+    },
+    {
+      "id": "anikototv",
+      "name": "AnikotoTV",
+      "version": "1.0.5",
+      "filename": "providers/anikototv.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "ja"
+      ],
+      "source_blob_sha": "1f5c486dfd436ac8632b23214d6660370fc24434",
+      "source_bytes": 20172,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 945,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "anidb",
+      "name": "AniDB",
+      "version": "1.0.0",
+      "filename": "providers/anidb.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "ja",
+        "ko"
+      ],
+      "source_blob_sha": "e3ce809b7f80caa6dad056af275792bfc2165db8",
+      "source_bytes": 14671,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 740,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "animepahe",
+      "name": "AnimePahe",
+      "version": "1.0.1",
+      "filename": "providers/animepahe.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "ja"
+      ],
+      "source_blob_sha": "374698a4b79ca96ee243c7f6777d9ac39d5de20c",
+      "source_bytes": 22879,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": true,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": true,
+        "generated_identifiers": 0,
+        "huge_one_line": false
+      }
+    },
+    {
+      "id": "animesalt",
+      "name": "AnimeSalt",
+      "version": "1.0.0",
+      "filename": "providers/animesalt.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "hi",
+        "ta",
+        "te",
+        "en",
+        "ja"
+      ],
+      "source_blob_sha": "2e79ac656b63f6ddaa1998c371437f8062e70518",
+      "source_bytes": 24632,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": true,
+        "base64": true,
+        "generated_identifiers": 0,
+        "huge_one_line": false
+      }
+    },
+    {
+      "id": "animedekho",
+      "name": "AnimeDekho",
+      "version": "1.0.0",
+      "filename": "providers/animedekho.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "hi",
+        "en",
+        "ja"
+      ],
+      "source_blob_sha": "af522cdedae6d07707da6c99d67e003b5d47d269",
+      "source_bytes": 25853,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": true,
+        "generated_identifiers": 0,
+        "huge_one_line": false
+      }
+    },
+    {
+      "id": "animetsu",
+      "name": "Animetsu",
+      "version": "1.0.0",
+      "filename": "providers/animetsu.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "ja"
+      ],
+      "source_blob_sha": "14f3854fab676831ed0b1131277416c0c9decea1",
+      "source_bytes": 22545,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 1031,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "animeworld",
+      "name": "🗡️ AnimeWorld",
+      "version": "1.0.0",
+      "filename": "providers/animeworld.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "hi",
+        "en",
+        "ja"
+      ],
+      "source_blob_sha": "56b276e7a700c0400d30fe4e59d66e40c56c90a8",
+      "source_bytes": 11372,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 562,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "anime-sama",
+      "name": "🐍 Anime-Sama",
+      "version": "1.1.27",
+      "filename": "providers/anime-sama.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "mkv"
+      ],
+      "contentLanguage": [
+        "fr"
+      ],
+      "source_blob_sha": "771d287be338a704b826ed93f1c18ea28992da21",
+      "source_bytes": 274214,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": true,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": true,
+        "generated_identifiers": 0,
+        "huge_one_line": false
+      }
+    },
+    {
+      "id": "allmovieland",
+      "name": "AllMovieLand",
+      "version": "1.0.0",
+      "filename": "providers/allmovieland.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ta",
+        "te"
+      ],
+      "source_blob_sha": "2d6079df27229b475797098c09a9f5c6dc4fb2cb",
+      "source_bytes": 14517,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 652,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "animezey",
+      "name": "AnimeZeY",
+      "version": "1.0.0",
+      "filename": "providers/animezey.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "pt"
+      ],
+      "source_blob_sha": "1dab7e5706ac8e580026a80a3e007e3919ec5a71",
+      "source_bytes": 47785,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 2387,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "desiflix",
+      "name": "DesiFlix",
+      "version": "1.0.0",
+      "filename": "providers/desiflix.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "source_blob_sha": "575c9abbe0d9834cf181b1b6b8722eed03f87aa0",
+      "source_bytes": 14501,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 746,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "castle",
+      "name": "🏰 Castle",
+      "version": "2.0.0",
+      "filename": "providers/castle.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "source_blob_sha": "ca94234401d95be8b6a6878c15bcdd966c4bdd14",
+      "source_bytes": 23481,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": true,
+        "generated_identifiers": 1012,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "Cineby",
+      "name": "Cineby",
+      "version": "1.9.2",
+      "filename": "providers/cineby.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "ar",
+        "en"
+      ],
+      "source_blob_sha": "1d4ee611ab10d580dcbbbc1b866b87a1e46b454d",
+      "source_bytes": 19736,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": true,
+        "generated_identifiers": 985,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "cinefreak",
+      "name": "CineFreak",
+      "version": "1.0.0",
+      "filename": "providers/cinefreak.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "source_blob_sha": "d2a3074c9d02a62c5907728cdfcf15c8679d0d87",
+      "source_bytes": 30268,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": true,
+        "generated_identifiers": 1578,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "moonflix",
+      "name": "MoonFlix",
+      "version": "1.0.0",
+      "filename": "providers/moonflix.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "mkv"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "source_blob_sha": "b68f5875e4f11822746516b16c8319f9d2448ed7",
+      "source_bytes": 13234,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 661,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "cinemacity",
+      "name": "CinemaCity",
+      "version": "1.0.0",
+      "filename": "providers/cinemacity.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ar"
+      ],
+      "source_blob_sha": "83bf253fbd3e7d789e403bb084a98c974dde027b",
+      "source_bytes": 49155,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": true,
+        "generated_identifiers": 2431,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "ctgmovies",
+      "name": "CTGMovies",
+      "version": "1.0.0",
+      "filename": "providers/ctgmovies.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "m3u8",
+        "mp4",
+        "mkv"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "source_blob_sha": "2b586b846faf802fab628f984e05fc41b1961313",
+      "source_bytes": 24938,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 1304,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "dahmermovies",
+      "name": "Dahmermovies",
+      "version": "1.0.0",
+      "filename": "providers/dahmermovies.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "source_blob_sha": "c44961df08b82b7a45ef9888f2b58f6fe7c9d774",
+      "source_bytes": 8460,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 382,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "dahmermovies-tv",
+      "name": "Dahmermovies-TV",
+      "version": "1.0.1",
+      "filename": "providers/dahmermovies-4k.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "source_blob_sha": "36eff02ac020ef94c9775a58802cc5039a37e417",
+      "source_bytes": 7831,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 364,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "dooflix",
+      "name": "DooFlix",
+      "version": "1.0.0",
+      "filename": "providers/dooflix.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "es"
+      ],
+      "source_blob_sha": "c9bdb222d26d556a999da369edc7c91799615a04",
+      "source_bytes": 6343,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 273,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "einthusan",
+      "name": "Einthustan",
+      "version": "1.0.0",
+      "filename": "providers/einthusan.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "hi",
+        "ta",
+        "te",
+        "ba"
+      ],
+      "source_blob_sha": "19ef79c231f2dd7b1719166490d7c2dc6294d662",
+      "source_bytes": 18635,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 816,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "fibwatch",
+      "name": "FibWatch",
+      "version": "1.0.0",
+      "filename": "providers/fibwatch.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4",
+        "mkv"
+      ],
+      "contentLanguage": [
+        "hi",
+        "bn",
+        "en"
+      ],
+      "source_blob_sha": "ddb2ef1140911b7ce5db8f130a8359d27f2e6c5f",
+      "source_bytes": 8078,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 0,
+        "huge_one_line": false
+      }
+    },
+    {
+      "id": "goated",
+      "name": "🐐 Goated",
+      "version": "1.0.0",
+      "filename": "providers/goated.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mkv",
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ru",
+        "es"
+      ],
+      "source_blob_sha": "c4f7b12f054b458a57044d63cab23b0f60a5bdb3",
+      "source_bytes": 21628,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 1075,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "gramcinema",
+      "name": "GramCinema",
+      "version": "1.0.0",
+      "filename": "providers/gramcinema.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ta",
+        "ru"
+      ],
+      "source_blob_sha": "70243bfcc00f454e94b724dc67245900175db4bd",
+      "source_bytes": 17002,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 825,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "hdghartv",
+      "name": "HDGharTV",
+      "version": "1.0.0",
+      "filename": "providers/hdghartv.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "source_blob_sha": "894f178c72e4e48362736fa09b12247e308a4ceb",
+      "source_bytes": 10347,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 527,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "hdhub4u",
+      "name": "HDHub4u",
+      "version": "1.1.1",
+      "filename": "providers/hdhub4u.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "hin"
+      ],
+      "source_blob_sha": "461e5963669dc03d5140a0d7b60636d45a24fb45",
+      "source_bytes": 35551,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": true,
+        "crypto": true,
+        "base64": true,
+        "generated_identifiers": 0,
+        "huge_one_line": false
+      }
+    },
+    {
+      "id": "hianime",
+      "name": "HiAnime",
+      "version": "1.0.0",
+      "filename": "providers/hianime.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "ja",
+        "en"
+      ],
+      "source_blob_sha": "7becfbdf6b85080dc3d4a8d1229f7c9a6d45ff52",
+      "source_bytes": 16871,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 751,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "hindmoviez",
+      "name": "HindMoviez",
+      "version": "1.0.1",
+      "filename": "providers/hindmoviez.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "source_blob_sha": "3655c672e7c6c583ebda10d8d1bab42216288746",
+      "source_bytes": 30964,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 1545,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "kurage",
+      "name": "Kurage",
+      "version": "1.0.0",
+      "filename": "providers/kurage.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "ja"
+      ],
+      "source_blob_sha": "80660e15748923d1227725841f034e418438eb34",
+      "source_bytes": 16396,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": true,
+        "generated_identifiers": 783,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "moviebox",
+      "name": "MovieBox",
+      "version": "1.2.3",
+      "filename": "providers/moviebox.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "mpd"
+      ],
+      "contentLanguage": [
+        "en",
+        "hin",
+        "tam",
+        "tel"
+      ],
+      "source_blob_sha": "e3e4f86636d83715014c2197fea7f8b0965834b3",
+      "source_bytes": 29677,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": true,
+        "base64": false,
+        "generated_identifiers": 0,
+        "huge_one_line": false
+      }
+    },
+    {
+      "id": "movieblast",
+      "name": "MovieBlast",
+      "version": "1.0.0",
+      "filename": "providers/movieblast.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ta",
+        "te"
+      ],
+      "source_blob_sha": "ea079e593c01caf757551085209f59c8e82fe904",
+      "source_bytes": 13423,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": true,
+        "base64": false,
+        "generated_identifiers": 579,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "moviesdrive",
+      "name": "MoviesDrive",
+      "version": "3.0.1",
+      "filename": "providers/moviesdrive.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "hin"
+      ],
+      "source_blob_sha": "de57cb522d42e33d099d0f1818a1ec1d3485e018",
+      "source_bytes": 19020,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 0,
+        "huge_one_line": false
+      }
+    },
+    {
+      "id": "moviesmod",
+      "name": "MoviesMod",
+      "version": "1.0.1",
+      "filename": "providers/moviesmod.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "source_blob_sha": "282a35e44184dc5d968bb5ac596008809419bbf7",
+      "source_bytes": 20499,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 0,
+        "huge_one_line": false
+      }
+    },
+    {
+      "id": "movieshunt",
+      "name": "🎬 MoviesHunt",
+      "version": "1.0.0",
+      "filename": "providers/movieshunt.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "hi",
+        "en"
+      ],
+      "source_blob_sha": "bb6e20756550902005fa6ceb79c203fd474522a9",
+      "source_bytes": 34626,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": true,
+        "generated_identifiers": 1792,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "movies4u",
+      "name": "Movies4u",
+      "version": "1.0.2",
+      "filename": "providers/movies4u.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ta"
+      ],
+      "source_blob_sha": "ba75db79a588259423af5f8136d973165ebdb531",
+      "source_bytes": 30685,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 1464,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "movix",
+      "name": "Movix VF",
+      "version": "1.0.0",
+      "filename": "providers/movix.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "fr"
+      ],
+      "source_blob_sha": "cda3b75c744585363aa1c568a4752fa2e4f75ab4",
+      "source_bytes": 13379,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 695,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "nakios",
+      "name": "Nakios",
+      "version": "3.8.2",
+      "filename": "providers/nakios.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "fr",
+        "en"
+      ],
+      "source_blob_sha": "dbc543bfbf40dda8121b25e83012cd85cae8e810",
+      "source_bytes": 10282,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 516,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "netmirror",
+      "name": "NetMirror",
+      "version": "1.0.10",
+      "filename": "providers/netmirror.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": null,
+      "contentLanguage": [
+        "en"
+      ],
+      "source_blob_sha": "57a89bae7a77a6c34da18693cbb0405f24f3d359",
+      "source_bytes": 18395,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": true,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 0,
+        "huge_one_line": false
+      }
+    },
+    {
+      "id": "persianstremio",
+      "name": "🌸 PersianStremio",
+      "version": "1.4.0",
+      "filename": "providers/persianstremio.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "pe"
+      ],
+      "source_blob_sha": "682f66c08a89c5b7edd7cc68864f4ed905fc347f",
+      "source_bytes": 12643,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 623,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "peachify",
+      "name": "🍑 Peachify",
+      "version": "1.0.0",
+      "filename": "providers/peachify.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi",
+        "te",
+        "ta",
+        "pt"
+      ],
+      "source_blob_sha": "78374427f2e37dd4eb105b999ee0b98559f7bfa4",
+      "source_bytes": 720713,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": true,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": true,
+        "base64": false,
+        "generated_identifiers": 41318,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "playimdb",
+      "name": "PlayIMDb",
+      "version": "2.0.0",
+      "filename": "providers/playimdb.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "source_blob_sha": "d37e7e6f75d706a61e113d748e38ae1676e3b96a",
+      "source_bytes": 11841,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 594,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "purstream",
+      "name": "Purstream",
+      "version": "3.0.0",
+      "filename": "providers/purstream.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "fr"
+      ],
+      "source_blob_sha": "a01290605b1308dd16676d0817ba915adf7581f2",
+      "source_bytes": 15917,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 794,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "showbox",
+      "name": "ShowBox",
+      "version": "1.0.0",
+      "filename": "providers/showbox.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "source_blob_sha": "873f3b87cc27d3b829fd3b0b5e7ffd160a04fcb0",
+      "source_bytes": 27232,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": true,
+        "base64": false,
+        "generated_identifiers": 1326,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "topcartoons",
+      "name": "TopCartoons",
+      "version": "1.0.0",
+      "filename": "providers/topcartoons.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "source_blob_sha": "767265986d2c86d66babbe312b8296e78933cc4f",
+      "source_bytes": 6234,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 285,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "torrentio",
+      "name": "🧲 Torrentio",
+      "version": "1.0.0",
+      "filename": "providers/torrentio.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "source_blob_sha": "4c46eef344ec0fd43ff76f377da8d848b366e341",
+      "source_bytes": 12723,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 616,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "vidrock",
+      "name": "🪨 VidRock",
+      "version": "1.0.0",
+      "filename": "providers/vidrock.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "source_blob_sha": "c60ecac2bb3e9faa913103b4a3cb66ad3d1984a2",
+      "source_bytes": 21377,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 1113,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "uhdmovies",
+      "name": "UHDMovies",
+      "version": "1.2.1",
+      "filename": "providers/uhdmovies.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mkv"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "source_blob_sha": "9b26fa819445fdd9c2aea0aebd2f7e88cd705552",
+      "source_bytes": 19147,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 0,
+        "huge_one_line": false
+      }
+    },
+    {
+      "id": "vegamovies",
+      "name": "VegaMovies",
+      "version": "2.0",
+      "filename": "providers/vegamovies.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "mkv"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "source_blob_sha": "7006168214b9825d5253829a3c9b76a1e064af75",
+      "source_bytes": 50278,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": true,
+        "generated_identifiers": 2511,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "vidlink",
+      "name": "VidLink",
+      "version": "1.0.0",
+      "filename": "providers/vidlink.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "source_blob_sha": "6af14448b145f612400dd62ec25cfd28f389e097",
+      "source_bytes": 14409,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 716,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "videasy",
+      "name": "VidEasy",
+      "version": "1.0.0",
+      "filename": "providers/videasy.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "source_blob_sha": "5500744a53ff6f87c015e9835242df43ef831c50",
+      "source_bytes": 23259,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 1117,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "vidsrc",
+      "name": "VidSrc",
+      "version": "1.0.0",
+      "filename": "providers/vidsrc.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "source_blob_sha": "3df71712efd5d70d6543f5d58889f6363531096b",
+      "source_bytes": 21623,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": true,
+        "generated_identifiers": 1093,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "vixsrc",
+      "name": "VixSrc",
+      "version": "1.0.0",
+      "filename": "providers/vixsrc.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "Ita"
+      ],
+      "source_blob_sha": "69ec018e09be5272b8c67dd6c3042fac80b4a5ef",
+      "source_bytes": 1083944,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": true,
+        "base64": false,
+        "generated_identifiers": 49498,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "vidfast",
+      "name": "VidFast",
+      "version": "1.0.0",
+      "filename": "providers/vidfast.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "source_blob_sha": "fbd509a55e7831bac6d907c764f4928cdf3c3fd4",
+      "source_bytes": 12862,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 626,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "vidlove",
+      "name": "❤️ VidLove",
+      "version": "1.0.0",
+      "filename": "providers/vidlove.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8",
+        "mkv"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "source_blob_sha": "ec1b7c5d2c035392ce88c1cc6a9db6c31ffccbe3",
+      "source_bytes": 12758,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 630,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "xpass",
+      "name": "XPass",
+      "version": "1.0.0",
+      "filename": "providers/xpass.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "source_blob_sha": "2c39c7e87eb84660bad5b444bca63096d8e860f3",
+      "source_bytes": 8150,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 354,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "zinkmovies",
+      "name": "ZinkMovies",
+      "version": "1.0.0",
+      "filename": "providers/zinkmovies.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ta",
+        "te"
+      ],
+      "source_blob_sha": "9d8ce4bd846f9cd78de73c634f265b92ef0ab48d",
+      "source_bytes": 28416,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": true,
+        "generated_identifiers": 1381,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "onlykdrama",
+      "name": "🫰 OnlyKDrama",
+      "version": "1.0.0",
+      "filename": "providers/onlykdrama.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "ko"
+      ],
+      "source_blob_sha": "951f62343ed47edc2d474f363e7ffdf1f8ee29fe",
+      "source_bytes": 19899,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 936,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "kisskh",
+      "name": "💋 Kisskh",
+      "version": "1.0.0",
+      "filename": "providers/kisskh.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "ko",
+        "ch",
+        "ja",
+        "th"
+      ],
+      "source_blob_sha": "dbca38cf019983694440e03705dcfb9b24195004",
+      "source_bytes": 22854,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 1180,
+        "huge_one_line": true
+      }
+    },
+    {
+      "id": "reanime",
+      "name": "Reanime",
+      "version": "1.0.0",
+      "filename": "providers/reanime.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "source_blob_sha": "21295c82c0cd9e70205de203c6e3ad89cb12b3c1",
+      "source_bytes": 26336,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 0,
+        "huge_one_line": false
+      }
+    },
+    {
+      "id": "mapple",
+      "name": "Mapple",
+      "version": "1.0.0",
+      "filename": "providers/mapple.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "source_blob_sha": "722e76310e0ab2988ebf0738fca49fef5e7d23aa",
+      "source_bytes": 16208,
+      "static_triage_status": "scanned",
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": true,
+        "base64": false,
+        "generated_identifiers": 0,
+        "huge_one_line": false
+      }
+    }
+  ]
 }
