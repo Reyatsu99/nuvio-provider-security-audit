@@ -22,7 +22,7 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -30,20 +30,42 @@ jobs:
           python-version: "3.12"
       - name: Refresh upstream GitHub sources and provider snapshot
         run: python scripts/update_research.py
-      - name: Collect public Reddit RSS research
+      - name: Collect public Reddit research
         continue-on-error: true
         run: python scripts/collect_reddit.py
-      - name: Run tests
+      - name: Run regression tests
         run: python -m unittest discover -s tests -v
-      - name: Commit refreshed research data
+      - name: Commit refreshed research data safely
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add latest/
-          if git diff --cached --quiet; then
-            echo "No research changes."
-          else
+
+          commit_and_push() {
+            git add latest/
+            if git diff --cached --quiet; then
+              echo "No research changes."
+              return 0
+            fi
             git commit -m "Refresh Nuvio research snapshot"
-            git pull --rebase origin main
-            git push
+            git push origin HEAD:main
+          }
+
+          if commit_and_push; then
+            exit 0
           fi
+
+          echo "Remote main advanced during refresh; regenerate against the new head."
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            python scripts/update_research.py
+            python scripts/collect_reddit.py || true
+            python -m unittest discover -s tests -v
+            if commit_and_push; then
+              exit 0
+            fi
+            echo "Push attempt $attempt failed; retrying."
+            sleep 2
+          done
+          echo "Could not publish refreshed data after three attempts."
+          exit 1
