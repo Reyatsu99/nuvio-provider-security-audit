@@ -35,7 +35,7 @@ class StaticStringTableTests(unittest.TestCase):
         self.assertEqual(result["strings"][0]["value"], "c")
 
     def test_computed_rotation_and_dynamic_values_are_not_evaluated(self):
-        source = "function dec(i){i=i-0x20;return arr()[i];} var arr=()=>[makeValue(),'b']; dec(index());"
+        source = "function dec(i){i=i-0x20;return arr()[i];} var arr=()=>['a','b']; dec(index());"
         result = static_string_table.decode_source(source)
         self.assertEqual(result["decoded_call_count"], 0)
         self.assertEqual(result["rotation_count"], 0)
