@@ -34,12 +34,12 @@ Source: [providers/vidfast.js at audited commit](https://github.com/NuvioPlugin/
 1. The file is a compact obfuscated bundle with a string-array rotation/bootstrap routine and indexed string decoder. Names and URL constants are hidden behind that mapping.
 2. The source declares separate `VIDFAST_API` and `DECRYPT_API` constants, plus a request header object containing a VidFast referer and user-agent / X-Requested-With fields.
 3. A function fetches a supplied URL, reads its text, parses HLS `#EXT-X-STREAM-INF` entries and constructs variant URLs from the playlist base path. This is consistent with HLS quality extraction.
-4. The provider also contains a decryption-related flow and quality-name formatting logic. Because its URL strings and key labels are obfuscated, this pass does not assert the exact decryption host, data sent to it, or whether it receives any sensitive user-specific values.
+4. The provider also contains a decryption-related flow and quality-name formatting logic. The static-only resolver recovered its 80-entry table, verified rotation count **41**, and resolved 82 decoder call sites. Decoded URL call sites include `https://vidfast.vc` and `https://enc-dec.app/api`. This confirms the decryption-service hostname is present in a decoded call site, but does not establish the exact payload, sensitive-data content, or runtime reachability.
 5. The visible fetch/playlist logic logs a URL-related message. Whether the logged URL contains a token or other sensitive parameter depends on the caller and decoded constants; this remains to be checked.
 
 ### VidFast next review step
 
-Resolve the string table through a purpose-built static decoder or AST transformation that extracts only literal string mappings. Do not execute the provider bundle, invoke its decoder in a JavaScript runtime, or contact either service. Then inspect the exact request payload and response handling for the decryption service, identify all hostnames, and check whether tokens or user-specific values enter logs.
+The string table is now resolved statically. Next, inspect the decryption request payload and response handling, identify which values are passed to `enc-dec.app`, and check whether tokens or user-specific values enter logs. Do not execute the provider bundle or contact either service.
 
 ## Method and limitations
 
@@ -51,8 +51,8 @@ Resolve the string table through a purpose-built static decoder or AST transform
 
 ## Action items
 
-- [ ] Build a static-only string-table extractor for VidFast and other obfuscated providers.
-- [ ] Resolve exact VidFast API and decryption-service destinations without network requests.
+- [x] Build and test a static-only string-table resolver; VidFast's rotation and decoded call sites are now reported.
+- [x] Resolve the VidFast API and decryption-service hostnames from decoded call-site strings without network requests.
 - [ ] Trace all values sent to the decryption service and all logged URL fragments.
 - [ ] Add source-level regression checks for embedded API keys, token headers, and external service destinations.
 - [ ] Keep the 51 compressed/obfuscated provider files marked as not fully audited until each has an individual review record.
