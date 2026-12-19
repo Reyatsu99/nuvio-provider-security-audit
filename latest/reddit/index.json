@@ -1,11 +1,11 @@
 {
-  "collected_at": "2026-12-19T15:26:57.556750+00:00",
+  "collected_at": "2026-12-19T15:28:11.597672+00:00",
   "source_policy": "Public Reddit RSS/JSON or search-indexed post metadata only; no login, comments, author profiles, or private communities.",
   "subreddits": [
     {
       "subreddit": "Nuvio",
       "feed_url": "https://www.bing.com/search?q=site%3Areddit.com%2Fr%2FNuvio+Nuvio&format=rss&count=50",
-      "collected_at": "2026-12-19T15:26:57.344337+00:00",
+      "collected_at": "2026-12-19T15:28:11.114075+00:00",
       "entry_count": 0,
       "filtered_by_subreddit_policy": 0,
       "entries": [],
@@ -27,7 +27,7 @@
     {
       "subreddit": "nuvioaddons",
       "feed_url": "https://www.bing.com/search?q=site%3Areddit.com%2Fr%2Fnuvioaddons+Nuvio&format=rss&count=50",
-      "collected_at": "2026-12-19T15:26:57.556470+00:00",
+      "collected_at": "2026-12-19T15:28:11.597398+00:00",
       "entry_count": 0,
       "filtered_by_subreddit_policy": 0,
       "entries": [],
