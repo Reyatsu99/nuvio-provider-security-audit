@@ -26,3 +26,4 @@ jobs:
           python scripts/extract_domains.py --help
           python scripts/detect_obfuscation.py --help
           python scripts/validate_manifest.py --help
+          python scripts/static_string_table.py --help
