@@ -47,13 +47,14 @@ class StaticStringTableTests(unittest.TestCase):
         function table(){var raw=['MTA=','MjA=','MzA='];table=function(){return raw;};return table();}
         function dec(i, unused){i=i-0xcb;var local=table();var value=local[i];if(dec['flag']===undefined){var helper=function(x){return decodeURIComponent(x);};var alphabet='A';alphabet.charAt(0);alphabet.indexOf('A');String.fromCharCode(0);dec['flag']=true;}return value;}
         (function(a,target){var constants={second:0xcc};var alias=dec,items=a();while(!![]){try{var checksum=parseInt(alias(0xcb))/0x1+parseInt(alias(constants.second))/0x1;if(checksum===target)break;else items['push'](items['shift']());}catch(e){items['push'](items['shift']());}}}(table,0x32));
-        const chosen=dec(0xcb);
+        var alias=dec;const chosen=alias(0xcb);
         """
         result = static_string_table.decode_source(source)
         self.assertTrue(result["rotation_verified"])
         self.assertEqual(result["rotation_count"], 1)
         self.assertTrue(result["table_base64_decoded"])
         self.assertEqual(result["strings"][0]["value"], "20")
+        self.assertIn("alias", result["decoder_aliases"])
 
     def test_dynamic_array_is_unsupported(self):
         source = "function dec(i){i=i-1;return arr()[i];} var arr=()=>[makeValue()];"
