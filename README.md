@@ -37,6 +37,7 @@ Independent, reproducible static security, privacy, and reliability review of pr
 
 - [Latest automated snapshot](latest/README.md)
 - [Latest source commits and releases](latest/sources.json)
+- [Provider/repository change summary](latest/change-summary.md)
 - [Latest provider inventory](latest/provider-inventory.json)
 - [Latest hostname inventory](latest/domain-inventory.json)
 - [Latest static scan summary](latest/scan-summary.json)
