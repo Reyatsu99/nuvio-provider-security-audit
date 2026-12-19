@@ -9,6 +9,7 @@ from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlsplit
+import static_string_table
 
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG = ROOT / "config" / "research-sources.json"
@@ -217,6 +218,7 @@ def main():
     inventory = []
     domain_refs = defaultdict(set)
     scan_findings = []
+    string_table_findings = []
     errors = []
     for provider in providers:
         filename = provider.get("filename")
@@ -238,6 +240,19 @@ def main():
             data = fetch_bytes(raw_base + filename)
             source_text = data.decode("utf-8", errors="replace")
             record = analyze_provider(filename, source_text, entry["sha"])
+            decoded = static_string_table.decode_source(source_text)
+            string_table_findings.append({
+                "provider_id": provider.get("id"),
+                "file": filename,
+                "status": decoded.get("status"),
+                "decoder": decoded.get("decoder"),
+                "table_length": decoded.get("table_length"),
+                "rotation_count": decoded.get("rotation_count", 0),
+                "rotation_method": decoded.get("rotation_method", "unsupported"),
+                "decoded_call_count": decoded.get("decoded_call_count", 0),
+                "decoded_url_hosts": decoded.get("decoded_url_hosts", []),
+                "limitations": decoded.get("unresolved", decoded.get("reason")),
+            })
             for host in record["literal_hostnames"]:
                 domain_refs[host].add(provider.get("id", filename))
             for line_number, line in enumerate(source_text.splitlines(), 1):
@@ -342,6 +357,18 @@ def main():
         "finding_count": len(scan_findings),
         "findings": scan_findings,
     })
+    write_json(output / "string-table-summary.json", {
+        "generated_at": stamp,
+        "upstream_commit": commit_sha,
+        "tool_version": 2,
+        "execution": "none",
+        "provider_files_examined": len(string_table_findings),
+        "providers_with_supported_tables": sum(x.get("status") in {"partial", "table_extracted_no_calls"} for x in string_table_findings),
+        "providers_with_decoded_calls": sum(bool(x.get("decoded_call_count")) for x in string_table_findings),
+        "decoded_url_hosts": sorted({h.get("host") for x in string_table_findings for h in x.get("decoded_url_hosts", []) if h.get("host")}),
+        "providers": string_table_findings,
+        "interpretation": "Static partial resolution only. Decoded string contents are intentionally omitted from this committed summary; call reachability and unresolved bootstrap logic require manual review.",
+    })
     write_json(output / "change-summary.json", {"generated_at": stamp, **changes})
 
     markdown = [
@@ -387,6 +414,7 @@ def main():
         + "- [Domain inventory](domain-inventory.json)\n"
         + "- [Static scan summary](scan-summary.json)\n"
         + "- [Source-level pattern findings](source-scan-findings.json)\n"
+        + "- [Static string-table summary](string-table-summary.json)\n"
         + "- [Provider and source changes](change-summary.md)\n"
         + "- [GitHub issues](github-issues.json)\n"
         + "- [Reddit digest](reddit/README.md)\n\n"
