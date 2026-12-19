@@ -1,14 +1,14 @@
 {
   "subreddit": "Nuvio",
   "feed_url": "https://www.bing.com/search?q=site%3Areddit.com%2Fr%2FNuvio+Nuvio&format=rss&count=50",
-  "collected_at": "2026-12-19T15:29:13.130052+00:00",
+  "collected_at": "2026-12-19T15:30:32.446498+00:00",
   "entry_count": 0,
   "filtered_by_subreddit_policy": 0,
   "entries": [],
   "fallback_errors": [
     {
       "url": "https://www.reddit.com/r/Nuvio/new/.rss?limit=50",
-      "error": "HTTP Error 404: Not Found"
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "https://old.reddit.com/r/Nuvio/new/.rss?limit=50",
