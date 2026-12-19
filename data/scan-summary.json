@@ -225,8 +225,10 @@
       ]
     },
     "external_decryption_api": {
-      "provider_count": 1,
+      "provider_count": 3,
       "providers": [
+        "animesalt",
+        "animedekho",
         "vidfast"
       ]
     }
@@ -239,7 +241,7 @@
     "Crypto and Base64 may be legitimate protocol operations.",
     "This is regex-based triage, not AST analysis or a complete data-flow audit."
   ],
-  "interpretation_note": "The eval/function marker string false positives have been reduced by excluding matches immediately inside quotes. One Function constructor match in Anime-Sama occurs in bundled utility code as Function('return this')() for global-object detection; this does not appear to evaluate provider-controlled input. An innerHTML match in HDHub4U is part of a regex string parsing remote HTML, not an assignment to the provider runtime DOM.",
+  "interpretation_note": "The external decryption API rule identifies the enc-dec.app host and obfuscated DECRYPT_API/DECODER_API variables. AnimeSalt and AnimeDekho send player-page datas tokens to /api/dec-abyss; VidFast sends extracted page/server response text to /api/enc-vidfast and /api/dec-vidfast. See docs/findings/external-decryption-service.md.",
   "remote_configuration_note": "14 providers reference mutable raw GitHub JSON domain/URL configuration. A further GitHub URL in Anime-Sama appears to identify EventEmitter2 and is not included in that count. See docs/findings/remote-config-dependencies.md.",
   "external_decryption_note": "VidFast contains a DECRYPT_API constant and POSTs text obtained from a fetched page to that endpoint. The endpoint string is obfuscated; the hostname and exact data provenance require further deobfuscation. The broad decode heuristic was narrowed to avoid flagging ordinary decodeURIComponent calls."
 }
