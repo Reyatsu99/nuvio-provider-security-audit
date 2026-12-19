@@ -1,0 +1,25 @@
+name: Static provider audit
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Compile audit scripts
+        run: python -m py_compile scripts/*.py
+      - name: Verify CLI help
+        run: |
+          python scripts/scan_providers.py --help
+          python scripts/extract_domains.py --help
+          python scripts/detect_obfuscation.py --help
