@@ -43,6 +43,17 @@ class StaticToolTests(unittest.TestCase):
             rules = {item["rule"] for item in result["findings"]}
             self.assertIn("external-decryption-api", rules)
 
+    def test_external_decoder_hostname_is_flagged(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "sample.js").write_text(
+                'fetch("https://enc-dec.app/api/dec-abyss");\n',
+                encoding="utf-8",
+            )
+            result = json.loads(self.run_script("scan_providers.py", root).stdout)
+            rules = {item["rule"] for item in result["findings"]}
+            self.assertIn("external-decryption-api", rules)
+
     def test_domain_extractor(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
