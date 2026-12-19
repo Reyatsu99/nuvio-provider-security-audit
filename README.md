@@ -37,6 +37,7 @@ These files preserve the original manual audit snapshot. The refreshed, automati
 - Historical first-pass literal hostnames: 122; refreshed snapshot: 116
 - Duplicate provider IDs/paths: none in this snapshot
 - Manifest structural observations: NetMirror has no `formats` field; one language tag is not lowercase (`Ita`).
+- Static string-table triage (19 Dec 2026): 51/66 provider files supported; 51 checksum-verified rotations; 57 decoded HTTP(S) hostnames. See [latest report](latest/string-table-summary.json).
 
 ## Live research workspace
 
