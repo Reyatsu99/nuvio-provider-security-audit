@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Fetch pinned Nuvio research sources and generate safe static metadata reports."""
-import argparse, hashlib, json, re, urllib.request
+import argparse, hashlib, json, re, urllib.request, urllib.error
 from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlsplit
+
 ROOT=Path(__file__).resolve().parents[1]
 CONFIG=ROOT/"config"/"research-sources.json"
 OUT=ROOT/"latest"
@@ -55,10 +56,28 @@ def main():
  for source in config["github_repositories"]:
   full=source["repository"];api=f"https://api.github.com/repos/{full}";meta=fetch_json(api)
   branch=source.get("branch") or meta["default_branch"];commit=fetch_json(f"{api}/commits/{branch}")
+  try:
+   release=fetch_json(f"{api}/releases/latest")
+   latest_release={"tag":release.get("tag_name"),"name":release.get("name"),"published_at":release.get("published_at"),"url":release.get("html_url")}
+  except Exception:latest_release=None
   repos[source["id"]]={"repository":full,"role":source["role"],"branch":branch,"default_branch":meta["default_branch"],
    "latest_commit":commit["sha"],"commit_date":commit["commit"]["committer"]["date"],"commit_url":commit["html_url"],
-   "repository_url":meta["html_url"],"stars":meta.get("stargazers_count"),"forks":meta.get("forks_count"),"updated_at":meta.get("updated_at")}
- upstream=config["github_repositories"][0];full=upstream["repository"];commit_sha=repos[upstream["id"]]["latest_commit"]
+   "latest_release":latest_release,"repository_url":meta["html_url"],"stars":meta.get("stargazers_count"),
+   "forks":meta.get("forks_count"),"updated_at":meta.get("updated_at")}
+ issue_snapshots=[]
+ for full in config.get("github_issue_repositories",[]):
+  try:
+   issues=fetch_json(f"https://api.github.com/repos/{full}/issues?state=open&sort=updated&direction=desc&per_page=30")
+   cleaned=[]
+   for issue in issues:
+    if "pull_request" in issue:continue
+    cleaned.append({"number":issue["number"],"title":issue.get("title"),"url":issue.get("html_url"),
+     "state":issue.get("state"),"updated_at":issue.get("updated_at"),"created_at":issue.get("created_at"),
+     "comments":issue.get("comments",0),"labels":[x.get("name") for x in issue.get("labels",[])]})
+   issue_snapshots.append({"repository":full,"fetched_at":stamp,"open_issues":cleaned})
+  except Exception as exc:issue_snapshots.append({"repository":full,"fetched_at":stamp,"error":str(exc),"open_issues":[]})
+ upstream=config["github_repositories"][0];full=upstream["repository"];upstream_meta=repos[upstream["id"]]
+ commit_sha=upstream_meta["latest_commit"];branch=upstream_meta["branch"]
  tree=fetch_json(f"https://api.github.com/repos/{full}/git/trees/{commit_sha}?recursive=1")
  tree_entries={e["path"]:e for e in tree.get("tree",[])};raw_base=f"https://raw.githubusercontent.com/{full}/{commit_sha}/"
  manifest_bytes=fetch_bytes(raw_base+"manifest.json");manifest=json.loads(manifest_bytes.decode("utf-8"));providers=manifest.get("scrapers",[])
@@ -66,7 +85,7 @@ def main():
  for provider in providers:
   filename=provider.get("filename");entry=tree_entries.get(filename or "")
   if not filename or not filename.startswith("providers/") or ".." in Path(filename).parts or not entry or entry.get("type")!="blob":
-   errors.append({"provider_id":provider.get("id"),"filename":filename,"error":"missing file in pinned git tree"});continue
+   errors.append({"provider_id":provider.get("id"),"filename":filename,"error":"missing or unsafe path in pinned git tree"});continue
   try:
    data=fetch_bytes(raw_base+filename);source_text=data.decode("utf-8",errors="replace");record=analyze_provider(filename,source_text,entry["sha"])
    for host in record["literal_hostnames"]:domain_refs[host].add(provider.get("id",filename))
@@ -90,7 +109,8 @@ def main():
   "limitations":["Regex-based triage, not AST analysis or complete data-flow analysis.","No provider JavaScript is executed and no provider website/API is contacted.",
   "A pattern match is a review lead, not a vulnerability or malware verdict.","Community repositories and Reddit posts are not authoritative unless independently verified."]}
  write_json(output/"sources.json",{"generated_at":stamp,"repositories":repos,"upstream_tree_sha":tree.get("sha")})
- write_json(output/"provider-inventory.json",{"generated_at":stamp,"upstream_repository":full,"upstream_branch":upstream["branch"],
+ write_json(output/"github-issues.json",{"generated_at":stamp,"repositories":issue_snapshots})
+ write_json(output/"provider-inventory.json",{"generated_at":stamp,"upstream_repository":full,"upstream_branch":branch,
   "upstream_commit":commit_sha,"manifest_git_blob_sha":git_blob_sha(manifest_bytes),"manifest_name":manifest.get("name"),
   "manifest_version":manifest.get("version"),"provider_count":len(providers),"enabled_count":summary["enabled_count"],
   "provider_files_scanned":len(inventory),"providers":inventory,"scan_errors":errors})
@@ -98,7 +118,7 @@ def main():
  write_json(output/"source-scan-findings.json",{"generated_at":stamp,"upstream_commit":commit_sha,"finding_count":len(scan_findings),"findings":scan_findings})
  (output/"README.md").write_text("# Latest automated research snapshot\n\n"+f"- Generated: {stamp}\n- Upstream commit: {commit_sha}\n"+
   f"- Providers scanned: {len(inventory)}/{len(providers)}\n- Literal hostnames: {len(domain_refs)}\n- Fetch errors: {len(errors)}\n\n"+
-  "Provider code was downloaded as text only. It was not executed; no provider endpoints were probed. See the JSON reports for evidence and limitations.\n",encoding="utf-8")
+  "Provider code was downloaded as text only. It was not executed; no provider endpoints were probed. See the JSON reports and GitHub issue snapshot for evidence and limitations.\n",encoding="utf-8")
  if errors:raise SystemExit(f"Snapshot incomplete: {len(errors)} provider fetch errors; reports were still written.")
- print(json.dumps({"upstream_commit":commit_sha,"providers":len(inventory),"domains":len(domain_refs),"rules":rule_summary},indent=2))
+ print(json.dumps({"upstream_commit":commit_sha,"providers":len(inventory),"domains":len(domain_refs),"issues_repos":len(issue_snapshots),"rules":rule_summary},indent=2))
 if __name__=="__main__":main()
