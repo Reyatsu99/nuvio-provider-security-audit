@@ -56,7 +56,7 @@ def extract_array(src: str, name: str):
 def safe_number(expr: str, object_maps=None):
     """Evaluate only integer literals and arithmetic AST nodes; no names or calls."""
     expr = expr.strip().replace("!==", "!=").replace("===", "==")
-    if not re.fullmatch(r"[0-9a-fA-FxXbBoO_()+\-*/% \t]+", expr): return None
+    if not re.fullmatch(r"[A-Za-z0-9_$\.xXbBoO_()+\-*/% \t]+", expr): return None
     expr = re.sub(r"(?<![\w])0x[0-9a-fA-F_]+", lambda m: str(int(m.group(0).replace("_",""),16)), expr)
     expr = re.sub(r"(?<![\w])0b[01_]+", lambda m: str(int(m.group(0).replace("_",""),2)), expr)
     expr = re.sub(r"(?<![\w])0o[0-7_]+", lambda m: str(int(m.group(0).replace("_",""),8)), expr)
@@ -69,12 +69,13 @@ def safe_number(expr: str, object_maps=None):
         if isinstance(n, ast.Constant) and type(n.value) is int: return n.value
         if isinstance(n, ast.UnaryOp) and isinstance(n.op,(ast.UAdd,ast.USub)):
             v=ev(n.operand); return v if isinstance(n.op,ast.UAdd) else -v
-        if isinstance(n, ast.BinOp) and isinstance(n.op,(ast.Add,ast.Sub,ast.Mult,ast.FloorDiv,ast.Mod)):
+        if isinstance(n, ast.BinOp) and isinstance(n.op,(ast.Add,ast.Sub,ast.Mult,ast.Div,ast.FloorDiv,ast.Mod)):
             a,b=ev(n.left),ev(n.right)
-            if a is None or b is None or (isinstance(n.op,(ast.FloorDiv,ast.Mod)) and b==0): return None
+            if a is None or b is None or (isinstance(n.op,(ast.Div,ast.FloorDiv,ast.Mod)) and b==0): return None
             if isinstance(n.op,ast.Add): return a+b
             if isinstance(n.op,ast.Sub): return a-b
             if isinstance(n.op,ast.Mult): return a*b
+            if isinstance(n.op,ast.Div): return a//b if a % b == 0 else None
             if isinstance(n.op,ast.FloorDiv): return a//b
             return a%b
         return None
