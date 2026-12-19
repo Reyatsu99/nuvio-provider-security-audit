@@ -66,6 +66,8 @@ python scripts/static_string_table.py PATH_TO_PROVIDER_REPOSITORY --out string-t
 python -m unittest discover -s tests -v
 ```
 
+The string-table resolver additionally models a narrow, statically bounded `push(shift())` loop and safe integer arithmetic. It does not run provider JavaScript or evaluate bootstrap checksum loops; see [tool limits](docs/static-string-table-tool.md).
+
 The scripts read source as text only. They do not import, evaluate, or execute JavaScript, resolve DNS, or contact provider endpoints.
 
 ## Important interpretation
