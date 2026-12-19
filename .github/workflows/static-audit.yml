@@ -15,11 +15,14 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
+          python-version: "3.12"
       - name: Compile audit scripts
-        run: python -m py_compile scripts/*.py
-      - name: Verify CLI help
+        run: python -m py_compile scripts/*.py tests/*.py
+      - name: Run regression tests
+        run: python -m unittest discover -s tests -v
+      - name: Verify command interfaces
         run: |
           python scripts/scan_providers.py --help
           python scripts/extract_domains.py --help
           python scripts/detect_obfuscation.py --help
+          python scripts/validate_manifest.py --help
