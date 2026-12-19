@@ -288,6 +288,91 @@ def main():
                 "error": str(exc),
             })
 
+    # Independently scan additional configured provider manifests. Keep their
+    # inventories separate so provider IDs cannot collide with the primary baseline.
+    for extra_source in (x for x in config["github_repositories"] if x.get("scan_manifest")):
+        extra_name = extra_source["repository"]
+        extra_api = f"https://api.github.com/repos/{extra_name}"
+        extra_meta = fetch_json(extra_api)
+        extra_branch = extra_source.get("branch") or extra_meta["default_branch"]
+        extra_commit = fetch_json(f"{extra_api}/commits/{extra_branch}")
+        extra_sha = extra_commit["sha"]
+        extra_tree = fetch_json(f"{extra_api}/git/trees/{extra_sha}?recursive=1")
+        extra_entries = {entry["path"]: entry for entry in extra_tree.get("tree", [])}
+        extra_raw = f"https://raw.githubusercontent.com/{extra_name}/{extra_sha}/"
+        extra_manifest_bytes = fetch_bytes(extra_raw + "manifest.json")
+        extra_manifest = json.loads(extra_manifest_bytes.decode("utf-8"))
+        extra_providers = extra_manifest.get("scrapers", [])
+        extra_inventory, extra_domains, extra_strings, extra_errors = [], defaultdict(set), [], []
+        for item in extra_providers:
+            filename = item.get("filename")
+            entry = extra_entries.get(filename or "")
+            if (not filename or not filename.startswith("providers/") or
+                    ".." in Path(filename).parts or not entry or entry.get("type") != "blob"):
+                extra_errors.append({"provider_id": item.get("id"), "filename": filename,
+                                     "error": "missing or unsafe path in pinned git tree"})
+                continue
+            try:
+                raw_data = fetch_bytes(extra_raw + filename)
+                source_text = raw_data.decode("utf-8", errors="replace")
+                rec = analyze_provider(filename, source_text, entry["sha"])
+                decoded = static_string_table.decode_source(source_text)
+                extra_inventory.append({
+                    "id": item.get("id"), "name": item.get("name"), "version": item.get("version"),
+                    "author": item.get("author"), "filename": filename, "enabled": item.get("enabled"),
+                    "supportedTypes": item.get("supportedTypes"), "formats": item.get("formats"),
+                    "contentLanguage": item.get("contentLanguage"), "source": rec,
+                })
+                for host in rec["literal_hostnames"]:
+                    extra_domains[host].add(item.get("id", filename))
+                extra_strings.append({
+                    "provider_id": item.get("id"), "file": filename, "status": decoded.get("status"),
+                    "table_length": decoded.get("table_length"),
+                    "rotation_count": decoded.get("rotation_count", 0),
+                    "rotation_method": decoded.get("rotation_method", "unsupported"),
+                    "rotation_verified": decoded.get("rotation_verified", False),
+                    "decoded_call_count": decoded.get("decoded_call_count", 0),
+                    "decoded_url_hosts": decoded.get("decoded_url_hosts", []),
+                    "limitations": decoded.get("unresolved", decoded.get("reason")),
+                })
+            except Exception as exc:
+                extra_errors.append({"provider_id": item.get("id"), "filename": filename, "error": str(exc)})
+        prefix = extra_source["id"].replace("/", "_")
+        write_json(output / f"{prefix}-provider-inventory.json", {
+            "generated_at": stamp, "upstream_repository": extra_name, "upstream_branch": extra_branch,
+            "upstream_commit": extra_sha, "manifest_git_blob_sha": git_blob_sha(extra_manifest_bytes),
+            "manifest_name": extra_manifest.get("name"), "manifest_version": extra_manifest.get("version"),
+            "provider_count": len(extra_providers), "enabled_count": sum(bool(x.get("enabled")) for x in extra_providers),
+            "provider_files_scanned": len(extra_inventory), "providers": extra_inventory, "scan_errors": extra_errors,
+        })
+        write_json(output / f"{prefix}-domain-inventory.json", {
+            "generated_at": stamp, "upstream_repository": extra_name, "upstream_commit": extra_sha,
+            "provider_files_scanned": len(extra_inventory), "unique_literal_hostnames": len(extra_domains),
+            "domains": [{"host": h, "provider_count": len(ids), "providers": sorted(ids)}
+                        for h, ids in sorted(extra_domains.items())],
+            "extraction_note": "Literal HTTP(S) hostnames only; constructed and encoded destinations may be missed.",
+        })
+        write_json(output / f"{prefix}-string-table-summary.json", {
+            "generated_at": stamp, "upstream_repository": extra_name, "upstream_commit": extra_sha,
+            "provider_files_examined": len(extra_strings),
+            "providers_with_supported_tables": sum(x.get("status") in {"partial", "table_extracted_no_calls"} for x in extra_strings),
+            "providers_with_decoded_calls": sum(bool(x.get("decoded_call_count")) for x in extra_strings),
+            "providers": extra_strings,
+        })
+        (output / f"{prefix}-README.md").write_text(
+            "# " + extra_manifest.get("name", extra_name) + " static audit snapshot\\n\\n"
+            + "- Repository: " + extra_name + "\\n"
+            + "- Branch: " + extra_branch + "\\n"
+            + "- Commit: " + extra_sha + "\\n"
+            + "- Manifest entries: " + str(len(extra_providers)) + "\\n"
+            + "- Provider files scanned: " + str(len(extra_inventory)) + "/" + str(len(extra_providers)) + "\\n"
+            + "- Literal hosts: " + str(len(extra_domains)) + "\\n"
+            + "- Static string tables supported: " + str(sum(x.get("status") in {"partial", "table_extracted_no_calls"} for x in extra_strings)) + "\\n"
+            + "- Fetch errors: " + str(len(extra_errors)) + "\\n\\n"
+            + "See the provider, domain and string-table JSON reports in this folder. Provider source was read as text only; it was not executed and endpoints were not probed.\\n",
+            encoding="utf-8",
+        )
+
     rule_summary = {}
     for rule in RULES:
         ids = sorted({item["provider_id"] for item in scan_findings if item["rule"] == rule})
