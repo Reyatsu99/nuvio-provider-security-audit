@@ -1,0 +1,33 @@
+{
+  "upstream_repository": "https://github.com/NuvioPlugin/All-in-One-Nuvio",
+  "branch_reviewed": "main",
+  "inventory_status": "provisional",
+  "provider_count_reported_in_prior_manifest_review": 66,
+  "note": "Provisional count from prior review, not a refreshed manifest snapshot. Populate exact IDs, paths, and source hashes from a pinned upstream revision before treating this as complete.",
+  "reviewed_in_depth": [
+    "peachify",
+    "vixsrc",
+    "desiflix",
+    "moviebox",
+    "vidsrc",
+    "vidlink"
+  ],
+  "manually_triaged_readable_subset": [
+    "4KHDHub",
+    "Anime-Sama",
+    "AnimeDekho",
+    "AnimePahe",
+    "AnimeSalt",
+    "AniZone",
+    "FibWatch",
+    "HDHub4U",
+    "Mapple",
+    "MovieBox",
+    "MoviesDrive",
+    "MoviesMod",
+    "NetMirror",
+    "Reanime",
+    "UHDMovies"
+  ],
+  "not_fully_reviewed": "Remaining provider files, especially compressed or obfuscated files, require manual behavioural review."
+}
