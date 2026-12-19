@@ -194,7 +194,7 @@ def find_checksum_rotation(src: str, table_name: str, decoder: str, offset: int,
         tree = ast.parse(expression, mode="eval")
     except SyntaxError:
         return None
-    target = int(iife.group(3), 0)
+    target = int(iife.group(4), 0)
     object_maps = _numeric_object_maps(body)
     decoder_names = {decoder}
     decoder_names.update(m.group(1) for m in re.finditer(rf"\b({IDENT})\s*=\s*{re.escape(decoder)}\b", body))
