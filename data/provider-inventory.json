@@ -358,7 +358,7 @@
         "base64": true,
         "generated_identifiers": 0,
         "huge_one_line": false,
-        "external_decryption_api": false
+        "external_decryption_api": true
       }
     },
     {
@@ -394,7 +394,7 @@
         "base64": true,
         "generated_identifiers": 0,
         "huge_one_line": false,
-        "external_decryption_api": false
+        "external_decryption_api": true
       }
     },
     {
