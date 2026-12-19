@@ -23,7 +23,7 @@ python3 -m unittest discover -s tests -v
 
 ## Latest upstream snapshot
 
-At the recorded snapshot (`3f09a6ff4360498895e622877af7a32212f75038`), the resolver examined all 66 provider files, extracted tables and decoded call-site strings for 51, and checksum-verified a rotation for those 51. It recovered 59 candidate HTTP(S) hostnames before the follow-up hostname syntax filter. The committed machine-readable results are in [`latest/string-table-summary.json`](../latest/string-table-summary.json). This is not proof that every decoded string is reachable or used at runtime.
+At the recorded snapshot (`3f09a6ff4360498895e622877af7a32212f75038`), the resolver examined all 66 provider files, extracted tables and decoded call-site strings for 51, and checksum-verified a rotation for those 51. The final hostname syntax filter retains 57 candidate HTTP(S) hostnames. The committed machine-readable results are in [`latest/string-table-summary.json`](../latest/string-table-summary.json). This is not proof that every decoded string is reachable or used at runtime.
 
 ## Safety and interpretation
 
