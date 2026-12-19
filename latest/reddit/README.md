@@ -1,6 +1,6 @@
 # Reddit research digest
 
-Collected: 2026-12-19T13:40:29.107447+00:00
+Collected: 2026-12-19T13:43:12.370318+00:00
 
 Manually curated current sources: [docs/reddit-community-research.md](../../docs/reddit-community-research.md).
 
