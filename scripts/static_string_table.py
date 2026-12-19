@@ -3,6 +3,7 @@
 from __future__ import annotations
 import argparse
 import ast
+import base64
 import json
 import re
 from pathlib import Path
@@ -98,6 +99,108 @@ def find_rotation_count(src: str, table_name: str):
         if m: return int(m.group(1),0), "literal-bounded for-loop"
     return 0, "no supported static rotation loop"
 
+def _numeric_object_maps(src: str):
+    maps = {}
+    for m in re.finditer(rf"\b(?:var|let|const)\s+({IDENT})\s*=\s*\{{([^{{}}]*)\}}", src):
+        values = {}
+        for key, value in re.findall(rf"({IDENT})\s*:\s*({NUMBER})", m.group(2)):
+            values[key] = int(value, 0)
+        if values:
+            maps[m.group(1)] = values
+    return maps
+
+def _decode_obfuscated_value(value: str, encoded: bool):
+    if not encoded:
+        return value
+    try:
+        raw = base64.b64decode(value + "=" * ((4 - len(value) % 4) % 4), validate=True)
+        return raw.decode("utf-8")
+    except (ValueError, UnicodeDecodeError):
+        return None
+
+def _js_parse_int(value):
+    match = re.match(r"^\s*([+-]?(?:0[xX][0-9a-fA-F]+|\d+))", str(value))
+    if not match:
+        return None
+    token = match.group(1)
+    try:
+        sign = -1 if token.startswith("-") else 1
+        clean = token.lstrip("+-")
+        return sign * int(clean, 16 if clean.lower().startswith("0x") else 10)
+    except ValueError:
+        return None
+
+def _eval_checksum(node, decoder, offset, table, object_maps):
+    if isinstance(node, ast.Expression):
+        return _eval_checksum(node.body, decoder, offset, table, object_maps)
+    if isinstance(node, ast.Constant) and type(node.value) in (int, float):
+        return node.value
+    if isinstance(node, ast.UnaryOp) and isinstance(node.op, (ast.UAdd, ast.USub)):
+        v = _eval_checksum(node.operand, decoder, offset, table, object_maps)
+        if v is None: return None
+        return v if isinstance(node.op, ast.UAdd) else -v
+    if isinstance(node, ast.BinOp) and isinstance(node.op, (ast.Add, ast.Sub, ast.Mult, ast.Div, ast.FloorDiv, ast.Mod)):
+        a = _eval_checksum(node.left, decoder, offset, table, object_maps)
+        b = _eval_checksum(node.right, decoder, offset, table, object_maps)
+        if a is None or b is None or (isinstance(node.op, (ast.Div, ast.FloorDiv, ast.Mod)) and b == 0): return None
+        if isinstance(node.op, ast.Add): return a + b
+        if isinstance(node.op, ast.Sub): return a - b
+        if isinstance(node.op, ast.Mult): return a * b
+        if isinstance(node.op, ast.Div): return a / b
+        if isinstance(node.op, ast.FloorDiv): return a // b
+        return a % b
+    if isinstance(node, ast.Call) and isinstance(node.func, ast.Name) and node.func.id == "parseInt" and len(node.args) == 1:
+        inner = node.args[0]
+        if not (isinstance(inner, ast.Call) and isinstance(inner.func, ast.Name) and inner.func.id == decoder and len(inner.args) == 1):
+            return None
+        arg = inner.args[0]
+        if isinstance(arg, ast.Constant) and type(arg.value) is int:
+            raw = arg.value
+        elif isinstance(arg, ast.Attribute) and isinstance(arg.value, ast.Name):
+            raw = object_maps.get(arg.value.id, {}).get(arg.attr)
+        else:
+            raw = None
+        if raw is None: return None
+        index = raw - offset
+        if not 0 <= index < len(table): return None
+        return _js_parse_int(table[index])
+    return None
+
+def find_checksum_rotation(src: str, table_name: str, decoder: str, offset: int, raw_table: list[str]):
+    """Solve a common obfuscator IIFE checksum by testing rotations, without running JS."""
+    t = re.escape(table_name)
+    iife = re.search(
+        rf"\(\s*function\s*\(\s*({IDENT})\s*,\s*({IDENT})\s*\)\s*\{{(?P<body>.*?)\}}\s*\(\s*{t}\s*,\s*({NUMBER})\s*\)\s*\)",
+        src, re.S
+    )
+    if not iife or not raw_table:
+        return None
+    body = iife.group("body")
+    assignment = re.search(
+        rf"\b(?:var|let|const)\s+({IDENT})\s*=\s*(.*?);\s*if\s*\(\s*\1\s*===\s*{re.escape(iife.group(2))}\s*\)",
+        body, re.S
+    )
+    if not assignment:
+        return None
+    expression = assignment.group(2).strip()
+    # This recognizer is limited to parseInt(decoder(number-or-local-numeric-property)) arithmetic.
+    try:
+        tree = ast.parse(expression, mode="eval")
+    except SyntaxError:
+        return None
+    target = int(iife.group(3), 0)
+    object_maps = _numeric_object_maps(body)
+    encoded = "decodeURIComponent" in src and "fromCharCode" in src and "charAt" in src and "indexOf" in src
+    for rotations in range(len(raw_table)):
+        rotated = raw_table[rotations:] + raw_table[:rotations]
+        decoded = [_decode_obfuscated_value(x, encoded) for x in rotated]
+        if any(x is None for x in decoded):
+            continue
+        value = _eval_checksum(tree, decoder, offset, decoded, object_maps)
+        if value is not None and abs(value - target) < 1e-9:
+            return rotations, "checksum-verified static rotation", encoded
+    return None
+
 def decode_source(src: str):
     dec=find_decoder(src)
     if not dec:
@@ -106,8 +209,15 @@ def decode_source(src: str):
     if table is None:
         return {"status":"unsupported","reason":"Decoder found, but its table is not a direct literal array.","decoder":dec,"decoded_call_count":0,"strings":[]}
     rotations, rotation_method=find_rotation_count(src,dec["table"])
+    checksum = find_checksum_rotation(src, dec["table"], dec["decoder"], dec["offset"], table)
+    encoded_table = False
+    if checksum is not None:
+        rotations, rotation_method, encoded_table = checksum
     if table: rotations %= len(table)
     rotated=table[rotations:]+table[:rotations] if table else table
+    decoded_table = [_decode_obfuscated_value(x, encoded_table) for x in rotated]
+    if any(x is None for x in decoded_table):
+        decoded_table = rotated
     calls=[]
     pattern=re.compile(rf"\b{re.escape(dec['decoder'])}\s*\(\s*([^()]*(?:\([^()]*\)[^()]*)?)\s*\)")
     for m in pattern.finditer(src):
@@ -115,7 +225,7 @@ def decode_source(src: str):
         if raw is None: continue
         idx=raw-dec["offset"]
         if 0 <= idx < len(rotated):
-            value=rotated[idx]
+            value=decoded_table[idx]
             calls.append({"argument":m.group(1).strip(),"raw_argument":raw,"index":idx,"value":value,"source_offset":m.start()})
     urls=[]
     seen=set()
@@ -127,7 +237,7 @@ def decode_source(src: str):
                 seen.add(host); urls.append({"host":host,"example":value,"source_offset":item["source_offset"]})
     return {"status":"partial" if calls else "table_extracted_no_calls","decoder":dec,
             "table_length":len(table),"rotation_count":rotations,"rotation_method":rotation_method,
-            "rotation_applied":bool(rotations),"decoded_call_count":len(calls),"strings":calls,
+            "rotation_applied":bool(rotations),"rotation_verified":rotation_method == "checksum-verified static rotation",\n            "table_base64_decoded":encoded_table,"decoded_call_count":len(calls),"strings":calls,
             "decoded_url_hosts":urls,
             "unresolved":"Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."}
 
