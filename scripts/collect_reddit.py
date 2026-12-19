@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Collect public Reddit RSS/JSON post metadata; no login, comments, or user profiles."""
-import argparse,json,urllib.error,urllib.parse,urllib.request,xml.etree.ElementTree as ET
+import argparse,html,json,re,urllib.error,urllib.parse,urllib.request,xml.etree.ElementTree as ET
 from datetime import datetime,timezone
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
@@ -29,11 +29,26 @@ def parse_json(payload,subreddit):
    "summary":" ".join((post.get("selftext") or "").split())[:1400],
    "subreddit":subreddit,"evidence_class":"community_report_unverified"})
  return entries
+def parse_bing_rss(xml,subreddit):
+ root=ET.fromstring(xml);channel=root.find("channel");entries=[]
+ if channel is None:return entries
+ for item in channel.findall("item"):
+  link=item.findtext("link",default="")
+  if f"reddit.com/r/{subreddit.lower()}/" not in link.lower():continue
+  description=item.findtext("description",default="")
+  summary=html.unescape(re.sub(r"<[^>]+>"," ",description))
+  entries.append({"title":item.findtext("title",default=""),"url":link,
+   "updated":item.findtext("pubDate",default=""),"summary":" ".join(summary.split())[:1400],
+   "subreddit":subreddit,"evidence_class":"community_report_unverified","retrieval_method":"search_indexed_reddit"})
+ return entries
 def collect(subreddit):
+ query=f"site:reddit.com/r/{subreddit} Nuvio"
+ bing_url="https://www.bing.com/search?"+urllib.parse.urlencode({"q":query,"format":"rss","count":"50"})
  attempts=[
   (f"https://www.reddit.com/r/{subreddit}/new/.rss?limit=50","application/atom+xml",parse_rss),
   (f"https://old.reddit.com/r/{subreddit}/new/.rss?limit=50","application/atom+xml",parse_rss),
   (f"https://www.reddit.com/r/{subreddit}/new.json?limit=50","application/json",parse_json),
+  (bing_url,"application/rss+xml",lambda payload, sub: parse_bing_rss(payload,sub)),
  ]
  failures=[]
  for url,accept,parser in attempts:
