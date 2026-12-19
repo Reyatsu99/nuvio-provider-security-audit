@@ -447,6 +447,7 @@ def main():
         + "- [Static scan summary](scan-summary.json)\n"
         + "- [Source-level pattern findings](source-scan-findings.json)\n"
         + "- [Static string-table summary](string-table-summary.json)\n"
+        + "- [Readable string-table report](string-table-summary.md)\n"
         + "- [Provider and source changes](change-summary.md)\n"
         + "- [GitHub issues](github-issues.json)\n"
         + "- [Reddit digest](reddit/README.md)\n\n"
