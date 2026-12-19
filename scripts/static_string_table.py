@@ -118,9 +118,24 @@ def _numeric_object_maps(src: str):
 def _decode_obfuscated_value(value: str, encoded: bool):
     if not encoded:
         return value
+    # The common obfuscator uses a nonstandard alphabet: lowercase, uppercase, digits, +, /.
+    alphabet = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/="
+    output = bytearray()
+    accumulator = 0
+    bits = 0
     try:
-        raw = base64.b64decode(value + "=" * ((4 - len(value) % 4) % 4), validate=True)
-        return raw.decode("utf-8")
+        for char in value:
+            if char == "=":
+                break
+            digit = alphabet.find(char)
+            if digit < 0:
+                continue
+            accumulator = (accumulator << 6) | digit
+            bits += 6
+            if bits >= 8:
+                bits -= 8
+                output.append((accumulator >> bits) & 0xff)
+        return bytes(output).decode("utf-8")
     except (ValueError, UnicodeDecodeError):
         return None
 
