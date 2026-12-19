@@ -1,6 +1,6 @@
 # Latest automated research snapshot
 
-- Generated: 2026-12-19T15:01:41.037095+00:00
+- Generated: 2026-12-19T15:09:39.828608+00:00
 - Upstream commit: 3f09a6ff4360498895e622877af7a32212f75038
 - Providers scanned: 66/66
 - Literal hostnames: 116
@@ -12,6 +12,7 @@
 - [Domain inventory](domain-inventory.json)
 - [Static scan summary](scan-summary.json)
 - [Source-level pattern findings](source-scan-findings.json)
+- [Static string-table summary](string-table-summary.json)
 - [Provider and source changes](change-summary.md)
 - [GitHub issues](github-issues.json)
 - [Reddit digest](reddit/README.md)

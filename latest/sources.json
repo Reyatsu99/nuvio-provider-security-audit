@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:01:41.037095+00:00",
+  "generated_at": "2026-12-19T15:09:39.828608+00:00",
   "repositories": {
     "all_in_one_scrapers": {
       "repository": "NuvioPlugin/All-in-One-Nuvio",
@@ -49,9 +49,9 @@
         "url": "https://github.com/NuvioMedia/NuvioTV/releases/tag/1.1.1"
       },
       "repository_url": "https://github.com/NuvioMedia/NuvioTV",
-      "stars": 3935,
+      "stars": 3936,
       "forks": 853,
-      "updated_at": "2026-12-19T13:14:33Z"
+      "updated_at": "2026-12-19T15:07:57Z"
     },
     "nuvio_plugin_index": {
       "repository": "NuvioCommunity/plugins",
