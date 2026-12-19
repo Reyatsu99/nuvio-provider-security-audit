@@ -5,31 +5,67 @@
       "id": "all_in_one_scrapers",
       "repository": "NuvioPlugin/All-in-One-Nuvio",
       "branch": "main",
-      "role": "third-party compiled scraper-provider collection"
+      "role": "third-party compiled scraper-provider collection",
+      "monitor": [
+        "manifest.json",
+        "providers/**/*.js",
+        "issues",
+        "pull_requests",
+        "commits"
+      ]
     },
     {
       "id": "nuvio_mobile",
       "repository": "NuvioMedia/NuvioMobile",
       "branch": "main",
-      "role": "official Nuvio mobile client"
+      "role": "official Nuvio mobile client",
+      "monitor": [
+        "plugin parser",
+        "plugin runtime",
+        "QuickJS bindings",
+        "platform build source sets",
+        "releases",
+        "issues",
+        "commits"
+      ]
     },
     {
       "id": "nuvio_tv",
       "repository": "NuvioMedia/NuvioTV",
       "branch": "main",
-      "role": "official Nuvio Android TV client"
+      "role": "official Nuvio Android TV client",
+      "monitor": [
+        "plugin manager",
+        "plugin runtime",
+        "platform build source sets",
+        "releases",
+        "issues",
+        "commits"
+      ]
     },
     {
       "id": "nuvio_plugin_index",
       "repository": "NuvioCommunity/plugins",
       "branch": "main",
-      "role": "Nuvio ecosystem plugin/add-on directory"
+      "role": "Nuvio ecosystem plugin/add-on directory",
+      "monitor": [
+        "README.md",
+        "src/data/providers.json",
+        "data synchronization logic"
+      ]
     },
     {
       "id": "provider_reference",
       "repository": "onrcvndev/nuvio-providers",
       "branch": "main",
-      "role": "community provider implementation and development guide; unofficial reference"
+      "role": "community provider implementation and development guide; unofficial reference",
+      "monitor": [
+        "README.md",
+        "DOCUMENTATION.md",
+        "manifest.json",
+        "build.js",
+        "server.js"
+      ]
     }
   ],
   "web_sources": [
