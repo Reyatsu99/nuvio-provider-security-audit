@@ -7,7 +7,7 @@ Providers added: 0
 Providers removed: 0
 Providers modified: 0
 Providers unchanged: 66
-Repositories with new commits: 1
+Repositories with new commits: 0
 Literal hostnames added: 0
 Literal hostnames removed: 0
 
@@ -25,4 +25,4 @@ Literal hostnames removed: 0
 
 ## Repository commits
 
-- michat88/nuvio-providers: (new) -> 1f6fd4a3c40d31e9d7a8ed1322ce130d2635242f
+- None

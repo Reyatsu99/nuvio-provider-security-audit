@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:33:59.404291+00:00",
+  "generated_at": "2026-12-19T15:34:59.398946+00:00",
   "previous_upstream_commit": "3f09a6ff4360498895e622877af7a32212f75038",
   "current_upstream_commit": "3f09a6ff4360498895e622877af7a32212f75038",
   "providers": {
@@ -75,14 +75,7 @@
       "zinkmovies"
     ]
   },
-  "repositories_changed": [
-    {
-      "id": "michat88_provider_collection",
-      "repository": "michat88/nuvio-providers",
-      "previous_commit": null,
-      "current_commit": "1f6fd4a3c40d31e9d7a8ed1322ce130d2635242f"
-    }
-  ],
+  "repositories_changed": [],
   "hostnames_added": [],
   "hostnames_removed": []
 }
