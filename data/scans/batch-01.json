@@ -1,0 +1,340 @@
+{
+  "upstream_commit": "3f09a6ff4360498895e622877af7a32212f75038",
+  "batch": "01",
+  "provider_files": [
+    {
+      "path": "providers/1shows.js",
+      "blob_sha": "9f01c530862e808a362866f2030cc47ab70e288f",
+      "bytes": 53816,
+      "lines": 2,
+      "domains": [
+        "api.themoviedb.org",
+        "streamtape.com",
+        "www.1shows.org"
+      ],
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": true,
+        "base64": false,
+        "generated_identifiers": 2640,
+        "huge_one_line": true
+      }
+    },
+    {
+      "path": "providers/4khdhub.js",
+      "blob_sha": "f9b3fd230444743806c86aa9aa5284c746722e9c",
+      "bytes": 18427,
+      "lines": 491,
+      "domains": [
+        "4khdhub.click",
+        "api.themoviedb.org",
+        "raw.githubusercontent.com"
+      ],
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": true,
+        "generated_identifiers": 0,
+        "huge_one_line": false
+      }
+    },
+    {
+      "path": "providers/allanime.js",
+      "blob_sha": "525db1280a967f65c6effbb63db1644aad0dbbb1",
+      "bytes": 19281,
+      "lines": 1,
+      "domains": [
+        "allanime.day",
+        "api.themoviedb.org",
+        "graphql.anilist.co"
+      ],
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": true,
+        "base64": false,
+        "generated_identifiers": 789,
+        "huge_one_line": true
+      }
+    },
+    {
+      "path": "providers/allmovieland.js",
+      "blob_sha": "2d6079df27229b475797098c09a9f5c6dc4fb2cb",
+      "bytes": 14517,
+      "lines": 1,
+      "domains": [
+        "allmovieland.you"
+      ],
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 652,
+        "huge_one_line": true
+      }
+    },
+    {
+      "path": "providers/allwish.js",
+      "blob_sha": "aac3c86fbb6d10af8ed541e5a4c8c685213e8501",
+      "bytes": 28681,
+      "lines": 1,
+      "domains": [
+        "api.themoviedb.org",
+        "megaplay.buzz"
+      ],
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": true,
+        "base64": false,
+        "generated_identifiers": 1279,
+        "huge_one_line": true
+      }
+    },
+    {
+      "path": "providers/anidb.js",
+      "blob_sha": "e3ce809b7f80caa6dad056af275792bfc2165db8",
+      "bytes": 14671,
+      "lines": 2,
+      "domains": [
+        "api.themoviedb.org"
+      ],
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 740,
+        "huge_one_line": true
+      }
+    },
+    {
+      "path": "providers/anikototv.js",
+      "blob_sha": "1f5c486dfd436ac8632b23214d6660370fc24434",
+      "bytes": 20172,
+      "lines": 2,
+      "domains": [
+        "api.themoviedb.org",
+        "graphql.anilist.co"
+      ],
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 945,
+        "huge_one_line": true
+      }
+    },
+    {
+      "path": "providers/anime-sama.js",
+      "blob_sha": "771d287be338a704b826ed93f1c18ea28992da21",
+      "bytes": 274214,
+      "lines": 68,
+      "domains": [
+        "${a}",
+        "${a}${n}",
+        "${i}",
+        "anime-sama.to",
+        "api.themoviedb.org",
+        "arm.haglund.dev",
+        "github.com",
+        "lodash.com",
+        "npms.io",
+        "openjsf.org",
+        "sendvid.com",
+        "streamtape.com",
+        "underscorejs.org",
+        "v3-cinemeta.strem.io",
+        "video.sibnet.ru",
+        "vidmoly.me",
+        "vidoza.net",
+        "www.myvi.ru",
+        "www.themoviedb.org",
+        "younetu.org"
+      ],
+      "flags": {
+        "eval_or_function": true,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": true,
+        "generated_identifiers": 0,
+        "huge_one_line": false
+      }
+    },
+    {
+      "path": "providers/animedekho.js",
+      "blob_sha": "af522cdedae6d07707da6c99d67e003b5d47d269",
+      "bytes": 25853,
+      "lines": 696,
+      "domains": [
+        "abyssplayer.com",
+        "animedekho.app",
+        "api.themoviedb.org",
+        "blakiteapi.xyz",
+        "enc-dec.app",
+        "playhydrax.com",
+        "short.icu"
+      ],
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": true,
+        "generated_identifiers": 0,
+        "huge_one_line": false
+      }
+    },
+    {
+      "path": "providers/animekai.js",
+      "blob_sha": "bbc36809cdc88e867270f3cd7cd559868bea34bd",
+      "bytes": 24779,
+      "lines": 2,
+      "domains": [
+        "www3.anikai.cc"
+      ],
+      "flags": {
+        "eval_or_function": true,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 1309,
+        "huge_one_line": true
+      }
+    },
+    {
+      "path": "providers/animepahe.js",
+      "blob_sha": "374698a4b79ca96ee243c7f6777d9ac39d5de20c",
+      "bytes": 22879,
+      "lines": 594,
+      "domains": [
+        "${kwikurl.replace(",
+        "animepahe.com",
+        "animepahe.org",
+        "animepahe.pw",
+        "api.jikan.moe",
+        "api.themoviedb.org",
+        "id-mapping-api-malid.hf.space",
+        "kwik.cx",
+        "pahe.win"
+      ],
+      "flags": {
+        "eval_or_function": true,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": true,
+        "generated_identifiers": 0,
+        "huge_one_line": false
+      }
+    },
+    {
+      "path": "providers/animesalt.js",
+      "blob_sha": "2e79ac656b63f6ddaa1998c371437f8062e70518",
+      "bytes": 24632,
+      "lines": 626,
+      "domains": [
+        "abyssplayer.com",
+        "animesalt.cx",
+        "api.themoviedb.org",
+        "enc-dec.app",
+        "playhydrax.com",
+        "short.icu"
+      ],
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": true,
+        "base64": true,
+        "generated_identifiers": 0,
+        "huge_one_line": false
+      }
+    },
+    {
+      "path": "providers/animetsu.js",
+      "blob_sha": "14f3854fab676831ed0b1131277416c0c9decea1",
+      "bytes": 22545,
+      "lines": 2,
+      "domains": [
+        "aiometadata.elfhosted.com",
+        "animetsu.live",
+        "api.themoviedb.org",
+        "api4.thetvdb.com",
+        "graphql.anilist.co"
+      ],
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 1031,
+        "huge_one_line": true
+      }
+    },
+    {
+      "path": "providers/animeworld.js",
+      "blob_sha": "56b276e7a700c0400d30fe4e59d66e40c56c90a8",
+      "bytes": 11372,
+      "lines": 2,
+      "domains": [
+        "play.zephyrix.top",
+        "watchanimeworld.top"
+      ],
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 562,
+        "huge_one_line": true
+      }
+    },
+    {
+      "path": "providers/animezey.js",
+      "blob_sha": "1dab7e5706ac8e580026a80a3e007e3919ec5a71",
+      "bytes": 47785,
+      "lines": 2,
+      "domains": [],
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 2387,
+        "huge_one_line": true
+      }
+    }
+  ]
+}
