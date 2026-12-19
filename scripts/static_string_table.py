@@ -243,7 +243,8 @@ def decode_source(src: str):
                 seen.add(host); urls.append({"host":host,"example":value,"source_offset":item["source_offset"]})
     return {"status":"partial" if calls else "table_extracted_no_calls","decoder":dec,
             "table_length":len(table),"rotation_count":rotations,"rotation_method":rotation_method,
-            "rotation_applied":bool(rotations),"rotation_verified":rotation_method == "checksum-verified static rotation",\n            "table_base64_decoded":encoded_table,"decoded_call_count":len(calls),"strings":calls,
+            "rotation_applied":bool(rotations),"rotation_verified":rotation_method == "checksum-verified static rotation",
+            "table_base64_decoded":encoded_table,"decoded_call_count":len(calls),"strings":calls,
             "decoded_url_hosts":urls,
             "unresolved":"Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."}
 
