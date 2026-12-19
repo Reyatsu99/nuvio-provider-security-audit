@@ -1,0 +1,60 @@
+import json
+import subprocess
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SCRIPTS = ROOT / "scripts"
+
+class StaticToolTests(unittest.TestCase):
+    def run_script(self, script, *args):
+        return subprocess.run(
+            [sys.executable, str(SCRIPTS / script), *map(str, args)],
+            check=True, capture_output=True, text=True,
+        )
+
+    def test_scanner_distinguishes_eval_marker_from_call(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "sample.js").write_text(
+                'const marker = "eval(function(p,a,c,k,e,d))";\n'
+                'eval(userControlledInput);\n'
+                'Atomics.wait(view, 0, 0, 100);\n',
+                encoding="utf-8",
+            )
+            result = json.loads(self.run_script("scan_providers.py", root).stdout)
+            rules = {item["rule"] for item in result["findings"]}
+            self.assertIn("dynamic-eval", rules)
+            self.assertIn("blocking-wait", rules)
+            self.assertNotIn("function-constructor", rules)
+
+    def test_domain_extractor(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "sample.js").write_text(
+                'const endpoint = "https://api.example.test/path";\n',
+                encoding="utf-8",
+            )
+            result = json.loads(self.run_script("extract_domains.py", root).stdout)
+            self.assertEqual(result["domain_count"], 1)
+            self.assertEqual(result["domains"][0]["host"], "api.example.test")
+
+    def test_manifest_validator(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "providers").mkdir()
+            (root / "providers" / "a.js").write_text("// fixture\n", encoding="utf-8")
+            manifest = {"name": "fixture", "scrapers": [{
+                "id": "a", "filename": "providers/a.js", "enabled": True,
+                "contentLanguage": ["EN"]
+            }]}
+            (root / "manifest.json").write_text(json.dumps(manifest), encoding="utf-8")
+            result = json.loads(self.run_script("validate_manifest.py", root).stdout)
+            rules = {item["rule"] for item in result["issues"]}
+            self.assertIn("missing-formats", rules)
+            self.assertIn("non-lowercase-language-tag", rules)
+
+if __name__ == "__main__":
+    unittest.main()
