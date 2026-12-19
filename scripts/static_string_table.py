@@ -83,7 +83,7 @@ def safe_number(expr: str, object_maps=None):
     return value if isinstance(value,int) and abs(value) <= 10**9 else None
 
 def find_decoder(src: str):
-    for m in re.finditer(rf"\bfunction\s+({IDENT})\s*\(\s*({IDENT})\s*\)\s*\{{", src):
+    for m in re.finditer(rf"\bfunction\s+({IDENT})\s*\(\s*({IDENT})(?:\s*,[^)]*)?\)\s*\{{", src):
         name,arg=m.group(1),m.group(2); body=src[m.end():m.end()+2200]
         off=re.search(rf"\b{re.escape(arg)}\s*=\s*{re.escape(arg)}\s*-\s*({NUMBER})",body)
         lookup=re.search(rf"\b({IDENT})\s*\(\s*\)\s*\[\s*{re.escape(arg)}\s*\]",body)
