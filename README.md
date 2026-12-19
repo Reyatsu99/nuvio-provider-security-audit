@@ -14,6 +14,7 @@ Independent, reproducible static security, privacy, and reliability review of pr
 - [Threat model](docs/threat-model.md)
 - [Initial manual observations](docs/findings/initial-observations.md)
 - [Remote configuration supply-chain review](docs/findings/remote-config-dependencies.md)
+- [External decryption service data-flow review](docs/findings/external-decryption-service.md)
 
 ## Snapshot details
 
