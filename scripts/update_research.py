@@ -400,7 +400,7 @@ def main():
         "Decoded strings are not proof of reachability or runtime behavior. This report contains hostnames only, not full decoded string contents. See [the methodology](../docs/static-string-table-tool.md).",
         "",
     ])
-    (output / "string-table-summary.md").write_text("\\n".join(string_table_md), encoding="utf-8")
+    (output / "string-table-summary.md").write_text("\n".join(string_table_md), encoding="utf-8")
     write_json(output / "change-summary.json", {"generated_at": stamp, **changes})
 
     markdown = [
