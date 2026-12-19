@@ -21,7 +21,8 @@ class StaticToolTests(unittest.TestCase):
             (root / "sample.js").write_text(
                 'const marker = "eval(function(p,a,c,k,e,d))";\n'
                 'eval(userControlledInput);\n'
-                'Atomics.wait(view, 0, 0, 100);\n',
+                'Atomics.wait(view, 0, 0, 100);\n'
+                'const uri = decodeURIComponent(value);\n',
                 encoding="utf-8",
             )
             result = json.loads(self.run_script("scan_providers.py", root).stdout)
@@ -29,6 +30,18 @@ class StaticToolTests(unittest.TestCase):
             self.assertIn("dynamic-eval", rules)
             self.assertIn("blocking-wait", rules)
             self.assertNotIn("function-constructor", rules)
+            self.assertNotIn("external-decryption-api", rules)
+
+    def test_external_decryption_api_variable_is_flagged(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "sample.js").write_text(
+                "const response = fetch(DECRYPT_API + endpoint);\n",
+                encoding="utf-8",
+            )
+            result = json.loads(self.run_script("scan_providers.py", root).stdout)
+            rules = {item["rule"] for item in result["findings"]}
+            self.assertIn("external-decryption-api", rules)
 
     def test_domain_extractor(self):
         with tempfile.TemporaryDirectory() as tmp:
