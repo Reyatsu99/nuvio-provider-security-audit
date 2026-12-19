@@ -20,6 +20,7 @@ These files preserve the original manual audit snapshot. The refreshed, automati
 - [Plugin settings credential-storage review](docs/findings/plugin-settings-are-not-a-secret-vault.md)
 - [MovieBox and VidFast deep static review](docs/findings/moviebox-and-vidfast-deep-review.md)
 - [Peachify and VixSrc deep static review](docs/findings/peachify-and-vixsrc-deep-review.md)
+- [Static string-table triage tool](docs/static-string-table-tool.md)
 - [Current official runtime architecture](docs/runtime-architecture.md)
 - [Research source register](docs/research-sources.md)
 - [Reddit community research snapshot](docs/reddit-community-research.md)
@@ -61,6 +62,7 @@ python scripts/validate_manifest.py PATH_TO_PROVIDER_REPOSITORY
 python scripts/scan_providers.py PATH_TO_PROVIDER_REPOSITORY --json-out audit-results.json --markdown-out audit-results.md
 python scripts/extract_domains.py PATH_TO_PROVIDER_REPOSITORY --out domains.json
 python scripts/detect_obfuscation.py PATH_TO_PROVIDER_REPOSITORY --out obfuscation.json
+python scripts/static_string_table.py PATH_TO_PROVIDER_REPOSITORY --out string-table-triage.json
 python -m unittest discover -s tests -v
 ```
 
