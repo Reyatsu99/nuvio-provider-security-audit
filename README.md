@@ -49,6 +49,7 @@ These files preserve the original manual audit snapshot. The refreshed, automati
 - [Latest static scan summary](latest/scan-summary.json)
 - [Latest source findings](latest/source-scan-findings.json)
 - [Latest static string-table triage](latest/string-table-summary.json)
+- [Readable decoded-provider report](latest/string-table-summary.md)
 - [Latest GitHub issue tracker](latest/github-issues.json)
 - [Latest Reddit digest](latest/reddit/README.md)
 
