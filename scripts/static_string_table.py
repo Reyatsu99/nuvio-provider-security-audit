@@ -264,7 +264,7 @@ def decode_source(src: str):
             "rotation_applied":bool(rotations),"rotation_verified":rotation_method == "checksum-verified static rotation",
             "table_base64_decoded":encoded_table,"decoded_call_count":len(calls),"strings":calls,
             "decoded_url_hosts":urls,
-            "unresolved":"Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."}
+            "unresolved":"Only recognized literal-bounded or checksum-verified rotations and safe numeric expressions are resolved. Check reachability and surrounding control flow manually."}
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
