@@ -7,6 +7,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPTS = ROOT / "scripts"
+sys.path.insert(0, str(SCRIPTS))
+import update_research
 
 class StaticToolTests(unittest.TestCase):
     def run_script(self, script, *args):
@@ -79,6 +81,11 @@ class StaticToolTests(unittest.TestCase):
             rules = {item["rule"] for item in result["issues"]}
             self.assertIn("missing-formats", rules)
             self.assertIn("non-lowercase-language-tag", rules)
+
+    def test_updater_domain_parser_ignores_template_placeholders(self):
+        self.assertEqual(update_research.safe_host("https://api.example.test/path"), "api.example.test")
+        self.assertIsNone(update_research.safe_host("https://$host/path"))
+        self.assertIsNone(update_research.safe_host("https://api.$zone/path"))
 
 if __name__ == "__main__":
     unittest.main()
