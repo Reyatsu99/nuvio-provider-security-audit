@@ -2,54 +2,56 @@
 
 Independent, reproducible static security, privacy, and reliability review of providers in the [Nuvio All-in-One plugin](https://github.com/NuvioPlugin/All-in-One-Nuvio).
 
-> **Status:** Initial project scaffold. Findings are preliminary static-analysis observations, not proof of malicious behaviour. No provider is executed by this project.
+> **Current baseline:** 66 of 66 provider files were fetched and heuristically triaged at upstream commit `3f09a6ff4360498895e622877af7a32212f75038`. This is static triage, not a full behavioural audit or a malware verdict.
 
-## Goals
+## Baseline artifacts
 
-- Inventory provider source files and their external dependencies.
-- Flag potentially risky patterns for human review: dynamic code execution, storage/cookie access, embedded credentials, external decryption services, redirects, and blocking waits.
-- Make review scope and evidence explicit, including what has **not** been audited.
-- Run safe, deterministic static checks in CI without executing provider code or contacting provider endpoints.
-
-## Current audit baseline
-
-The earlier manual review covered the manifest and a readable subset of provider files, with deeper triage of Peachify, VixSrc, DesiFlix, MovieBox, VidSrc, and VidLink. Many other provider files are heavily compressed or obfuscated and remain unreviewed at the behavioural level.
-
-See:
+- [Pinned provider inventory](data/provider-inventory.json) — manifest metadata and Git blob SHA for every provider file.
+- [External hostname inventory](data/domain-inventory.json) — 122 distinct literal hostnames and the provider files that reference them.
+- [Static scan summary](data/scan-summary.json) — heuristic pattern hits across the pinned snapshot.
+- [Per-provider scan batches](data/scans/) — source sizes, blob SHAs, literal domains, and triage indicators.
 - [Methodology](docs/methodology.md)
 - [Threat model](docs/threat-model.md)
-- [Initial observations](docs/findings/initial-observations.md)
-- [Provider inventory](data/provider-inventory.json)
+- [Initial manual observations](docs/findings/initial-observations.md)
 
-The inventory is a starting point, not a claim that all providers have been audited.
+## Snapshot details
+
+- Upstream repository: `NuvioPlugin/All-in-One-Nuvio`
+- Branch: `main`
+- Commit: `3f09a6ff4360498895e622877af7a32212f75038`
+- Manifest blob: `6cd7241cdd8ef6b597e7704f2ee6de4657fc83a1`
+- Manifest providers: 66; enabled: 66
+- Source files fetched and scanned: 66
+- Literal hostnames extracted: 122
+- Duplicate provider IDs/paths: none in this snapshot
+- Manifest structural observations: NetMirror has no `formats` field; one language tag is not lowercase (`Ita`).
 
 ## Run locally
 
-Requires Python 3.10+; no third-party packages are required.
+Requires Python 3.10+; no third-party packages are required. Clone/download the upstream provider repository so that `manifest.json` and `providers/` are under the same root.
 
 ```bash
+python scripts/validate_manifest.py PATH_TO_PROVIDER_REPOSITORY
 python scripts/scan_providers.py PATH_TO_PROVIDER_REPOSITORY --json-out audit-results.json --markdown-out audit-results.md
 python scripts/extract_domains.py PATH_TO_PROVIDER_REPOSITORY --out domains.json
 python scripts/detect_obfuscation.py PATH_TO_PROVIDER_REPOSITORY --out obfuscation.json
+python -m unittest discover -s tests -v
 ```
 
-These tools read source as text only. They do not import, evaluate, or execute JavaScript.
+The scripts read source as text only. They do not import, evaluate, or execute JavaScript, resolve DNS, or contact provider endpoints.
 
-## Severity and interpretation
+## Important interpretation
 
-A flagged pattern is a **review lead**, not a vulnerability verdict. Severity depends on context, reachability, data flow, user consent, and the provider runtime. Reports should include file path, line, evidence, impact, confidence, and remediation.
-
-## Responsible use
-
-This repository is for defensive code review and transparency. Do not use it to harass maintainers, bypass access controls, or make unsupported accusations. Verify findings against the exact source revision before publishing or reporting them upstream.
+A flagged pattern is a **review lead**, not a vulnerability verdict. Some source strings contain examples of remote-page JavaScript (for example, an `eval(function...)` unpacker marker) or regex text that resembles an HTML sink. Those should not be counted as executable behaviour without manual context review. Crypto and Base64 references may be normal protocol implementation. Obfuscation is a reviewability concern, not proof of malicious intent.
 
 ## Scope limitations
 
-- Static analysis only unless a finding explicitly says otherwise.
-- No live playback, endpoint probing, traffic interception, or runtime instrumentation is performed by the included scripts.
-- Third-party APIs and domains may change independently of this repository.
-- Do not commit API keys, tokens, personal data, copyrighted provider payloads, or private logs.
+- Static analysis only; no live playback, endpoint probing, traffic interception, or runtime instrumentation.
+- Literal URL extraction misses constructed, encoded, relative, or remotely supplied destinations.
+- Domain presence does not establish ownership, safety, or malicious intent.
+- Provider source and remote configuration may change after the pinned snapshot.
+- No provider is certified safe or malicious by this project.
 
-## Contributing
+## Responsible use
 
-See [CONTRIBUTING.md](CONTRIBUTING.md).
+This repository is for defensive code review and transparency. Verify every claim against the exact source revision and preserve minimal evidence. Do not publish API keys, tokens, cookies, personal data, or private logs. See [CONTRIBUTING.md](CONTRIBUTING.md).
