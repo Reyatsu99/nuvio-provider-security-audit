@@ -54,6 +54,10 @@ The runtime defines a 60-second execution timeout and a maximum of 10 concurrent
 
 Security implication: a local plugin is executable code running inside the app's embedded JavaScript runtime, with access to host-provided capabilities. It is not equivalent to a passive metadata-only HTTP add-on. A repository manifest should therefore be treated as a code trust decision.
 
+## Credential-storage note
+
+The inspected full-build mobile source stores ordinary scraper settings in Android SharedPreferences and iOS NSUserDefaults, then exposes them to the plugin as SCRAPER_SETTINGS. The settings key is scraper-ID scoped, not profile-scoped, in the inspected storage methods. These settings should not be treated as a secure credential vault. See [the dedicated credential-storage finding](findings/plugin-settings-are-not-a-secret-vault.md) and open [NuvioMobile issue #3052](https://github.com/NuvioMedia/NuvioMobile/issues/3052), which proposes opt-in secure credential storage.
+
 ## Research/testing checklist
 
 For every provider compatibility or security claim, record:
