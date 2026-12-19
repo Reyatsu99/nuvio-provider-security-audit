@@ -51,8 +51,7 @@ The refresh workflow runs every 12 hours and can also be started manually from G
 Requires Python 3.10+; no third-party packages are required. The refresh script fetches the current configured GitHub sources itself.
 
 ```bash
-python scripts/update_research.py
-python scripts/collect_reddit.py
+python scripts/run_research.py
 python scripts/validate_manifest.py PATH_TO_PROVIDER_REPOSITORY
 python scripts/scan_providers.py PATH_TO_PROVIDER_REPOSITORY --json-out audit-results.json --markdown-out audit-results.md
 python scripts/extract_domains.py PATH_TO_PROVIDER_REPOSITORY --out domains.json
