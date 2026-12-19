@@ -201,9 +201,7 @@ def find_checksum_rotation(src: str, table_name: str, decoder: str, offset: int,
     encoded = "decodeURIComponent" in src and "fromCharCode" in src and "charAt" in src and "indexOf" in src
     for rotations in range(len(raw_table)):
         rotated = raw_table[rotations:] + raw_table[:rotations]
-        decoded = [_decode_obfuscated_value(x, encoded) for x in rotated]
-        if any(x is None for x in decoded):
-            continue
+        decoded = [(_decode_obfuscated_value(x, encoded) if encoded else x) or x for x in rotated]
         value = _eval_checksum(tree, decoder_names, offset, decoded, object_maps)
         if value is not None and abs(value - target) < 1e-9:
             return rotations, "checksum-verified static rotation", encoded
