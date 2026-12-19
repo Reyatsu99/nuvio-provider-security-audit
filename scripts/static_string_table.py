@@ -256,7 +256,8 @@ def decode_source(src: str):
         value=item["value"]
         if re.match(r"^https?://",value,re.I):
             host=(urlparse(value).hostname or "").lower()
-            if host and host not in seen:
+            valid_host = bool(host and re.fullmatch(r"(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\\.)+[a-z]{2,63}", host))
+            if valid_host and host not in seen:
                 seen.add(host); urls.append({"host":host,"example":value,"source_offset":item["source_offset"]})
     return {"status":"partial" if calls else "table_extracted_no_calls","decoder":dec,"decoder_aliases":sorted(decoder_names),
             "table_length":len(table),"rotation_count":rotations,"rotation_method":rotation_method,
