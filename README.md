@@ -47,6 +47,7 @@ These files preserve the original manual audit snapshot. The refreshed, automati
 - [Latest hostname inventory](latest/domain-inventory.json)
 - [Latest static scan summary](latest/scan-summary.json)
 - [Latest source findings](latest/source-scan-findings.json)
+- [Latest static string-table triage](latest/string-table-summary.json)
 - [Latest GitHub issue tracker](latest/github-issues.json)
 - [Latest Reddit digest](latest/reddit/README.md)
 
