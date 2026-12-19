@@ -382,8 +382,16 @@ def main():
         + "- Providers scanned: " + str(len(inventory)) + "/" + str(len(providers)) + "\n"
         + "- Literal hostnames: " + str(len(domain_refs)) + "\n"
         + "- Fetch errors: " + str(len(errors)) + "\n\n"
+        + "## Reports\n\n"
+        + "- [Provider inventory](provider-inventory.json)\n"
+        + "- [Domain inventory](domain-inventory.json)\n"
+        + "- [Static scan summary](scan-summary.json)\n"
+        + "- [Source-level pattern findings](source-scan-findings.json)\n"
+        + "- [Provider and source changes](change-summary.md)\n"
+        + "- [GitHub issues](github-issues.json)\n"
+        + "- [Reddit digest](reddit/README.md)\n\n"
         + "Provider code was downloaded as text only. It was not executed; no provider endpoints were probed. "
-        + "See change-summary.md, the JSON reports and GitHub issue snapshot for evidence and limitations.\n",
+        + "A pattern match is a review lead, not a vulnerability or malware verdict.\n",
         encoding="utf-8",
     )
     if errors:
