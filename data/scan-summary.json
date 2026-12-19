@@ -1,6 +1,6 @@
 {
   "upstream_commit": "3f09a6ff4360498895e622877af7a32212f75038",
-  "scan_version": 2,
+  "scan_version": 3,
   "provider_count": 66,
   "scanned_count": 66,
   "unique_literal_hostnames": 122,
@@ -51,13 +51,6 @@
         "uhdmovies",
         "vidrock",
         "zinkmovies"
-      ]
-    },
-    "external_decode_reference": {
-      "provider_count": 2,
-      "providers": [
-        "1shows",
-        "vidfast"
       ]
     },
     "promise_race_timeout": {
@@ -230,6 +223,12 @@
         "xpass",
         "zinkmovies"
       ]
+    },
+    "external_decryption_api": {
+      "provider_count": 1,
+      "providers": [
+        "vidfast"
+      ]
     }
   },
   "important_limitations": [
@@ -238,8 +237,9 @@
     "No provider code was executed.",
     "Generated identifiers and long lines indicate reviewability issues, not malicious behaviour.",
     "Crypto and Base64 may be legitimate protocol operations.",
-    "Some dynamic-code and HTML patterns may occur in quoted strings; inspect the exact source context."
+    "This is regex-based triage, not AST analysis or a complete data-flow audit."
   ],
-  "interpretation_note": "Version 2 uses a negative lookbehind to avoid matching eval/function markers immediately inside quoted strings. Remaining matches still require manual review; this is not an AST-based JavaScript analysis.",
-  "previous_pass_note": "Supersedes the first-pass heuristic summary. See docs/findings/initial-observations.md for manually reviewed false-positive examples."
+  "interpretation_note": "The eval/function marker string false positives have been reduced by excluding matches immediately inside quotes. One Function constructor match in Anime-Sama occurs in bundled utility code as Function('return this')() for global-object detection; this does not appear to evaluate provider-controlled input. An innerHTML match in HDHub4U is part of a regex string parsing remote HTML, not an assignment to the provider runtime DOM.",
+  "remote_configuration_note": "14 providers reference mutable raw GitHub JSON domain/URL configuration. A further GitHub URL in Anime-Sama appears to identify EventEmitter2 and is not included in that count. See docs/findings/remote-config-dependencies.md.",
+  "external_decryption_note": "VidFast contains a DECRYPT_API constant and POSTs text obtained from a fetched page to that endpoint. The endpoint string is obfuscated; the hostname and exact data provenance require further deobfuscation. The broad decode heuristic was narrowed to avoid flagging ordinary decodeURIComponent calls."
 }
