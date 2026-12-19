@@ -1,6 +1,6 @@
 # Static string-table triage
 
-Generated: 2026-12-19T15:30:03.656861+00:00
+Generated: 2026-12-19T15:33:59.404291+00:00
 Upstream commit: 3f09a6ff4360498895e622877af7a32212f75038
 
 - Provider files examined: 66

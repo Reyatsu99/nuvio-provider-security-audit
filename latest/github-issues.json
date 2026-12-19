@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-19T15:30:03.656861+00:00",
+  "generated_at": "2026-12-19T15:33:59.404291+00:00",
   "repositories": [
     {
       "repository": "NuvioPlugin/All-in-One-Nuvio",
-      "fetched_at": "2026-12-19T15:30:03.656861+00:00",
+      "fetched_at": "2026-12-19T15:33:59.404291+00:00",
       "open_issues": [
         {
           "number": 59,
@@ -289,7 +289,7 @@
     },
     {
       "repository": "NuvioMedia/NuvioMobile",
-      "fetched_at": "2026-12-19T15:30:03.656861+00:00",
+      "fetched_at": "2026-12-19T15:33:59.404291+00:00",
       "open_issues": [
         {
           "number": 3083,
@@ -483,7 +483,7 @@
     },
     {
       "repository": "NuvioMedia/NuvioTV",
-      "fetched_at": "2026-12-19T15:30:03.656861+00:00",
+      "fetched_at": "2026-12-19T15:33:59.404291+00:00",
       "open_issues": [
         {
           "number": 5357,
@@ -642,6 +642,11 @@
           ]
         }
       ]
+    },
+    {
+      "repository": "michat88/nuvio-providers",
+      "fetched_at": "2026-12-19T15:33:59.404291+00:00",
+      "open_issues": []
     }
   ]
 }

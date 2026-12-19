@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:30:03.656861+00:00",
+  "generated_at": "2026-12-19T15:33:59.404291+00:00",
   "repositories": {
     "all_in_one_scrapers": {
       "repository": "NuvioPlugin/All-in-One-Nuvio",
@@ -80,6 +80,20 @@
       "stars": 1,
       "forks": 0,
       "updated_at": "2026-11-04T17:25:33Z"
+    },
+    "michat88_provider_collection": {
+      "repository": "michat88/nuvio-providers",
+      "role": "unofficial third-party provider collection; separate manifest and static-audit scope",
+      "branch": "main",
+      "default_branch": "main",
+      "latest_commit": "1f6fd4a3c40d31e9d7a8ed1322ce130d2635242f",
+      "commit_date": "2025-12-30T03:09:50Z",
+      "commit_url": "https://github.com/michat88/nuvio-providers/commit/1f6fd4a3c40d31e9d7a8ed1322ce130d2635242f",
+      "latest_release": null,
+      "repository_url": "https://github.com/michat88/nuvio-providers",
+      "stars": 11,
+      "forks": 5,
+      "updated_at": "2026-08-28T09:16:50Z"
     }
   },
   "upstream_tree_sha": "3f09a6ff4360498895e622877af7a32212f75038"

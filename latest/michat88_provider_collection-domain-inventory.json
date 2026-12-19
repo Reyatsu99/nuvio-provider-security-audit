@@ -1,0 +1,415 @@
+{
+  "generated_at": "2026-12-19T15:33:59.404291+00:00",
+  "upstream_repository": "michat88/nuvio-providers",
+  "upstream_commit": "1f6fd4a3c40d31e9d7a8ed1322ce130d2635242f",
+  "provider_files_scanned": 29,
+  "unique_literal_hostnames": 51,
+  "domains": [
+    {
+      "host": "4khdhub.fans",
+      "provider_count": 1,
+      "providers": [
+        "4khdhub"
+      ]
+    },
+    {
+      "host": "a.111477.xyz",
+      "provider_count": 1,
+      "providers": [
+        "dahmermovies"
+      ]
+    },
+    {
+      "host": "aesdec.nuvioapp.space",
+      "provider_count": 4,
+      "providers": [
+        "castle",
+        "vidnest",
+        "vidnest-anime",
+        "vidrock"
+      ]
+    },
+    {
+      "host": "animekai.to",
+      "provider_count": 1,
+      "providers": [
+        "animekai"
+      ]
+    },
+    {
+      "host": "api.ani.zip",
+      "provider_count": 1,
+      "providers": [
+        "vidnest-anime"
+      ]
+    },
+    {
+      "host": "api.fstcy.com",
+      "provider_count": 1,
+      "providers": [
+        "castle"
+      ]
+    },
+    {
+      "host": "api.streamflix.app",
+      "provider_count": 1,
+      "providers": [
+        "streamflix"
+      ]
+    },
+    {
+      "host": "api.themoviedb.org",
+      "provider_count": 26,
+      "providers": [
+        "4khdhub",
+        "adimoviebox",
+        "animekai",
+        "castle",
+        "cinevibe",
+        "dahmermovies",
+        "dvdplay",
+        "hdhub4u",
+        "hdrezka",
+        "idlix",
+        "kisskh",
+        "mallumv",
+        "mapple",
+        "moviesmod",
+        "netmirror",
+        "showbox",
+        "streamflix",
+        "uhdmovies",
+        "videasy",
+        "vidlink",
+        "vidnest",
+        "vidnest-anime",
+        "vidrock",
+        "vixsrc",
+        "watch32",
+        "xprime"
+      ]
+    },
+    {
+      "host": "api.videasy.net",
+      "provider_count": 1,
+      "providers": [
+        "videasy"
+      ]
+    },
+    {
+      "host": "api2.videasy.net",
+      "provider_count": 1,
+      "providers": [
+        "videasy"
+      ]
+    },
+    {
+      "host": "backend.vidnest.fun",
+      "provider_count": 2,
+      "providers": [
+        "vidnest",
+        "vidnest-anime"
+      ]
+    },
+    {
+      "host": "backend.xprime.tv",
+      "provider_count": 1,
+      "providers": [
+        "xprime"
+      ]
+    },
+    {
+      "host": "cinevibe.asia",
+      "provider_count": 1,
+      "providers": [
+        "cinevibe"
+      ]
+    },
+    {
+      "host": "cloudnestra.com",
+      "provider_count": 1,
+      "providers": [
+        "vidsrc"
+      ]
+    },
+    {
+      "host": "driveleech.net",
+      "provider_count": 1,
+      "providers": [
+        "uhdmovies"
+      ]
+    },
+    {
+      "host": "driveseed.org",
+      "provider_count": 2,
+      "providers": [
+        "moviesmod",
+        "uhdmovies"
+      ]
+    },
+    {
+      "host": "dvdplay.skin",
+      "provider_count": 1,
+      "providers": [
+        "dvdplay"
+      ]
+    },
+    {
+      "host": "enc-dec.app",
+      "provider_count": 6,
+      "providers": [
+        "animekai",
+        "mapple",
+        "videasy",
+        "vidlink",
+        "xprime",
+        "yflix"
+      ]
+    },
+    {
+      "host": "febapi.nuvioapp.space",
+      "provider_count": 1,
+      "providers": [
+        "showbox"
+      ]
+    },
+    {
+      "host": "fmoviesunblocked.net",
+      "provider_count": 1,
+      "providers": [
+        "adimoviebox"
+      ]
+    },
+    {
+      "host": "graphql.anilist.co",
+      "provider_count": 2,
+      "providers": [
+        "animekai",
+        "vidnest-anime"
+      ]
+    },
+    {
+      "host": "hdhub4u.frl",
+      "provider_count": 1,
+      "providers": [
+        "hdhub4u"
+      ]
+    },
+    {
+      "host": "hdrezka.ag",
+      "provider_count": 1,
+      "providers": [
+        "hdrezka"
+      ]
+    },
+    {
+      "host": "image.tmdb.org",
+      "provider_count": 1,
+      "providers": [
+        "videasy"
+      ]
+    },
+    {
+      "host": "imgcdn.media",
+      "provider_count": 1,
+      "providers": [
+        "netmirror"
+      ]
+    },
+    {
+      "host": "kisskh.ovh",
+      "provider_count": 1,
+      "providers": [
+        "kisskh"
+      ]
+    },
+    {
+      "host": "links.modpro.blog",
+      "provider_count": 2,
+      "providers": [
+        "moviesmod",
+        "uhdmovies"
+      ]
+    },
+    {
+      "host": "localhost",
+      "provider_count": 1,
+      "providers": [
+        "vidrock"
+      ]
+    },
+    {
+      "host": "mallumv.fit",
+      "provider_count": 1,
+      "providers": [
+        "mallumv"
+      ]
+    },
+    {
+      "host": "mapple.uk",
+      "provider_count": 1,
+      "providers": [
+        "mapple"
+      ]
+    },
+    {
+      "host": "moviebox.ph",
+      "provider_count": 1,
+      "providers": [
+        "adimoviebox"
+      ]
+    },
+    {
+      "host": "moviesmod.chat",
+      "provider_count": 1,
+      "providers": [
+        "moviesmod"
+      ]
+    },
+    {
+      "host": "net51.cc",
+      "provider_count": 1,
+      "providers": [
+        "netmirror"
+      ]
+    },
+    {
+      "host": "pixeldrain.com",
+      "provider_count": 1,
+      "providers": [
+        "hdhub4u"
+      ]
+    },
+    {
+      "host": "pixeldrain.net",
+      "provider_count": 2,
+      "providers": [
+        "dvdplay",
+        "mallumv"
+      ]
+    },
+    {
+      "host": "raw.githubusercontent.com",
+      "provider_count": 6,
+      "providers": [
+        "hdhub4u",
+        "moviesmod",
+        "myflixer-extractor",
+        "uhdmovies",
+        "watch32",
+        "xprime"
+      ]
+    },
+    {
+      "host": "script.google.com",
+      "provider_count": 3,
+      "providers": [
+        "kisskh",
+        "myflixer-extractor",
+        "watch32"
+      ]
+    },
+    {
+      "host": "sub.wyzie.ru",
+      "provider_count": 1,
+      "providers": [
+        "vixsrc"
+      ]
+    },
+    {
+      "host": "tv10.idlixku.com",
+      "provider_count": 1,
+      "providers": [
+        "idlix"
+      ]
+    },
+    {
+      "host": "uhdmovies.email",
+      "provider_count": 1,
+      "providers": [
+        "uhdmovies"
+      ]
+    },
+    {
+      "host": "v3-cinemeta.strem.io",
+      "provider_count": 1,
+      "providers": [
+        "hdhub4u"
+      ]
+    },
+    {
+      "host": "videasy.net",
+      "provider_count": 1,
+      "providers": [
+        "videasy"
+      ]
+    },
+    {
+      "host": "videostr.net",
+      "provider_count": 2,
+      "providers": [
+        "myflixer-extractor",
+        "watch32"
+      ]
+    },
+    {
+      "host": "vidlink.pro",
+      "provider_count": 1,
+      "providers": [
+        "vidlink"
+      ]
+    },
+    {
+      "host": "vidnest.fun",
+      "provider_count": 2,
+      "providers": [
+        "vidnest",
+        "vidnest-anime"
+      ]
+    },
+    {
+      "host": "vidrock.net",
+      "provider_count": 1,
+      "providers": [
+        "vidrock"
+      ]
+    },
+    {
+      "host": "vidsrc.xyz",
+      "provider_count": 1,
+      "providers": [
+        "vidsrc"
+      ]
+    },
+    {
+      "host": "vixsrc.to",
+      "provider_count": 1,
+      "providers": [
+        "vixsrc"
+      ]
+    },
+    {
+      "host": "watch32.sx",
+      "provider_count": 2,
+      "providers": [
+        "myflixer-extractor",
+        "watch32"
+      ]
+    },
+    {
+      "host": "xprime.tv",
+      "provider_count": 1,
+      "providers": [
+        "xprime"
+      ]
+    },
+    {
+      "host": "yflix.to",
+      "provider_count": 1,
+      "providers": [
+        "yflix"
+      ]
+    }
+  ],
+  "extraction_note": "Literal HTTP(S) hostnames only; constructed and encoded destinations may be missed."
+}
