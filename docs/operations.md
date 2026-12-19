@@ -20,7 +20,7 @@ The Reddit collector writes:
 - latest/reddit/index.json
 - latest/reddit/README.md
 
-The collector uses public RSS search metadata only. Reddit may rate-limit anonymous requests. This is recorded and does not invalidate the GitHub source snapshot.
+The collector tries Reddit RSS/JSON and a search-index RSS fallback. Reddit may block or rate-limit anonymous access; this is recorded and does not invalidate the GitHub source snapshot. A separate manually curated Reddit research document preserves useful posts found during web research.
 
 ## GitHub Actions
 
@@ -51,7 +51,6 @@ The static CI workflow separately runs unit tests on code changes.
 
     git clone https://github.com/Reyatsu99/nuvio-provider-security-audit.git
     cd nuvio-provider-security-audit
-    python -m unittest discover -s tests -v
     python scripts/run_research.py
 
 The project has no third-party Python package dependencies. Git and Python 3.10+ are sufficient for local static research. On Windows, use py -3 scripts/run_research.py; on Linux/macOS, use python3 scripts/run_research.py. A Makefile is also provided for Linux/macOS.
