@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "github_repositories": [
+    {
+      "id": "all_in_one_scrapers",
+      "repository": "NuvioPlugin/All-in-One-Nuvio",
+      "branch": "main",
+      "role": "third-party compiled scraper-provider collection"
+    },
+    {
+      "id": "nuvio_mobile",
+      "repository": "NuvioMedia/NuvioMobile",
+      "branch": "main",
+      "role": "official Nuvio mobile client"
+    },
+    {
+      "id": "nuvio_tv",
+      "repository": "NuvioMedia/NuvioTV",
+      "branch": "main",
+      "role": "official Nuvio Android TV client"
+    },
+    {
+      "id": "nuvio_plugin_index",
+      "repository": "NuvioCommunity/plugins",
+      "branch": "main",
+      "role": "Nuvio ecosystem plugin/add-on directory"
+    },
+    {
+      "id": "provider_reference",
+      "repository": "onrcvndev/nuvio-providers",
+      "branch": "main",
+      "role": "community provider implementation and development guide; unofficial reference"
+    }
+  ],
+  "web_sources": [
+    {
+      "id": "addon_protocol",
+      "url": "https://nuvio.tv/docs/addon-protocol",
+      "kind": "official documentation",
+      "scope": "Stremio-compatible HTTP add-on protocol"
+    },
+    {
+      "id": "official_site",
+      "url": "https://nuvio.tv",
+      "kind": "official website",
+      "scope": "product and release information"
+    }
+  ],
+  "reddit_feeds": [
+    {
+      "subreddit": "Nuvio",
+      "query": "Nuvio",
+      "scope": "official-client experience, app bugs, metadata, player and policy context",
+      "note": "Respect subreddit rule against scraper/provider troubleshooting."
+    },
+    {
+      "subreddit": "nuvioaddons",
+      "query": "Nuvio OR provider OR addon OR plugin",
+      "scope": "unofficial community addon/provider discussion",
+      "note": "Community reports are unverified leads, not technical proof."
+    }
+  ],
+  "collection_policy": {
+    "interval_hours": 12,
+    "reddit_lookback": "month",
+    "no_provider_execution": true,
+    "no_provider_endpoint_probing": true,
+    "no_author_or_profile_collection": true,
+    "redact_secrets": true,
+    "report_source_dates": true
+  }
+}
