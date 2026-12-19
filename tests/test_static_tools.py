@@ -67,6 +67,17 @@ class StaticToolTests(unittest.TestCase):
             self.assertEqual(result["domain_count"], 1)
             self.assertEqual(result["domains"][0]["host"], "api.example.test")
 
+    def test_domain_extractor_ignores_template_placeholders(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "sample.js").write_text(
+                'const template = "https://$host/path";\n'
+                'const real = "https://real.example.test/path";\n',
+                encoding="utf-8",
+            )
+            result = json.loads(self.run_script("extract_domains.py", root).stdout)
+            self.assertEqual([item["host"] for item in result["domains"]], ["real.example.test"])
+
     def test_manifest_validator(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
