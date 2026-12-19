@@ -1,12 +1,72 @@
 {
-  "generated_at": "2026-12-19T15:16:53.407435+00:00",
+  "generated_at": "2026-12-19T15:22:11.128493+00:00",
   "upstream_commit": "3f09a6ff4360498895e622877af7a32212f75038",
   "tool_version": 2,
   "execution": "none",
   "provider_files_examined": 66,
   "providers_with_supported_tables": 51,
   "providers_with_decoded_calls": 51,
-  "decoded_url_hosts": [],
+  "decoded_url_hosts": [
+    "a.111477.xyz",
+    "aiometadata.elfhosted.com",
+    "all-wish.me",
+    "allanime.day",
+    "allmanga.to",
+    "anidb.app",
+    "api.",
+    "api.allanime.day",
+    "api.jikan.moe",
+    "api.speedracelight.com",
+    "api.themoviedb.org",
+    "api.viduki.net",
+    "api4.thetvdb.com",
+    "arm.haglund.dev",
+    "bollywood.eu.org",
+    "cinefreak.nl",
+    "cinemacity.cc",
+    "enc-dec.app",
+    "gd.kmhd.eu",
+    "graphql.anilist.co",
+    "hdghartv.cc",
+    "hindmovie.icu",
+    "hubcloud.foo",
+    "i-arch-400.keymi417exx.com",
+    "id-mapping-api-malid.hf.space",
+    "id-mapping-api-showbox-proxy.hf.space",
+    "kisskh.nl",
+    "m4uplay.store",
+    "megacloud.bloggy.click",
+    "megaplay.buzz",
+    "molop.art",
+    "movieshunt.run",
+    "movix.",
+    "new2.movies4u.clinic",
+    "new4.zinkcloud.net",
+    "new5.cinecloud.site",
+    "new5.filepress.wiki",
+    "onlykdrama.shop",
+    "p.111477.xyz",
+    "panel.watchkaroabhi.com",
+    "persianstremio.vercel.app",
+    "player.sgsgsgsr.site",
+    "player.vidlove.cc",
+    "raw.githubusercontent.com",
+    "swiftstream.top",
+    "torrentio.strem.fun",
+    "usa.eat-peach.sbs",
+    "uwu.eat-peach.sbs",
+    "vegamovies.mq",
+    "vidfast.vc",
+    "vidlink.pro",
+    "vidrock.net",
+    "vidsrc.me",
+    "vidwish.live",
+    "www.febbox.com",
+    "www.themoviedb.org",
+    "www.topcartoons.tv",
+    "www.vidking.net",
+    "youtu-chan.com"
+  ],
   "providers": [
     {
       "provider_id": "allanime",
@@ -18,12 +78,38 @@
         "offset": 323
       },
       "table_length": 131,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 81,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 119,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "allanime.day",
+          "example": "https://allanime.day",
+          "source_offset": 1454
+        },
+        {
+          "host": "api.allanime.day",
+          "example": "https://api.allanime.day/api",
+          "source_offset": 1484
+        },
+        {
+          "host": "allmanga.to",
+          "example": "https://allmanga.to",
+          "source_offset": 8264
+        },
+        {
+          "host": "youtu-chan.com",
+          "example": "https://youtu-chan.com",
+          "source_offset": 9563
+        },
+        {
+          "host": "arm.haglund.dev",
+          "example": "https://arm.haglund.dev/api/v2/themoviedb?id=",
+          "source_offset": 13071
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -50,12 +136,23 @@
         "offset": 459
       },
       "table_length": 180,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 93,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 165,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "api.viduki.net",
+          "example": "https://api.viduki.net",
+          "source_offset": 4983
+        },
+        {
+          "host": "gd.kmhd.eu",
+          "example": "https://gd.kmhd.eu/file/",
+          "source_offset": 33874
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -68,12 +165,33 @@
         "offset": 175
       },
       "table_length": 189,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 106,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 228,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "all-wish.me",
+          "example": "https://all-wish.me",
+          "source_offset": 2396
+        },
+        {
+          "host": "api.themoviedb.org",
+          "example": "https://api.themoviedb.org/3/find/",
+          "source_offset": 6261
+        },
+        {
+          "host": "megaplay.buzz",
+          "example": "https://megaplay.buzz/stream/getSources?id=",
+          "source_offset": 20242
+        },
+        {
+          "host": "player.sgsgsgsr.site",
+          "example": "https://player.sgsgsgsr.site/",
+          "source_offset": 23190
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -86,12 +204,18 @@
         "offset": 366
       },
       "table_length": 107,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 41,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 110,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "api.themoviedb.org",
+          "example": "https://api.themoviedb.org/3",
+          "source_offset": 1681
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -118,12 +242,33 @@
         "offset": 313
       },
       "table_length": 101,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 56,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 130,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "api4.thetvdb.com",
+          "example": "https://api4.thetvdb.com/v4/login",
+          "source_offset": 4935
+        },
+        {
+          "host": "api.themoviedb.org",
+          "example": "https://api.themoviedb.org/3/",
+          "source_offset": 5826
+        },
+        {
+          "host": "arm.haglund.dev",
+          "example": "https://arm.haglund.dev/api/v2/tmdb?id=",
+          "source_offset": 9468
+        },
+        {
+          "host": "aiometadata.elfhosted.com",
+          "example": "https://aiometadata.elfhosted.com/stremio/80d082c4-6e99-4c97-a67d-3d9e242685ce/meta/series/",
+          "source_offset": 14972
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -136,12 +281,23 @@
         "offset": 169
       },
       "table_length": 82,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 71,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 93,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "anidb.app",
+          "example": "https://anidb.app",
+          "source_offset": 1378
+        },
+        {
+          "host": "api.themoviedb.org",
+          "example": "https://api.themoviedb.org/3/tv/",
+          "source_offset": 2316
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -196,12 +352,33 @@
         "offset": 428
       },
       "table_length": 110,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 53,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 150,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "swiftstream.top",
+          "example": "https://swiftstream.top/proxy",
+          "source_offset": 1760
+        },
+        {
+          "host": "raw.githubusercontent.com",
+          "example": "https://raw.githubusercontent.com/SaurabhKaperwan/Utils/refs/heads/main/urls.json",
+          "source_offset": 2482
+        },
+        {
+          "host": "api.themoviedb.org",
+          "example": "https://api.themoviedb.org/3/tv/",
+          "source_offset": 12219
+        },
+        {
+          "host": "api4.thetvdb.com",
+          "example": "https://api4.thetvdb.com/v4/search?query=",
+          "source_offset": 12900
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -214,12 +391,18 @@
         "offset": 446
       },
       "table_length": 55,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 18,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 22,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "api.themoviedb.org",
+          "example": "https://api.themoviedb.org/3/",
+          "source_offset": 8072
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -246,12 +429,18 @@
         "offset": 134
       },
       "table_length": 102,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 69,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 109,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "api.themoviedb.org",
+          "example": "https://api.themoviedb.org/3",
+          "source_offset": 3247
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -264,12 +453,18 @@
         "offset": 349
       },
       "table_length": 170,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 159,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 118,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "api.themoviedb.org",
+          "example": "https://api.themoviedb.org/3",
+          "source_offset": 1423
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -282,10 +477,10 @@
         "offset": 485
       },
       "table_length": 92,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 3,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 54,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
@@ -300,12 +495,18 @@
         "offset": 480
       },
       "table_length": 155,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 148,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 217,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "api.themoviedb.org",
+          "example": "https://api.themoviedb.org/3",
+          "source_offset": 3268
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -318,12 +519,23 @@
         "offset": 109
       },
       "table_length": 78,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 40,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 80,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "api.speedracelight.com",
+          "example": "https://api.speedracelight.com",
+          "source_offset": 2723
+        },
+        {
+          "host": "api.themoviedb.org",
+          "example": "https://api.themoviedb.org/3/",
+          "source_offset": 12809
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -336,12 +548,23 @@
         "offset": 155
       },
       "table_length": 108,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 51,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 80,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "cinefreak.nl",
+          "example": "https://cinefreak.nl",
+          "source_offset": 1623
+        },
+        {
+          "host": "new5.cinecloud.site",
+          "example": "https://new5.cinecloud.site",
+          "source_offset": 1654
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -354,10 +577,10 @@
         "offset": 326
       },
       "table_length": 56,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 31,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 16,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
@@ -372,12 +595,18 @@
         "offset": 142
       },
       "table_length": 204,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 62,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 273,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "cinemacity.cc",
+          "example": "https://cinemacity.cc/",
+          "source_offset": 48734
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -390,12 +619,18 @@
         "offset": 372
       },
       "table_length": 129,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 101,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 94,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "api.themoviedb.org",
+          "example": "https://api.themoviedb.org/3",
+          "source_offset": 2014
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -408,12 +643,23 @@
         "offset": 338
       },
       "table_length": 60,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 54,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 72,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "p.111477.xyz",
+          "example": "https://p.111477.xyz/bulk?u=",
+          "source_offset": 2542
+        },
+        {
+          "host": "api.themoviedb.org",
+          "example": "https://api.themoviedb.org/3/",
+          "source_offset": 7823
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -426,12 +672,18 @@
         "offset": 324
       },
       "table_length": 57,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 3,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 65,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "a.111477.xyz",
+          "example": "https://a.111477.xyz",
+          "source_offset": 1337
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -444,12 +696,23 @@
         "offset": 264
       },
       "table_length": 53,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 23,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 59,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "panel.watchkaroabhi.com",
+          "example": "https://panel.watchkaroabhi.com",
+          "source_offset": 4490
+        },
+        {
+          "host": "molop.art",
+          "example": "https://molop.art/",
+          "source_offset": 4653
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -462,12 +725,18 @@
         "offset": 361
       },
       "table_length": 94,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 92,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 91,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "api.themoviedb.org",
+          "example": "https://api.themoviedb.org/3/",
+          "source_offset": 8793
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -494,12 +763,18 @@
         "offset": 193
       },
       "table_length": 74,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 28,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 110,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "api.themoviedb.org",
+          "example": "https://api.themoviedb.org/3/",
+          "source_offset": 13563
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -512,12 +787,18 @@
         "offset": 287
       },
       "table_length": 89,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 21,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 91,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "bollywood.eu.org",
+          "example": "https://bollywood.eu.org/",
+          "source_offset": 11814
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -530,12 +811,18 @@
         "offset": 471
       },
       "table_length": 68,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 52,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 78,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "hdghartv.cc",
+          "example": "https://hdghartv.cc",
+          "source_offset": 4716
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -562,12 +849,43 @@
         "offset": 382
       },
       "table_length": 125,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 54,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 152,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "megaplay.buzz",
+          "example": "https://megaplay.buzz",
+          "source_offset": 6795
+        },
+        {
+          "host": "vidwish.live",
+          "example": "https://vidwish.live",
+          "source_offset": 6825
+        },
+        {
+          "host": "megacloud.bloggy.click",
+          "example": "https://megacloud.bloggy.click",
+          "source_offset": 6857
+        },
+        {
+          "host": "api.themoviedb.org",
+          "example": "https://api.themoviedb.org/3/",
+          "source_offset": 7756
+        },
+        {
+          "host": "id-mapping-api-malid.hf.space",
+          "example": "https://id-mapping-api-malid.hf.space/api/resolve?id=",
+          "source_offset": 9206
+        },
+        {
+          "host": "api.jikan.moe",
+          "example": "https://api.jikan.moe/v4/anime?q=",
+          "source_offset": 9594
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -580,12 +898,23 @@
         "offset": 313
       },
       "table_length": 127,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 51,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 119,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "hindmovie.icu",
+          "example": "https://hindmovie.icu",
+          "source_offset": 2369
+        },
+        {
+          "host": "api.themoviedb.org",
+          "example": "https://api.themoviedb.org/3/find/",
+          "source_offset": 6902
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -598,12 +927,23 @@
         "offset": 277
       },
       "table_length": 88,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 73,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 95,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "graphql.anilist.co",
+          "example": "https://graphql.anilist.co",
+          "source_offset": 4017
+        },
+        {
+          "host": "api.themoviedb.org",
+          "example": "https://api.themoviedb.org/3/",
+          "source_offset": 6838
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -630,12 +970,18 @@
         "offset": 448
       },
       "table_length": 109,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 62,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 87,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "api.themoviedb.org",
+          "example": "https://api.themoviedb.org/3",
+          "source_offset": 3517
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -676,12 +1022,18 @@
         "offset": 291
       },
       "table_length": 119,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 110,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 114,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "movieshunt.run",
+          "example": "https://movieshunt.run",
+          "source_offset": 1522
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -694,12 +1046,23 @@
         "offset": 300
       },
       "table_length": 115,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 40,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 99,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "new2.movies4u.clinic",
+          "example": "https://new2.movies4u.clinic",
+          "source_offset": 5505
+        },
+        {
+          "host": "m4uplay.store",
+          "example": "https://m4uplay.store",
+          "source_offset": 17941
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -712,12 +1075,18 @@
         "offset": 126
       },
       "table_length": 71,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 58,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 21,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "movix.",
+          "example": "https://movix.",
+          "source_offset": 7137
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -730,12 +1099,18 @@
         "offset": 153
       },
       "table_length": 58,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 33,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 60,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "api.",
+          "example": "https://api.",
+          "source_offset": 4147
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -762,12 +1137,18 @@
         "offset": 364
       },
       "table_length": 78,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 69,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 51,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "persianstremio.vercel.app",
+          "example": "https://persianstremio.vercel.app",
+          "source_offset": 1514
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -780,12 +1161,28 @@
         "offset": 203
       },
       "table_length": 1356,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 276,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 179,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "usa.eat-peach.sbs",
+          "example": "https://usa.eat-peach.sbs",
+          "source_offset": 709728
+        },
+        {
+          "host": "uwu.eat-peach.sbs",
+          "example": "https://uwu.eat-peach.sbs",
+          "source_offset": 709860
+        },
+        {
+          "host": "api.themoviedb.org",
+          "example": "https://api.themoviedb.org/3/find/",
+          "source_offset": 718156
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -798,12 +1195,18 @@
         "offset": 124
       },
       "table_length": 74,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 68,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 74,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "api.themoviedb.org",
+          "example": "https://api.themoviedb.org/3/tv/",
+          "source_offset": 6762
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -816,10 +1219,10 @@
         "offset": 491
       },
       "table_length": 76,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 24,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 24,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
@@ -834,12 +1237,23 @@
         "offset": 420
       },
       "table_length": 169,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 107,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 99,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "id-mapping-api-showbox-proxy.hf.space",
+          "example": "https://id-mapping-api-showbox-proxy.hf.space/api/media",
+          "source_offset": 1721
+        },
+        {
+          "host": "www.febbox.com",
+          "example": "https://www.febbox.com/mbp/to_share_page?box_type=",
+          "source_offset": 16964
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -852,12 +1266,23 @@
         "offset": 154
       },
       "table_length": 50,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 39,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 52,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "www.topcartoons.tv",
+          "example": "https://www.topcartoons.tv",
+          "source_offset": 1323
+        },
+        {
+          "host": "api.themoviedb.org",
+          "example": "https://api.themoviedb.org/3/",
+          "source_offset": 4117
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -870,12 +1295,18 @@
         "offset": 120
       },
       "table_length": 89,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 54,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 53,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "torrentio.strem.fun",
+          "example": "https://torrentio.strem.fun",
+          "source_offset": 4183
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -888,12 +1319,23 @@
         "offset": 442
       },
       "table_length": 82,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 64,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 54,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "vidrock.net",
+          "example": "https://vidrock.net",
+          "source_offset": 1562
+        },
+        {
+          "host": "api.themoviedb.org",
+          "example": "https://api.themoviedb.org/3/",
+          "source_offset": 11941
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -920,12 +1362,33 @@
         "offset": 184
       },
       "table_length": 183,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 167,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 192,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "vegamovies.mq",
+          "example": "https://vegamovies.mq",
+          "source_offset": 2737
+        },
+        {
+          "host": "raw.githubusercontent.com",
+          "example": "https://raw.githubusercontent.com/SaurabhKaperwan/Utils/refs/heads/main/urls.json",
+          "source_offset": 2818
+        },
+        {
+          "host": "hubcloud.foo",
+          "example": "https://hubcloud.foo",
+          "source_offset": 14909
+        },
+        {
+          "host": "api.themoviedb.org",
+          "example": "https://api.themoviedb.org/3/",
+          "source_offset": 20785
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -938,12 +1401,28 @@
         "offset": 391
       },
       "table_length": 76,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 27,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 65,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "vidlink.pro",
+          "example": "https://vidlink.pro",
+          "source_offset": 4623
+        },
+        {
+          "host": "enc-dec.app",
+          "example": "https://enc-dec.app/api",
+          "source_offset": 4652
+        },
+        {
+          "host": "api.themoviedb.org",
+          "example": "https://api.themoviedb.org/3/",
+          "source_offset": 6482
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -956,12 +1435,28 @@
         "offset": 446
       },
       "table_length": 108,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 73,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 81,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "api.themoviedb.org",
+          "example": "https://api.themoviedb.org/3",
+          "source_offset": 1517
+        },
+        {
+          "host": "api.speedracelight.com",
+          "example": "https://api.speedracelight.com",
+          "source_offset": 1549
+        },
+        {
+          "host": "www.vidking.net",
+          "example": "https://www.vidking.net",
+          "source_offset": 1670
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -974,12 +1469,23 @@
         "offset": 253
       },
       "table_length": 94,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 9,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 105,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "api.themoviedb.org",
+          "example": "https://api.themoviedb.org/3/",
+          "source_offset": 15572
+        },
+        {
+          "host": "vidsrc.me",
+          "example": "https://vidsrc.me/embed/",
+          "source_offset": 17112
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -992,12 +1498,18 @@
         "offset": 251
       },
       "table_length": 1862,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 465,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 884,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "api.themoviedb.org",
+          "example": "https://api.themoviedb.org/3/find/",
+          "source_offset": 1030988
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -1010,12 +1522,23 @@
         "offset": 243
       },
       "table_length": 80,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 41,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 82,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "vidfast.vc",
+          "example": "https://vidfast.vc",
+          "source_offset": 2484
+        },
+        {
+          "host": "enc-dec.app",
+          "example": "https://enc-dec.app/api",
+          "source_offset": 2512
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -1028,12 +1551,18 @@
         "offset": 405
       },
       "table_length": 72,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 68,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 55,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "player.vidlove.cc",
+          "example": "https://player.vidlove.cc/",
+          "source_offset": 1611
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -1046,10 +1575,10 @@
         "offset": 388
       },
       "table_length": 70,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 52,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 89,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
@@ -1064,12 +1593,28 @@
         "offset": 113
       },
       "table_length": 117,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 86,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 114,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "new4.zinkcloud.net",
+          "example": "https://new4.zinkcloud.net/server-handler.php",
+          "source_offset": 15321
+        },
+        {
+          "host": "i-arch-400.keymi417exx.com",
+          "example": "https://i-arch-400.keymi417exx.com/",
+          "source_offset": 21721
+        },
+        {
+          "host": "api.themoviedb.org",
+          "example": "https://api.themoviedb.org/3/",
+          "source_offset": 26523
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -1082,12 +1627,28 @@
         "offset": 233
       },
       "table_length": 87,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 46,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 18,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "onlykdrama.shop",
+          "example": "https://onlykdrama.shop",
+          "source_offset": 654
+        },
+        {
+          "host": "www.themoviedb.org",
+          "example": "https://www.themoviedb.org",
+          "source_offset": 680
+        },
+        {
+          "host": "new5.filepress.wiki",
+          "example": "https://new5.filepress.wiki",
+          "source_offset": 714
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -1100,12 +1661,28 @@
         "offset": 438
       },
       "table_length": 90,
-      "rotation_count": 0,
-      "rotation_method": "no supported static rotation loop",
-      "rotation_verified": false,
-      "table_base64_decoded": false,
+      "rotation_count": 85,
+      "rotation_method": "checksum-verified static rotation",
+      "rotation_verified": true,
+      "table_base64_decoded": true,
       "decoded_call_count": 112,
-      "decoded_url_hosts": [],
+      "decoded_url_hosts": [
+        {
+          "host": "kisskh.nl",
+          "example": "https://kisskh.nl",
+          "source_offset": 2186
+        },
+        {
+          "host": "api4.thetvdb.com",
+          "example": "https://api4.thetvdb.com/v4/login",
+          "source_offset": 10869
+        },
+        {
+          "host": "api.themoviedb.org",
+          "example": "https://api.themoviedb.org/3/tv/",
+          "source_offset": 11771
+        }
+      ],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
