@@ -9,9 +9,9 @@ import static_string_table
 
 class StaticStringTableTests(unittest.TestCase):
     def test_direct_table_and_numeric_decoder(self):
-        source = String.raw`function dec(i){i=i-0x10;return arr()[i];}
+        source = r"""function dec(i){i=i-0x10;return arr()[i];}
         var arr=function(){return ["alpha","https:\\x2f\\x2fexample.test","omega"];};
-        const host=dec(0x11);`
+        const host=dec(0x11);"""
         result = static_string_table.decode_source(source)
         self.assertEqual(result["status"], "partial")
         self.assertEqual(result["strings"][0]["value"], "https://example.test")
