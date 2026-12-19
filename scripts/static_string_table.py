@@ -136,18 +136,18 @@ def _js_parse_int(value):
     except ValueError:
         return None
 
-def _eval_checksum(node, decoder, offset, table, object_maps):
+def _eval_checksum(node, decoder_names, offset, table, object_maps):
     if isinstance(node, ast.Expression):
-        return _eval_checksum(node.body, decoder, offset, table, object_maps)
+        return _eval_checksum(node.body, decoder_names, offset, table, object_maps)
     if isinstance(node, ast.Constant) and type(node.value) in (int, float):
         return node.value
     if isinstance(node, ast.UnaryOp) and isinstance(node.op, (ast.UAdd, ast.USub)):
-        v = _eval_checksum(node.operand, decoder, offset, table, object_maps)
+        v = _eval_checksum(node.operand, decoder_names, offset, table, object_maps)
         if v is None: return None
         return v if isinstance(node.op, ast.UAdd) else -v
     if isinstance(node, ast.BinOp) and isinstance(node.op, (ast.Add, ast.Sub, ast.Mult, ast.Div, ast.FloorDiv, ast.Mod)):
-        a = _eval_checksum(node.left, decoder, offset, table, object_maps)
-        b = _eval_checksum(node.right, decoder, offset, table, object_maps)
+        a = _eval_checksum(node.left, decoder_names, offset, table, object_maps)
+        b = _eval_checksum(node.right, decoder_names, offset, table, object_maps)
         if a is None or b is None or (isinstance(node.op, (ast.Div, ast.FloorDiv, ast.Mod)) and b == 0): return None
         if isinstance(node.op, ast.Add): return a + b
         if isinstance(node.op, ast.Sub): return a - b
@@ -157,7 +157,7 @@ def _eval_checksum(node, decoder, offset, table, object_maps):
         return a % b
     if isinstance(node, ast.Call) and isinstance(node.func, ast.Name) and node.func.id == "parseInt" and len(node.args) == 1:
         inner = node.args[0]
-        if not (isinstance(inner, ast.Call) and isinstance(inner.func, ast.Name) and inner.func.id == decoder and len(inner.args) == 1):
+        if not (isinstance(inner, ast.Call) and isinstance(inner.func, ast.Name) and inner.func.id in decoder_names and len(inner.args) == 1):
             return None
         arg = inner.args[0]
         if isinstance(arg, ast.Constant) and type(arg.value) is int:
@@ -196,13 +196,15 @@ def find_checksum_rotation(src: str, table_name: str, decoder: str, offset: int,
         return None
     target = int(iife.group(3), 0)
     object_maps = _numeric_object_maps(body)
+    decoder_names = {decoder}
+    decoder_names.update(m.group(1) for m in re.finditer(rf"\b({IDENT})\s*=\s*{re.escape(decoder)}\b", body))
     encoded = "decodeURIComponent" in src and "fromCharCode" in src and "charAt" in src and "indexOf" in src
     for rotations in range(len(raw_table)):
         rotated = raw_table[rotations:] + raw_table[:rotations]
         decoded = [_decode_obfuscated_value(x, encoded) for x in rotated]
         if any(x is None for x in decoded):
             continue
-        value = _eval_checksum(tree, decoder, offset, decoded, object_maps)
+        value = _eval_checksum(tree, decoder_names, offset, decoded, object_maps)
         if value is not None and abs(value - target) < 1e-9:
             return rotations, "checksum-verified static rotation", encoded
     return None
