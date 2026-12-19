@@ -12,6 +12,7 @@ The GitHub updater downloads the latest configured repository metadata, pins the
 - latest/domain-inventory.json
 - latest/scan-summary.json
 - latest/source-scan-findings.json
+- latest/change-summary.md and latest/change-summary.json (provider, repository-commit and hostname deltas)
 
 The Reddit collector writes:
 - latest/reddit/Nuvio.json
