@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.cache/
+.pytest_cache/
+.coverage
+htmlcov/
+audit-results.json
+audit-results.md
+domains.json
+obfuscation.json
