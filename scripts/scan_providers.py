@@ -20,7 +20,7 @@ RULES = [
      "Synchronous Atomics.wait can block the calling thread."),
     ("remote-github-config", "medium", re.compile(r"""https?://(?:raw\.githubusercontent\.com|github\.com)/[^\s"']+"""),
      "Remote GitHub dependency; review pinning, integrity, and change control."),
-    ("external-decryption-api", "medium", re.compile(r"""(?i)(?:https?://[^\s"']{0,200}(?:decrypt|decoder)|\b(?:DECRYPT|DECODER)_API\b)"""),
+    ("external-decryption-api", "medium", re.compile(r"""(?i)(?:enc-dec\.app|https?://[^\s"']{0,200}(?:decrypt|decoder)|\b(?:DECRYPT|DECODER)_API\b)"""),
      "Possible external decryption API; trace exactly what data is transmitted."),
     ("promise-race-timeout", "low", re.compile(r"""Promise\.race\s*\("""),
      "A timeout race may not cancel the underlying network request."),
