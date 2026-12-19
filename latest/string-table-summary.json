@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:22:11.128493+00:00",
+  "generated_at": "2026-12-19T15:24:09.950496+00:00",
   "upstream_commit": "3f09a6ff4360498895e622877af7a32212f75038",
   "tool_version": 2,
   "execution": "none",
@@ -13,7 +13,6 @@
     "allanime.day",
     "allmanga.to",
     "anidb.app",
-    "api.",
     "api.allanime.day",
     "api.jikan.moe",
     "api.speedracelight.com",
@@ -39,7 +38,6 @@
     "megaplay.buzz",
     "molop.art",
     "movieshunt.run",
-    "movix.",
     "new2.movies4u.clinic",
     "new4.zinkcloud.net",
     "new5.cinecloud.site",
@@ -1080,13 +1078,7 @@
       "rotation_verified": true,
       "table_base64_decoded": true,
       "decoded_call_count": 21,
-      "decoded_url_hosts": [
-        {
-          "host": "movix.",
-          "example": "https://movix.",
-          "source_offset": 7137
-        }
-      ],
+      "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
@@ -1104,13 +1096,7 @@
       "rotation_verified": true,
       "table_base64_decoded": true,
       "decoded_call_count": 60,
-      "decoded_url_hosts": [
-        {
-          "host": "api.",
-          "example": "https://api.",
-          "source_offset": 4147
-        }
-      ],
+      "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
