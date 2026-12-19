@@ -6,27 +6,27 @@ import re
 from pathlib import Path
 
 RULES = [
-    ("dynamic-eval", "high", re.compile(r"""(?<!["'])\\beval\\s*\\("""),
+    ("dynamic-eval", "high", re.compile(r"""(?<!["'])\beval\s*\("""),
      "Possible executable eval call; inspect context and data flow."),
-    ("function-constructor", "high", re.compile(r"""(?<!["'])\\b(?:new\\s+)?Function\\s*\\("""),
+    ("function-constructor", "high", re.compile(r"""(?<!["'])\b(?:new\s+)?Function\s*\("""),
      "Possible Function constructor; inspect whether executable or a string marker."),
-    ("browser-storage", "medium", re.compile(r"""\\b(?:localStorage|sessionStorage|document\\.cookie)\\b"""),
+    ("browser-storage", "medium", re.compile(r"""\b(?:localStorage|sessionStorage|document\.cookie)\b"""),
      "Inspect what information is read or written and whether it leaves the device."),
-    ("credential-like", "medium", re.compile(r"""(?i)(?:api[_-]?key|access[_-]?token|client[_-]?secret)\\s*[:=]\\s*["']?[A-Za-z0-9_./+=-]{12,}"""),
+    ("credential-like", "medium", re.compile(r"""(?i)(?:api[_-]?key|access[_-]?token|client[_-]?secret)\s*[:=]\s*["']?[A-Za-z0-9_./+=-]{12,}"""),
      "Credential-like assignment; validate whether public, restricted, or secret."),
-    ("html-sink", "medium", re.compile(r"""\\.innerHTML\\s*="""),
+    ("html-sink", "medium", re.compile(r"""\.innerHTML\s*="""),
      "HTML assignment sink; trace whether input is trusted or sanitized."),
-    ("blocking-wait", "high", re.compile(r"""\\bAtomics\\.wait\\s*\\("""),
+    ("blocking-wait", "high", re.compile(r"""\bAtomics\.wait\s*\("""),
      "Synchronous Atomics.wait can block the calling thread."),
-    ("remote-github-config", "medium", re.compile(r"""https?://(?:raw\\.githubusercontent\\.com|github\\.com)/[^\\s"']+"""),
+    ("remote-github-config", "medium", re.compile(r"""https?://(?:raw\.githubusercontent\.com|github\.com)/[^\s"']+"""),
      "Remote GitHub dependency; review pinning, integrity, and change control."),
-    ("external-decode-reference", "medium", re.compile(r"""(?i)(?:https?://[^\\s"']{0,200}(?:decrypt|decode)|(?:decrypt|decode)[^\\n]{0,120}https?://)"""),
+    ("external-decode-reference", "medium", re.compile(r"""(?i)(?:https?://[^\s"']{0,200}(?:decrypt|decode)|(?:decrypt|decode)[^\n]{0,120}https?://)"""),
      "Possible external decoder/decryption service; trace transmitted data."),
-    ("promise-race-timeout", "low", re.compile(r"""Promise\\.race\\s*\\("""),
+    ("promise-race-timeout", "low", re.compile(r"""Promise\.race\s*\("""),
      "A timeout race may not cancel the underlying network request."),
-    ("abort-timeout", "low", re.compile(r"""AbortSignal\\.timeout\\s*\\("""),
+    ("abort-timeout", "low", re.compile(r"""AbortSignal\.timeout\s*\("""),
      "Check runtime support and whether cancellation reaches the actual request."),
-    ("legacy-hash", "low", re.compile(r"""(?i)\\b(?:md5|sha1)\\b"""),
+    ("legacy-hash", "low", re.compile(r"""(?i)\b(?:md5|sha1)\b"""),
      "Legacy hash reference; determine whether used for security or protocol compatibility."),
 ]
 EXTS = {".js", ".mjs", ".cjs", ".ts"}
@@ -62,7 +62,7 @@ def main():
     }
     rendered = json.dumps(report, indent=2)
     if args.json_out:
-        args.json_out.write_text(rendered + "\\n", encoding="utf-8")
+        args.json_out.write_text(rendered + "\n", encoding="utf-8")
     else:
         print(rendered)
     if args.markdown_out:
@@ -71,7 +71,7 @@ def main():
         rows.extend("| {} | {} | {} | {} |".format(
             item["file"], item["line"], item["rule"], item["severity_hint"])
             for item in findings)
-        args.markdown_out.write_text("\\n".join(rows) + "\\n", encoding="utf-8")
+        args.markdown_out.write_text("\n".join(rows) + "\n", encoding="utf-8")
 
 if __name__ == "__main__":
     main()
