@@ -1,0 +1,309 @@
+{
+  "upstream_commit": "3f09a6ff4360498895e622877af7a32212f75038",
+  "batch": "02",
+  "provider_files": [
+    {
+      "path": "providers/anizone.js",
+      "blob_sha": "4adac706180d16390fab4adf836b33423de98083",
+      "bytes": 29139,
+      "lines": 801,
+      "domains": [
+        "anizone.to",
+        "api.ani.zip",
+        "api.jikan.moe",
+        "api.themoviedb.org",
+        "arm.haglund.dev",
+        "cinemeta-live.strem.io",
+        "v3-cinemeta.strem.io"
+      ],
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 0,
+        "huge_one_line": false
+      }
+    },
+    {
+      "path": "providers/castle.js",
+      "blob_sha": "ca94234401d95be8b6a6878c15bcdd966c4bdd14",
+      "bytes": 23481,
+      "lines": 2,
+      "domains": [
+        "api.hlowb.com"
+      ],
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": true,
+        "generated_identifiers": 1012,
+        "huge_one_line": true
+      }
+    },
+    {
+      "path": "providers/cineby.js",
+      "blob_sha": "1d4ee611ab10d580dcbbbc1b866b87a1e46b454d",
+      "bytes": 19736,
+      "lines": 2,
+      "domains": [
+        "api.themoviedb.org",
+        "raw.githubusercontent.com",
+        "www.cineby.at"
+      ],
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": true,
+        "generated_identifiers": 985,
+        "huge_one_line": true
+      }
+    },
+    {
+      "path": "providers/cinefreak.js",
+      "blob_sha": "d2a3074c9d02a62c5907728cdfcf15c8679d0d87",
+      "bytes": 30268,
+      "lines": 2,
+      "domains": [
+        "api.themoviedb.org",
+        "cinefreak.nl"
+      ],
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": true,
+        "generated_identifiers": 1578,
+        "huge_one_line": true
+      }
+    },
+    {
+      "path": "providers/cinemacity.js",
+      "blob_sha": "83bf253fbd3e7d789e403bb084a98c974dde027b",
+      "bytes": 49155,
+      "lines": 2,
+      "domains": [
+        "animemapping.realbestia.com",
+        "api.themoviedb.org"
+      ],
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": true,
+        "generated_identifiers": 2431,
+        "huge_one_line": true
+      }
+    },
+    {
+      "path": "providers/ctgmovies.js",
+      "blob_sha": "2b586b846faf802fab628f984e05fc41b1961313",
+      "bytes": 24938,
+      "lines": 2,
+      "domains": [
+        "cockpit.103.109.92.178.nip.io",
+        "ctgmovies.com"
+      ],
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 1304,
+        "huge_one_line": true
+      }
+    },
+    {
+      "path": "providers/dahmermovies-4k.js",
+      "blob_sha": "36eff02ac020ef94c9775a58802cc5039a37e417",
+      "bytes": 7831,
+      "lines": 1,
+      "domains": [
+        "api.themoviedb.org"
+      ],
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 364,
+        "huge_one_line": true
+      }
+    },
+    {
+      "path": "providers/dahmermovies.js",
+      "blob_sha": "c44961df08b82b7a45ef9888f2b58f6fe7c9d774",
+      "bytes": 8460,
+      "lines": 1,
+      "domains": [
+        "a.111477.xyz"
+      ],
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 382,
+        "huge_one_line": true
+      }
+    },
+    {
+      "path": "providers/desiflix.js",
+      "blob_sha": "575c9abbe0d9834cf181b1b6b8722eed03f87aa0",
+      "bytes": 14501,
+      "lines": 2,
+      "domains": [
+        "api.themoviedb.org",
+        "manifest.desitvhub.eu.org"
+      ],
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 746,
+        "huge_one_line": true
+      }
+    },
+    {
+      "path": "providers/dooflix.js",
+      "blob_sha": "c9bdb222d26d556a999da369edc7c91799615a04",
+      "bytes": 6343,
+      "lines": 1,
+      "domains": [],
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 273,
+        "huge_one_line": true
+      }
+    },
+    {
+      "path": "providers/einthusan.js",
+      "blob_sha": "19ef79c231f2dd7b1719166490d7c2dc6294d662",
+      "bytes": 18635,
+      "lines": 2,
+      "domains": [
+        "cdn2.einthusan.io",
+        "einthusan.asaddon.com",
+        "einthusan.tv"
+      ],
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 816,
+        "huge_one_line": true
+      }
+    },
+    {
+      "path": "providers/fibwatch.js",
+      "blob_sha": "ddb2ef1140911b7ce5db8f130a8359d27f2e6c5f",
+      "bytes": 8078,
+      "lines": 160,
+      "domains": [
+        "api.themoviedb.org",
+        "fibwatch.art",
+        "raw.githubusercontent.com"
+      ],
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 0,
+        "huge_one_line": false
+      }
+    },
+    {
+      "path": "providers/goated.js",
+      "blob_sha": "c4f7b12f054b458a57044d63cab23b0f60a5bdb3",
+      "bytes": 21628,
+      "lines": 2,
+      "domains": [
+        "api.reallyfast.xyz",
+        "api.themoviedb.org",
+        "goated.cx",
+        "raw.githubusercontent.com"
+      ],
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 1075,
+        "huge_one_line": true
+      }
+    },
+    {
+      "path": "providers/gramcinema.js",
+      "blob_sha": "70243bfcc00f454e94b724dc67245900175db4bd",
+      "bytes": 17002,
+      "lines": 2,
+      "domains": [
+        "api.themoviedb.org",
+        "bollywood.eu.org"
+      ],
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 825,
+        "huge_one_line": true
+      }
+    },
+    {
+      "path": "providers/hdghartv.js",
+      "blob_sha": "894f178c72e4e48362736fa09b12247e308a4ceb",
+      "bytes": 10347,
+      "lines": 2,
+      "domains": [
+        "api.themoviedb.org"
+      ],
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 527,
+        "huge_one_line": true
+      }
+    }
+  ]
+}
