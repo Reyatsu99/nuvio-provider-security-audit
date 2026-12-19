@@ -44,5 +44,6 @@ jobs:
             echo "No research changes."
           else
             git commit -m "Refresh Nuvio research snapshot"
+            git pull --rebase origin main
             git push
           fi
