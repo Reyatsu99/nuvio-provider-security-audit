@@ -249,6 +249,8 @@ def main():
                 "table_length": decoded.get("table_length"),
                 "rotation_count": decoded.get("rotation_count", 0),
                 "rotation_method": decoded.get("rotation_method", "unsupported"),
+                "rotation_verified": decoded.get("rotation_verified", False),
+                "table_base64_decoded": decoded.get("table_base64_decoded", False),
                 "decoded_call_count": decoded.get("decoded_call_count", 0),
                 "decoded_url_hosts": decoded.get("decoded_url_hosts", []),
                 "limitations": decoded.get("unresolved", decoded.get("reason")),
