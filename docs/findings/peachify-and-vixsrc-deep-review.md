@@ -24,6 +24,10 @@ Source observations:
 4. A fetch wrapper uses `AbortSignal.timeout` when available and logs a shortened URL when a timeout occurs. This is a reliability feature, but URL query parameters can contain tokens, so logging should be checked after decoding the call sites.
 5. Several `Function(` text occurrences exist in the bundle. Because the source is heavily obfuscated and may include compatibility/runtime code, this pass cannot distinguish all occurrences between active provider logic, bundled dependencies, and string content. Do not interpret the raw match as proof that remote code is evaluated.
 
+### Peachify decoded string-table results
+
+The static-only resolver successfully recovered the 1,356-entry table, verified rotation count **276** against the bootstrap checksum, and resolved 179 decoder call sites. Decoded call-site strings contain `https://usa.eat-peach.sbs`, `https://uwu.eat-peach.sbs`, and TMDB API URLs. These are statically recovered strings, not proof that every destination is reached in every execution path. The resolver did not execute the provider or contact these hosts.
+
 ## VixSrc
 
 Source: [providers/vixsrc.js at audited commit](https://github.com/NuvioPlugin/All-in-One-Nuvio/blob/3f09a6ff4360498895e622877af7a32212f75038/providers/vixsrc.js)
@@ -38,6 +42,10 @@ Source observations:
 4. It reads an optional `VIXSRC_PROXY` environment variable and attempts to load `ProxyAgent` from `undici`. This appears to support proxy configuration in compatible runtimes; actual use and the resolved proxy path need follow-up tracing.
 5. Because the URL strings and many identifiers are encoded, the literal-host scan is incomplete by design. No claim is made that `komiknostalgia.id` is the only network destination.
 
+### VixSrc decoded string-table results
+
+The static-only resolver recovered the 1,862-entry table, verified rotation count **465**, and resolved 884 decoder call sites. The decoded URL call-site inventory contains `api.themoviedb.org`; the separately observed literal provider base URL remains `komiknostalgia.id`. The decoded-host result is not a complete network inventory: constructed, concatenated, relative, or remotely supplied destinations can be missed.
+
 ## Risk interpretation
 
 - **Reviewability:** both files are difficult to audit because meaningful names and strings are hidden. Their size and obfuscation increase the cost of verifying behavior.
@@ -47,10 +55,10 @@ Source observations:
 
 ## Next steps
 
-- [ ] Implement a static-only decoder for string-array lookup expressions and emit a mapping report without evaluating provider code.
+- [x] Implement a static-only string-table resolver with checksum-verified rotation and call-site host extraction.
 - [ ] For Peachify, trace storage keys/values, fetch call sites, timeout logging, and any values derived from navigator/device capabilities.
 - [ ] For VixSrc, distinguish provider-owned code from bundled polyfills, enumerate provider-specific fetch destinations, and trace proxy configuration.
-- [ ] Re-run host extraction on decoded literal strings and compare with the current 116-host baseline.
+- [x] Re-run decoded host extraction and publish the machine-readable results in `latest/string-table-summary.json`.
 - [ ] Keep both providers marked not fully audited until these traces are complete.
 
 ## Method limitations
