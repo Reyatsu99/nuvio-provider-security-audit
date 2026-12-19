@@ -110,6 +110,18 @@ class StaticToolTests(unittest.TestCase):
         self.assertEqual(len(entries), 1)
         self.assertEqual(entries[0]["retrieval_method"], "search_indexed_reddit")
 
+    def test_change_summary_tracks_provider_and_domain_deltas(self):
+        old_inventory = {"upstream_commit": "old", "providers": [{"id": "a", "source": {"git_blob_sha": "oldsha"}}]}
+        old_sources = {"repositories": {"upstream": {"latest_commit": "old"}}}
+        old_domains = {"domains": [{"host": "old.example"}]}
+        inventory = [{"id": "a", "source": {"git_blob_sha": "newsha"}}, {"id": "b", "source": {"git_blob_sha": "bsha"}}]
+        repos = {"upstream": {"repository": "owner/repo", "latest_commit": "new"}}
+        changes = update_research.build_change_summary(old_inventory, old_sources, old_domains, inventory, repos, {"new.example": {"b"}}, "new")
+        self.assertEqual(changes["providers"]["added"], ["b"])
+        self.assertEqual(changes["providers"]["modified"], ["a"])
+        self.assertEqual(changes["hostnames_added"], ["new.example"])
+        self.assertEqual(changes["hostnames_removed"], ["old.example"])
+
     def test_updater_domain_parser_ignores_template_placeholders(self):
         self.assertEqual(update_research.safe_host("https://api.example.test/path"), "api.example.test")
         self.assertIsNone(update_research.safe_host("https://$host/path"))
