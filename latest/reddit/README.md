@@ -1,6 +1,8 @@
 # Reddit research digest
 
-Collected: 2026-12-19T13:38:36.767235+00:00
+Collected: 2026-12-19T13:39:32.427651+00:00
+
+Manually curated current sources: [docs/reddit-community-research.md](../../docs/reddit-community-research.md).
 
 > Community reports are unverified leads. Confirm technical claims against source code, official docs, or reproducible tests.
 
