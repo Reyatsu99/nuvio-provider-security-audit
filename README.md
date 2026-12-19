@@ -4,7 +4,9 @@ Independent, reproducible static security, privacy, and reliability review of pr
 
 > **Current baseline:** 66 of 66 provider files were fetched and heuristically triaged at upstream commit `3f09a6ff4360498895e622877af7a32212f75038`. This is static triage, not a full behavioural audit or a malware verdict.
 
-## Baseline artifacts
+## Historical first-pass artifacts
+
+These files preserve the original manual audit snapshot. The refreshed, automatically maintained reports under latest/ supersede them; notably, the cleaned hostname extractor now reports 116 literal hosts rather than the original 122.
 
 - [Pinned provider inventory](data/provider-inventory.json) — manifest metadata and Git blob SHA for every provider file.
 - [External hostname inventory](data/domain-inventory.json) — 122 distinct literal hostnames and the provider files that reference them.
@@ -29,7 +31,7 @@ Independent, reproducible static security, privacy, and reliability review of pr
 - Manifest blob: `6cd7241cdd8ef6b597e7704f2ee6de4657fc83a1`
 - Manifest providers: 66; enabled: 66
 - Source files fetched and scanned: 66
-- Literal hostnames extracted: 122
+- Historical first-pass literal hostnames: 122; refreshed snapshot: 116
 - Duplicate provider IDs/paths: none in this snapshot
 - Manifest structural observations: NetMirror has no `formats` field; one language tag is not lowercase (`Ita`).
 
