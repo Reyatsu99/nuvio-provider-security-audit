@@ -1,15 +1,15 @@
 {
-  "collected_at": "2026-12-19T13:33:48.344558+00:00",
-  "source_policy": "Public RSS metadata only; no Reddit login, comments, profiles, or private communities.",
+  "collected_at": "2026-12-19T13:34:35.294180+00:00",
+  "source_policy": "Public RSS/JSON post metadata only; no Reddit login, comments, author profiles, or private communities.",
   "subreddits": [],
   "errors": [
     {
       "subreddit": "Nuvio",
-      "error": "HTTP Error 404: Not Found"
+      "error": "[{\"url\": \"https://www.reddit.com/r/Nuvio/new/.rss?limit=50\", \"error\": \"HTTP Error 404: Not Found\"}, {\"url\": \"https://old.reddit.com/r/Nuvio/new/.rss?limit=50\", \"error\": \"HTTP Error 404: Not Found\"}, {\"url\": \"https://www.reddit.com/r/Nuvio/new.json?limit=50\", \"error\": \"HTTP Error 403: Blocked\"}]"
     },
     {
       "subreddit": "nuvioaddons",
-      "error": "HTTP Error 429: Too Many Requests"
+      "error": "[{\"url\": \"https://www.reddit.com/r/nuvioaddons/new/.rss?limit=50\", \"error\": \"HTTP Error 429: Too Many Requests\"}, {\"url\": \"https://old.reddit.com/r/nuvioaddons/new/.rss?limit=50\", \"error\": \"HTTP Error 404: Not Found\"}, {\"url\": \"https://www.reddit.com/r/nuvioaddons/new.json?limit=50\", \"error\": \"HTTP Error 403: Blocked\"}]"
     }
   ]
 }

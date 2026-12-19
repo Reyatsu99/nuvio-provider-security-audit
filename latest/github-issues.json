@@ -1,0 +1,659 @@
+{
+  "generated_at": "2026-12-19T13:34:22.125457+00:00",
+  "repositories": [
+    {
+      "repository": "NuvioPlugin/All-in-One-Nuvio",
+      "fetched_at": "2026-12-19T13:34:22.125457+00:00",
+      "open_issues": [
+        {
+          "number": 59,
+          "title": "MovieBox",
+          "url": "https://github.com/NuvioPlugin/All-in-One-Nuvio/issues/59",
+          "state": "open",
+          "updated_at": "2026-11-27T09:50:56Z",
+          "created_at": "2026-10-15T21:01:18Z",
+          "comments": 9,
+          "labels": []
+        },
+        {
+          "number": 64,
+          "title": "PlayIMDB not working",
+          "url": "https://github.com/NuvioPlugin/All-in-One-Nuvio/issues/64",
+          "state": "open",
+          "updated_at": "2026-11-26T17:34:37Z",
+          "created_at": "2026-11-19T04:08:19Z",
+          "comments": 1,
+          "labels": []
+        },
+        {
+          "number": 62,
+          "title": "Need to Update",
+          "url": "https://github.com/NuvioPlugin/All-in-One-Nuvio/issues/62",
+          "state": "open",
+          "updated_at": "2026-11-26T17:33:57Z",
+          "created_at": "2026-10-26T19:06:45Z",
+          "comments": 3,
+          "labels": []
+        },
+        {
+          "number": 63,
+          "title": "Nuvio app not showing any sources",
+          "url": "https://github.com/NuvioPlugin/All-in-One-Nuvio/issues/63",
+          "state": "open",
+          "updated_at": "2026-11-09T09:07:31Z",
+          "created_at": "2026-11-09T09:07:31Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 61,
+          "title": "Can you Teach me how to update it? I'll update it whenever its expired.",
+          "url": "https://github.com/NuvioPlugin/All-in-One-Nuvio/issues/61",
+          "state": "open",
+          "updated_at": "2026-10-25T08:02:15Z",
+          "created_at": "2026-10-25T08:02:15Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 60,
+          "title": "Please Update Moviebox js",
+          "url": "https://github.com/NuvioPlugin/All-in-One-Nuvio/issues/60",
+          "state": "open",
+          "updated_at": "2026-10-22T06:45:16Z",
+          "created_at": "2026-10-22T06:45:16Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 56,
+          "title": "Scraper not working",
+          "url": "https://github.com/NuvioPlugin/All-in-One-Nuvio/issues/56",
+          "state": "open",
+          "updated_at": "2026-09-07T17:47:51Z",
+          "created_at": "2026-09-07T17:47:51Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 55,
+          "title": "VixSrc not displaying on sources again",
+          "url": "https://github.com/NuvioPlugin/All-in-One-Nuvio/issues/55",
+          "state": "open",
+          "updated_at": "2026-08-25T21:05:52Z",
+          "created_at": "2026-08-25T21:05:52Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 53,
+          "title": "Error missing field id at line 864",
+          "url": "https://github.com/NuvioPlugin/All-in-One-Nuvio/issues/53",
+          "state": "open",
+          "updated_at": "2026-08-12T06:05:06Z",
+          "created_at": "2026-08-12T06:05:06Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 52,
+          "title": "Request: Add Joya9.tv as a provider",
+          "url": "https://github.com/NuvioPlugin/All-in-One-Nuvio/issues/52",
+          "state": "open",
+          "updated_at": "2026-08-11T06:32:32Z",
+          "created_at": "2026-08-11T06:32:32Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 51,
+          "title": "AniDB plays s1 episodes instead of s2 or s3",
+          "url": "https://github.com/NuvioPlugin/All-in-One-Nuvio/issues/51",
+          "state": "open",
+          "updated_at": "2026-08-10T07:41:18Z",
+          "created_at": "2026-08-10T07:41:18Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 48,
+          "title": "I want some selective sources only but when i disable them it returns back later could you make some manifest so user can choose which source they want which not",
+          "url": "https://github.com/NuvioPlugin/All-in-One-Nuvio/issues/48",
+          "state": "open",
+          "updated_at": "2026-07-31T12:25:01Z",
+          "created_at": "2026-07-31T12:25:01Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 47,
+          "title": "AnimeWorld and Netmirror not working",
+          "url": "https://github.com/NuvioPlugin/All-in-One-Nuvio/issues/47",
+          "state": "open",
+          "updated_at": "2026-07-31T07:34:04Z",
+          "created_at": "2026-07-31T07:34:04Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 46,
+          "title": "Tamil movies and series",
+          "url": "https://github.com/NuvioPlugin/All-in-One-Nuvio/issues/46",
+          "state": "open",
+          "updated_at": "2026-07-30T11:46:27Z",
+          "created_at": "2026-07-30T11:46:27Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 45,
+          "title": "add moviebox",
+          "url": "https://github.com/NuvioPlugin/All-in-One-Nuvio/issues/45",
+          "state": "open",
+          "updated_at": "2026-07-24T05:44:20Z",
+          "created_at": "2026-07-23T16:39:16Z",
+          "comments": 1,
+          "labels": []
+        },
+        {
+          "number": 43,
+          "title": "is it possible to use use these plugins without cinemeta?",
+          "url": "https://github.com/NuvioPlugin/All-in-One-Nuvio/issues/43",
+          "state": "open",
+          "updated_at": "2026-07-18T18:51:35Z",
+          "created_at": "2026-07-18T18:51:35Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 42,
+          "title": "Peachify wolf keeps loading forever and doesn't work",
+          "url": "https://github.com/NuvioPlugin/All-in-One-Nuvio/issues/42",
+          "state": "open",
+          "updated_at": "2026-07-15T20:04:00Z",
+          "created_at": "2026-07-15T20:04:00Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 41,
+          "title": "cine.mm isn't working",
+          "url": "https://github.com/NuvioPlugin/All-in-One-Nuvio/issues/41",
+          "state": "open",
+          "updated_at": "2026-07-15T16:24:55Z",
+          "created_at": "2026-07-15T16:23:41Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 40,
+          "title": "Dahmer and 4KHDHUB aren't working properly",
+          "url": "https://github.com/NuvioPlugin/All-in-One-Nuvio/issues/40",
+          "state": "open",
+          "updated_at": "2026-07-13T16:12:41Z",
+          "created_at": "2026-07-13T16:12:41Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 39,
+          "title": "Update Netmirror please",
+          "url": "https://github.com/NuvioPlugin/All-in-One-Nuvio/issues/39",
+          "state": "open",
+          "updated_at": "2026-07-13T08:25:34Z",
+          "created_at": "2026-07-13T08:25:34Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 37,
+          "title": "[Site Request]",
+          "url": "https://github.com/NuvioPlugin/All-in-One-Nuvio/issues/37",
+          "state": "open",
+          "updated_at": "2026-07-10T20:08:28Z",
+          "created_at": "2026-07-10T19:36:56Z",
+          "comments": 2,
+          "labels": []
+        },
+        {
+          "number": 36,
+          "title": "About netmirror languages",
+          "url": "https://github.com/NuvioPlugin/All-in-One-Nuvio/issues/36",
+          "state": "open",
+          "updated_at": "2026-07-08T18:29:50Z",
+          "created_at": "2026-07-08T18:29:50Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 34,
+          "title": "What about the rest??",
+          "url": "https://github.com/NuvioPlugin/All-in-One-Nuvio/issues/34",
+          "state": "open",
+          "updated_at": "2026-07-07T21:42:32Z",
+          "created_at": "2026-07-07T21:42:32Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 33,
+          "title": "Netmirror not working (Netflix, Amazon Prime, Disney + (Hotstar) Servers)",
+          "url": "https://github.com/NuvioPlugin/All-in-One-Nuvio/issues/33",
+          "state": "open",
+          "updated_at": "2026-07-05T14:35:21Z",
+          "created_at": "2026-07-05T14:31:18Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 32,
+          "title": "Not working",
+          "url": "https://github.com/NuvioPlugin/All-in-One-Nuvio/issues/32",
+          "state": "open",
+          "updated_at": "2026-07-04T07:16:55Z",
+          "created_at": "2026-07-04T07:16:55Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 28,
+          "title": "A couple of issues",
+          "url": "https://github.com/NuvioPlugin/All-in-One-Nuvio/issues/28",
+          "state": "open",
+          "updated_at": "2026-07-03T20:20:46Z",
+          "created_at": "2026-06-03T06:50:14Z",
+          "comments": 1,
+          "labels": []
+        },
+        {
+          "number": 21,
+          "title": "Some sources give error",
+          "url": "https://github.com/NuvioPlugin/All-in-One-Nuvio/issues/21",
+          "state": "open",
+          "updated_at": "2026-05-24T10:51:55Z",
+          "created_at": "2026-05-19T07:09:02Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 24,
+          "title": "The providers are unstable",
+          "url": "https://github.com/NuvioPlugin/All-in-One-Nuvio/issues/24",
+          "state": "open",
+          "updated_at": "2026-05-23T14:01:40Z",
+          "created_at": "2026-05-23T14:01:40Z",
+          "comments": 0,
+          "labels": []
+        }
+      ]
+    },
+    {
+      "repository": "NuvioMedia/NuvioMobile",
+      "fetched_at": "2026-12-19T13:34:22.125457+00:00",
+      "open_issues": [
+        {
+          "number": 3083,
+          "title": "[Bug]: Watched titles aren't automatically added to the Completed section unless previously saved in Library",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3083",
+          "state": "open",
+          "updated_at": "2026-12-19T09:28:52Z",
+          "created_at": "2026-12-19T09:28:52Z",
+          "comments": 0,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 3034,
+          "title": "[Bug] 4K DV Profile 7 Remux: Black screen with audio only in ExoPlayer (DV7 fallback enabled) & heavy stutter in libmpv (v1.1.0-beta.8)",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3034",
+          "state": "open",
+          "updated_at": "2026-12-19T08:59:03Z",
+          "created_at": "2026-12-14T09:45:15Z",
+          "comments": 5,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 3080,
+          "title": "iOS: App crashes immediately on launch — EXC_BREAKPOINT",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3080",
+          "state": "open",
+          "updated_at": "2026-12-19T02:46:19Z",
+          "created_at": "2026-12-19T02:38:57Z",
+          "comments": 0,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 3078,
+          "title": "[Feature]: Use NuvioMobile as a TV remote for NuvioTV",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3078",
+          "state": "open",
+          "updated_at": "2026-12-18T23:57:20Z",
+          "created_at": "2026-12-18T23:57:20Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 2793,
+          "title": "[Bug]: double tabbar showing",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/2793",
+          "state": "open",
+          "updated_at": "2026-12-18T22:53:58Z",
+          "created_at": "2026-11-26T20:43:20Z",
+          "comments": 1,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 3077,
+          "title": "[Bug]: Timestamps are removed at 90% completion even when an episode has an outro timestamp",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3077",
+          "state": "open",
+          "updated_at": "2026-12-18T19:26:08Z",
+          "created_at": "2026-12-18T19:26:08Z",
+          "comments": 0,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 3074,
+          "title": "[Feature]: Full date release",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3074",
+          "state": "open",
+          "updated_at": "2026-12-18T15:37:55Z",
+          "created_at": "2026-12-18T15:37:55Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 3067,
+          "title": "[Bug]: [iOS] Player gets stuck in Picture-in-Picture mode after an incoming phone call",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3067",
+          "state": "open",
+          "updated_at": "2026-12-17T20:38:44Z",
+          "created_at": "2026-12-17T20:38:10Z",
+          "comments": 0,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 3066,
+          "title": "[Feature]: Ability to hide the Continue Watching row, but not the Upcoming one",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3066",
+          "state": "open",
+          "updated_at": "2026-12-17T12:58:50Z",
+          "created_at": "2026-12-17T12:58:50Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 3064,
+          "title": "[Feature]: Add Movento as an iOS external player",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3064",
+          "state": "open",
+          "updated_at": "2026-12-17T10:03:04Z",
+          "created_at": "2026-12-17T10:03:04Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 3062,
+          "title": "[Bug]: \"Binge Group\" feature not working on Android mobile (works on Android TV)",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3062",
+          "state": "open",
+          "updated_at": "2026-12-17T02:29:13Z",
+          "created_at": "2026-12-17T02:27:29Z",
+          "comments": 0,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 2822,
+          "title": "Continue Watching artwork ignores preferred TMDB language when using Trakt",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/2822",
+          "state": "open",
+          "updated_at": "2026-12-16T21:38:13Z",
+          "created_at": "2026-11-29T11:13:18Z",
+          "comments": 4,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 3057,
+          "title": "[Feature]: Support importing local/external subtitle files (.srt / .ass / .vtt) directly in the player",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3057",
+          "state": "open",
+          "updated_at": "2026-12-16T15:38:26Z",
+          "created_at": "2026-12-16T14:16:33Z",
+          "comments": 1,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 3042,
+          "title": "[Bug]: Primary Profile Does Not Appear",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3042",
+          "state": "open",
+          "updated_at": "2026-12-16T13:46:11Z",
+          "created_at": "2026-12-15T10:47:31Z",
+          "comments": 2,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 3052,
+          "title": "[Feature]: Secure, opt-in credential storage for native plugins",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3052",
+          "state": "open",
+          "updated_at": "2026-12-16T08:16:57Z",
+          "created_at": "2026-12-16T08:16:57Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 3050,
+          "title": "[Bug]: Nuvio App Navigation Doesn’t Work At All With Mouse and (AssistiveTouch + Perform Touch Gestures)",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3050",
+          "state": "open",
+          "updated_at": "2026-12-16T03:38:42Z",
+          "created_at": "2026-12-16T03:35:59Z",
+          "comments": 0,
+          "labels": [
+            "bug"
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "NuvioMedia/NuvioTV",
+      "fetched_at": "2026-12-19T13:34:22.125457+00:00",
+      "open_issues": [
+        {
+          "number": 5357,
+          "title": "[Bug]: ExoPlayer misses Amlogic VC-1 decoder advertised as video/vc1 on Xiaomi TV Box S (2nd Gen)",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5357",
+          "state": "open",
+          "updated_at": "2026-12-19T13:25:50Z",
+          "created_at": "2026-12-19T13:10:58Z",
+          "comments": 1,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 5347,
+          "title": "[Bug]: TV hard stuck in HDR on player exit / app close",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5347",
+          "state": "open",
+          "updated_at": "2026-12-18T23:34:48Z",
+          "created_at": "2026-12-18T23:34:48Z",
+          "comments": 0,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 5342,
+          "title": "[Bug]: PGS subtitles are unaffected by Subtitle Appearance settings",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5342",
+          "state": "open",
+          "updated_at": "2026-12-18T19:57:22Z",
+          "created_at": "2026-12-18T16:02:18Z",
+          "comments": 0,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 5313,
+          "title": "[Feature]: Scope approval for TV responsiveness improvements in #5300",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5313",
+          "state": "open",
+          "updated_at": "2026-12-18T10:16:09Z",
+          "created_at": "2026-12-18T01:19:55Z",
+          "comments": 1,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 5327,
+          "title": "[Feature]: Optional Blu-ray release date from TMDB on the movie details page",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5327",
+          "state": "open",
+          "updated_at": "2026-12-18T08:24:21Z",
+          "created_at": "2026-12-18T08:24:21Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 4502,
+          "title": "[Feature]: Client-Side Audio/Video Merging (Select audio from a different stream)",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/4502",
+          "state": "open",
+          "updated_at": "2026-12-18T05:23:48Z",
+          "created_at": "2026-11-06T15:05:25Z",
+          "comments": 2,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 5304,
+          "title": "[Feature]: Improve the Modern Sidebar with in-menu profile switching",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5304",
+          "state": "open",
+          "updated_at": "2026-12-18T03:36:25Z",
+          "created_at": "2026-12-17T19:59:47Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 5308,
+          "title": "[Feature]: Show the current mode on the player's aspect-ratio button",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5308",
+          "state": "open",
+          "updated_at": "2026-12-17T22:31:54Z",
+          "created_at": "2026-12-17T22:31:54Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 988,
+          "title": "[Feature]: Separate Nuvio account and Trakt account per profile",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/988",
+          "state": "open",
+          "updated_at": "2026-12-17T21:41:02Z",
+          "created_at": "2026-03-21T21:34:28Z",
+          "comments": 4,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 4603,
+          "title": "[Bug]: 4k video stuttering when player's interface (or part of it) is shown over playing video since v1.1.0 stable.",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/4603",
+          "state": "open",
+          "updated_at": "2026-12-17T19:09:07Z",
+          "created_at": "2026-11-12T16:42:23Z",
+          "comments": 8,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 5303,
+          "title": "Bug: Blue colour tint on integrated trailers on Fire TV",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5303",
+          "state": "open",
+          "updated_at": "2026-12-17T18:32:19Z",
+          "created_at": "2026-12-17T18:32:19Z",
+          "comments": 0,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 3213,
+          "title": "[Feature]: automatic adaptation of video resolutions according to type of hardware",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/3213",
+          "state": "open",
+          "updated_at": "2026-12-17T17:16:38Z",
+          "created_at": "2026-08-26T11:14:28Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 5290,
+          "title": "[Feature]: Add a Native Favorites Category to the Library",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5290",
+          "state": "open",
+          "updated_at": "2026-12-17T07:28:04Z",
+          "created_at": "2026-12-17T07:28:04Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 5289,
+          "title": "[Feature]: Plee to add \"Person Id\" to TMDB custom source page when creating a new catalog for folders",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5289",
+          "state": "open",
+          "updated_at": "2026-12-17T05:17:57Z",
+          "created_at": "2026-12-17T05:17:24Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        }
+      ]
+    }
+  ]
+}
