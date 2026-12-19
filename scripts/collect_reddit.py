@@ -76,10 +76,11 @@ def main():
    (args.output/(sub+".json")).write_text(json.dumps(result,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
   except Exception as exc:errors.append({"subreddit":sub,"error":str(exc)})
  combined={"collected_at":datetime.now(timezone.utc).isoformat(),
-  "source_policy":"Public RSS/JSON post metadata only; no Reddit login, comments, author profiles, or private communities.",
+  "source_policy":"Public Reddit RSS/JSON or search-indexed post metadata only; no login, comments, author profiles, or private communities.",
   "subreddits":results,"errors":errors}
  (args.output/"index.json").write_text(json.dumps(combined,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
  md=["# Reddit research digest","",f"Collected: {combined['collected_at']}","",
+  "Manually curated current sources: [docs/reddit-community-research.md](../../docs/reddit-community-research.md).","",
   "> Community reports are unverified leads. Confirm technical claims against source code, official docs, or reproducible tests.",""]
  for result in results:
   md.extend([f"## r/{result['subreddit']}","",f"Posts collected: {result['entry_count']}; filtered by community policy: {result['filtered_by_subreddit_policy']}.",""])
