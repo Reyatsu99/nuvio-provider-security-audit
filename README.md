@@ -13,6 +13,7 @@ Independent, reproducible static security, privacy, and reliability review of pr
 - [Methodology](docs/methodology.md)
 - [Threat model](docs/threat-model.md)
 - [Initial manual observations](docs/findings/initial-observations.md)
+- [Remote configuration supply-chain review](docs/findings/remote-config-dependencies.md)
 
 ## Snapshot details
 
