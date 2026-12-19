@@ -95,11 +95,20 @@ class StaticToolTests(unittest.TestCase):
             self.assertIn("non-lowercase-language-tag", rules)
 
     def test_reddit_json_parser_omits_author_identity(self):
-        payload = json.dumps({"data": {"children": [{"data": {"title": "A Nuvio post", "permalink": "/r/Nuvio/comments/x/a", "created_utc": 1, "selftext": "hello", "author": "do-not-store"}}]}}).encode()
+        payload = json.dumps({"data": {"children": [{"data": {
+            "title": "A Nuvio post", "permalink": "/r/Nuvio/comments/x/a",
+            "created_utc": 1, "selftext": "hello", "author": "do-not-store"
+        }}]}}).encode()
         entries = collect_reddit.parse_json(payload, "Nuvio")
         self.assertEqual(len(entries), 1)
         self.assertNotIn("author", entries[0])
         self.assertEqual(entries[0]["evidence_class"], "community_report_unverified")
+
+    def test_bing_reddit_rss_parser_filters_subreddit(self):
+        xml = b'<?xml version="1.0"?><rss><channel><item><title>Provider issue</title><link>https://www.reddit.com/r/nuvioaddons/comments/x/test/</link><pubDate>Wed, 19 Dec 2026 12:00:00 GMT</pubDate><description>A public report</description></item><item><title>Other</title><link>https://www.reddit.com/r/other/comments/x/test/</link></item></channel></rss>'
+        entries = collect_reddit.parse_bing_rss(xml, "nuvioaddons")
+        self.assertEqual(len(entries), 1)
+        self.assertEqual(entries[0]["retrieval_method"], "search_indexed_reddit")
 
     def test_updater_domain_parser_ignores_template_placeholders(self):
         self.assertEqual(update_research.safe_host("https://api.example.test/path"), "api.example.test")
