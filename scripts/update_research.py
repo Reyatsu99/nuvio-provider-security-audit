@@ -65,7 +65,7 @@ def main():
  inventory=[];domain_refs=defaultdict(set);scan_findings=[];errors=[]
  for provider in providers:
   filename=provider.get("filename");entry=tree_entries.get(filename or "")
-  if not filename or not entry or entry.get("type")!="blob":
+  if not filename or not filename.startswith("providers/") or ".." in Path(filename).parts or not entry or entry.get("type")!="blob":
    errors.append({"provider_id":provider.get("id"),"filename":filename,"error":"missing file in pinned git tree"});continue
   try:
    data=fetch_bytes(raw_base+filename);source_text=data.decode("utf-8",errors="replace");record=analyze_provider(filename,source_text,entry["sha"])
