@@ -19,6 +19,7 @@ These files preserve the original manual audit snapshot. The refreshed, automati
 - [External decryption service data-flow review](docs/findings/external-decryption-service.md)
 - [Plugin settings credential-storage review](docs/findings/plugin-settings-are-not-a-secret-vault.md)
 - [MovieBox and VidFast deep static review](docs/findings/moviebox-and-vidfast-deep-review.md)
+- [Peachify and VixSrc deep static review](docs/findings/peachify-and-vixsrc-deep-review.md)
 - [Current official runtime architecture](docs/runtime-architecture.md)
 - [Research source register](docs/research-sources.md)
 - [Reddit community research snapshot](docs/reddit-community-research.md)
