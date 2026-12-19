@@ -228,7 +228,10 @@ def decode_source(src: str):
         decoded_table = rotated
     calls=[]
     object_maps=_numeric_object_maps(src)
-    pattern=re.compile(rf"\b{re.escape(dec['decoder'])}\s*\(\s*([^()]*(?:\([^()]*\)[^()]*)?)\s*\)")
+    decoder_names = {dec["decoder"]}
+    decoder_names.update(m.group(1) for m in re.finditer(rf"\b({IDENT})\s*=\s*{re.escape(dec['decoder'])}\b", src))
+    decoder_pattern = "|".join(re.escape(name) for name in sorted(decoder_names))
+    pattern=re.compile(rf"\b(?:{decoder_pattern})\s*\(\s*([^()]*(?:\([^()]*\)[^()]*)?)\s*\)")
     for m in pattern.finditer(src):
         raw=safe_number(m.group(1), object_maps)
         if raw is None: continue
@@ -244,7 +247,7 @@ def decode_source(src: str):
             host=(urlparse(value).hostname or "").lower()
             if host and host not in seen:
                 seen.add(host); urls.append({"host":host,"example":value,"source_offset":item["source_offset"]})
-    return {"status":"partial" if calls else "table_extracted_no_calls","decoder":dec,
+    return {"status":"partial" if calls else "table_extracted_no_calls","decoder":dec,"decoder_aliases":sorted(decoder_names),
             "table_length":len(table),"rotation_count":rotations,"rotation_method":rotation_method,
             "rotation_applied":bool(rotations),"rotation_verified":rotation_method == "checksum-verified static rotation",
             "table_base64_decoded":encoded_table,"decoded_call_count":len(calls),"strings":calls,
