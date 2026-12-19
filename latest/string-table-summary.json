@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:09:39.828608+00:00",
+  "generated_at": "2026-12-19T15:13:34.050304+00:00",
   "upstream_commit": "3f09a6ff4360498895e622877af7a32212f75038",
   "tool_version": 2,
   "execution": "none",
@@ -16,6 +16,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -28,6 +30,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -40,6 +44,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -52,6 +58,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -64,6 +72,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -76,6 +86,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -88,6 +100,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -100,6 +114,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -112,6 +128,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -124,6 +142,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -136,6 +156,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -148,6 +170,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -160,6 +184,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -172,6 +198,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -184,6 +212,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -196,6 +226,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -208,6 +240,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -220,6 +254,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -232,6 +268,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -244,6 +282,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -256,6 +296,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -268,6 +310,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -280,6 +324,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -292,6 +338,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -304,6 +352,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -316,6 +366,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -328,6 +380,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -340,6 +394,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -352,6 +408,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -364,6 +422,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -376,6 +436,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -388,6 +450,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -400,6 +464,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -412,6 +478,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -424,6 +492,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -436,6 +506,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -448,6 +520,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -460,6 +534,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -472,6 +548,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -484,6 +562,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -496,6 +576,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -508,6 +590,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -520,6 +604,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -532,6 +618,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -544,6 +632,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -556,6 +646,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -568,6 +660,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -580,6 +674,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -592,6 +688,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -604,6 +702,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -616,6 +716,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -628,6 +730,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -640,6 +744,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -652,6 +758,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -664,6 +772,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -676,6 +786,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -688,6 +800,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -700,6 +814,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -712,6 +828,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -724,6 +842,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -736,6 +856,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -748,6 +870,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -760,6 +884,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -772,6 +898,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -784,6 +912,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
@@ -796,6 +926,8 @@
       "table_length": null,
       "rotation_count": 0,
       "rotation_method": "unsupported",
+      "rotation_verified": false,
+      "table_base64_decoded": false,
       "decoded_call_count": 0,
       "decoded_url_hosts": [],
       "limitations": "No supported named decoder with constant subtraction was found."
