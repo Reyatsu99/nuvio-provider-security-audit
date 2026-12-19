@@ -45,7 +45,7 @@ class StaticStringTableTests(unittest.TestCase):
     def test_checksum_rotation_and_base64_table_are_resolved(self):
         source = r"""
         function table(){var raw=['MTA=','MjA=','MzA='];table=function(){return raw;};return table();}
-        function dec(i){i=i-0xcb;var local=table();var value=local[i];if(dec['flag']===undefined){var helper=function(x){return decodeURIComponent(x);};dec['flag']=true;}return value;}
+        function dec(i){i=i-0xcb;var local=table();var value=local[i];if(dec['flag']===undefined){var helper=function(x){return decodeURIComponent(x);};var alphabet='A';alphabet.charAt(0);alphabet.indexOf('A');String.fromCharCode(0);dec['flag']=true;}return value;}
         (function(a,target){var constants={second:0xcc};var alias=dec,items=a();while(!![]){try{var checksum=parseInt(alias(0xcb))/0x1+parseInt(alias(constants.second))/0x1;if(checksum===target)break;else items['push'](items['shift']());}catch(e){items['push'](items['shift']());}}}(table,0x32));
         const chosen=dec(0xcb);
         """
