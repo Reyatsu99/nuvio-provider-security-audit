@@ -1,0 +1,71 @@
+{
+  "generated_at": "2026-12-19T13:32:13.282318+00:00",
+  "repositories": {
+    "all_in_one_scrapers": {
+      "repository": "NuvioPlugin/All-in-One-Nuvio",
+      "role": "third-party compiled scraper-provider collection",
+      "branch": "main",
+      "default_branch": "main",
+      "latest_commit": "3f09a6ff4360498895e622877af7a32212f75038",
+      "commit_date": "2026-10-02T12:35:13Z",
+      "commit_url": "https://github.com/NuvioPlugin/All-in-One-Nuvio/commit/3f09a6ff4360498895e622877af7a32212f75038",
+      "repository_url": "https://github.com/NuvioPlugin/All-in-One-Nuvio",
+      "stars": 234,
+      "forks": 98,
+      "updated_at": "2026-12-19T08:08:43Z"
+    },
+    "nuvio_mobile": {
+      "repository": "NuvioMedia/NuvioMobile",
+      "role": "official Nuvio mobile client",
+      "branch": "main",
+      "default_branch": "cmp-rewrite",
+      "latest_commit": "9d56d426367af92facdc1668eedfbb899de6d75e",
+      "commit_date": "2026-12-15T15:37:16Z",
+      "commit_url": "https://github.com/NuvioMedia/NuvioMobile/commit/9d56d426367af92facdc1668eedfbb899de6d75e",
+      "repository_url": "https://github.com/NuvioMedia/NuvioMobile",
+      "stars": 5169,
+      "forks": 978,
+      "updated_at": "2026-12-19T13:26:56Z"
+    },
+    "nuvio_tv": {
+      "repository": "NuvioMedia/NuvioTV",
+      "role": "official Nuvio Android TV client",
+      "branch": "main",
+      "default_branch": "dev",
+      "latest_commit": "4cb3e3492a1e17a911702e74926bedecd593edea",
+      "commit_date": "2026-11-21T00:31:58Z",
+      "commit_url": "https://github.com/NuvioMedia/NuvioTV/commit/4cb3e3492a1e17a911702e74926bedecd593edea",
+      "repository_url": "https://github.com/NuvioMedia/NuvioTV",
+      "stars": 3935,
+      "forks": 852,
+      "updated_at": "2026-12-19T13:14:33Z"
+    },
+    "nuvio_plugin_index": {
+      "repository": "NuvioCommunity/plugins",
+      "role": "Nuvio ecosystem plugin/add-on directory",
+      "branch": "main",
+      "default_branch": "main",
+      "latest_commit": "01b38ca95604a23cdae7a3b71dcb21dbff2dd2bc",
+      "commit_date": "2026-04-16T14:21:42Z",
+      "commit_url": "https://github.com/NuvioCommunity/plugins/commit/01b38ca95604a23cdae7a3b71dcb21dbff2dd2bc",
+      "repository_url": "https://github.com/NuvioCommunity/plugins",
+      "stars": 9,
+      "forks": 0,
+      "updated_at": "2026-12-09T18:28:25Z"
+    },
+    "provider_reference": {
+      "repository": "onrcvndev/nuvio-providers",
+      "role": "community provider implementation and development guide; unofficial reference",
+      "branch": "main",
+      "default_branch": "main",
+      "latest_commit": "6d5e129ad4fcfeefeb328b728a3989cfe0e919f5",
+      "commit_date": "2026-08-26T12:42:08Z",
+      "commit_url": "https://github.com/onrcvndev/nuvio-providers/commit/6d5e129ad4fcfeefeb328b728a3989cfe0e919f5",
+      "repository_url": "https://github.com/onrcvndev/nuvio-providers",
+      "stars": 1,
+      "forks": 0,
+      "updated_at": "2026-11-04T17:25:33Z"
+    }
+  },
+  "upstream_tree_sha": "3f09a6ff4360498895e622877af7a32212f75038"
+}

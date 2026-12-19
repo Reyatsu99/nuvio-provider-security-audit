@@ -1,0 +1,15 @@
+{
+  "collected_at": "2026-12-19T13:32:18.460953+00:00",
+  "source_policy": "Public RSS metadata only; no Reddit login, comments, profiles, or private communities.",
+  "subreddits": [],
+  "errors": [
+    {
+      "subreddit": "Nuvio",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "subreddit": "nuvioaddons",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ]
+}

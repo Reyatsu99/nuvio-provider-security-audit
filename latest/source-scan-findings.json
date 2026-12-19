@@ -1,0 +1,631 @@
+{
+  "generated_at": "2026-12-19T13:32:13.282318+00:00",
+  "upstream_commit": "3f09a6ff4360498895e622877af7a32212f75038",
+  "finding_count": 78,
+  "findings": [
+    {
+      "provider_id": "allanime",
+      "file": "providers/allanime.js",
+      "line": 1,
+      "rule": "crypto",
+      "evidence": "const _0x4c27ee=_0x50b4;(function(_0x2b6eaa,_0x2471d9){const _0x4d23e9=_0x50b4,_0x16a792=_0x2b6eaa();while(!![]){try{const _0xb64360=-parseInt(_0x4d23e9(0x17f))/0x1*(-parseInt(_0x4d23e9(0x1ba))/0x2)+parseInt(_0x4d23e9(0x1a3))/0x3*(parseInt(_0x4d23e9(0x187))/0x4)+-parseInt(_0x4d23e9(0x15d))/0x5*(parseInt(_0x4d23e9(0x1b6))/0x6)+parseInt(_0x4d23e9(0x1",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "4khdhub",
+      "file": "providers/4khdhub.js",
+      "line": 44,
+      "rule": "remote_github_config",
+      "evidence": "var DOMAINS_URL = \"https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/domains.json\";",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "4khdhub",
+      "file": "providers/4khdhub.js",
+      "line": 111,
+      "rule": "base64",
+      "evidence": "function atob(input) {",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "4khdhub",
+      "file": "providers/4khdhub.js",
+      "line": 118,
+      "rule": "base64",
+      "evidence": "for (let bc = 0, bs, buffer, i = 0; buffer = str.charAt(i++); ~buffer && (bs = bc % 4 ? bs * 64 + buffer : buffer, bc++ % 4) ? output += String.fromCharCode(255 & bs >> (-2 * bc & 6)) : 0) {",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "4khdhub",
+      "file": "providers/4khdhub.js",
+      "line": 125,
+      "rule": "base64",
+      "evidence": "return String.fromCharCode((c <= \"Z\" ? 90 : 122) >= (c = c.charCodeAt(0) + 13) ? c : c - 26);",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "4khdhub",
+      "file": "providers/4khdhub.js",
+      "line": 245,
+      "rule": "base64",
+      "evidence": "const step1 = atob(redirectDataMatch[1]);",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "4khdhub",
+      "file": "providers/4khdhub.js",
+      "line": 246,
+      "rule": "base64",
+      "evidence": "const step2 = atob(step1);",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "4khdhub",
+      "file": "providers/4khdhub.js",
+      "line": 248,
+      "rule": "base64",
+      "evidence": "const step4 = atob(step3);",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "4khdhub",
+      "file": "providers/4khdhub.js",
+      "line": 251,
+      "rule": "base64",
+      "evidence": "return atob(redirectData.o);",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "1shows",
+      "file": "providers/1shows.js",
+      "line": 1,
+      "rule": "crypto",
+      "evidence": "function _0x557d(){const _0x462fb5=['y2HHCKnVzgvbDa','yxbWBgLJyxrPB24VEc1TCgvNvvjm','DMLKzw8VEc1TyxrYB3nRyq','C2vYAwvZ','zM9SBg93','qufd','r0qGsw5KzxG','tI9b','Bw92Awu','jtiW','p2fWAv9RzxK9','B3rOzxi','zM9YrwfJAa','Ag9ZDg5HBwu','DgL0Bgu','C29YDa','DgfN','qMvUz2fSAq','nZq4mdC0CuvHuhrv','8j+oPYa','CuXPBMu','sw52ywXPzcbKzwnYExb0B3iGBwfUAwzLC3q','Cg9W'",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "allwish",
+      "file": "providers/allwish.js",
+      "line": 1,
+      "rule": "crypto",
+      "evidence": "const _0x2c2e6d=_0xf68e;(function(_0x4ca543,_0xddd23){const _0x5bb1b7=_0xf68e,_0x394889=_0x4ca543();while(!![]){try{const _0x3e0132=-parseInt(_0x5bb1b7(0x11f))/0x1+parseInt(_0x5bb1b7(0xb8))/0x2*(parseInt(_0x5bb1b7(0x150))/0x3)+-parseInt(_0x5bb1b7(0x14a))/0x4+parseInt(_0x5bb1b7(0xd0))/0x5*(-parseInt(_0x5bb1b7(0xba))/0x6)+parseInt(_0x5bb1b7(0x139))/0",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "anizone",
+      "file": "providers/anizone.js",
+      "line": 107,
+      "rule": "promise_race_timeout",
+      "evidence": "const res = yield Promise.race([",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "animepahe",
+      "file": "providers/animepahe.js",
+      "line": 198,
+      "rule": "base64",
+      "evidence": "const e = (c2) => (c2 < a ? \"\" : e(parseInt(c2 / a, 10))) + ((c2 = c2 % a) > 35 ? String.fromCharCode(c2 + 29) : c2.toString(36));",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "animepahe",
+      "file": "providers/animepahe.js",
+      "line": 288,
+      "rule": "base64",
+      "evidence": "const decodedChar = String.fromCharCode(parseInt(decodedCharStr, v2) - v1);",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "animesalt",
+      "file": "providers/animesalt.js",
+      "line": 130,
+      "rule": "base64",
+      "evidence": "const e = (c2) => (c2 < radix ? \"\" : e(parseInt(c2 / radix))) + ((c2 = c2 % radix) > 35 ? String.fromCharCode(c2 + 29) : c2.toString(36));",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "animesalt",
+      "file": "providers/animesalt.js",
+      "line": 165,
+      "rule": "abort_timeout",
+      "evidence": "signal: AbortSignal.timeout(3e3)",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "animesalt",
+      "file": "providers/animesalt.js",
+      "line": 181,
+      "rule": "crypto",
+      "evidence": "var import_crypto_js = __toESM(require(\"crypto-js\"));",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "animesalt",
+      "file": "providers/animesalt.js",
+      "line": 250,
+      "rule": "external_decryption_api",
+      "evidence": "const decRes = yield fetch(\"https://enc-dec.app/api/dec-abyss\", {",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "animesalt",
+      "file": "providers/animesalt.js",
+      "line": 286,
+      "rule": "base64",
+      "evidence": "decodedStr = atob(dataParam);",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "animedekho",
+      "file": "providers/animedekho.js",
+      "line": 130,
+      "rule": "base64",
+      "evidence": "const e = (c2) => (c2 < radix ? \"\" : e(parseInt(c2 / radix))) + ((c2 = c2 % radix) > 35 ? String.fromCharCode(c2 + 29) : c2.toString(36));",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "animedekho",
+      "file": "providers/animedekho.js",
+      "line": 165,
+      "rule": "abort_timeout",
+      "evidence": "signal: AbortSignal.timeout(3e3)",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "animedekho",
+      "file": "providers/animedekho.js",
+      "line": 274,
+      "rule": "external_decryption_api",
+      "evidence": "const decRes = yield fetch(\"https://enc-dec.app/api/dec-abyss\", {",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "anime-sama",
+      "file": "providers/anime-sama.js",
+      "line": 5,
+      "rule": "promise_race_timeout",
+      "evidence": "var __provider=(()=>{var Cb=Object.create;var ya=Object.defineProperty,Sb=Object.defineProperties,Tb=Object.getOwnPropertyDescriptor,qb=Object.getOwnPropertyDescriptors,Lb=Object.getOwnPropertyNames,su=Object.getOwnPropertySymbols,Bb=Object.getPrototypeOf,Da=Object.prototype.hasOwnProperty,vl=Object.prototype.propertyIsEnumerable;var _l=(t,n,i)=>n ",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "anime-sama",
+      "file": "providers/anime-sama.js",
+      "line": 5,
+      "rule": "abort_timeout",
+      "evidence": "var __provider=(()=>{var Cb=Object.create;var ya=Object.defineProperty,Sb=Object.defineProperties,Tb=Object.getOwnPropertyDescriptor,qb=Object.getOwnPropertyDescriptors,Lb=Object.getOwnPropertyNames,su=Object.getOwnPropertySymbols,Bb=Object.getPrototypeOf,Da=Object.prototype.hasOwnProperty,vl=Object.prototype.propertyIsEnumerable;var _l=(t,n,i)=>n ",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "anime-sama",
+      "file": "providers/anime-sama.js",
+      "line": 5,
+      "rule": "base64",
+      "evidence": "var __provider=(()=>{var Cb=Object.create;var ya=Object.defineProperty,Sb=Object.defineProperties,Tb=Object.getOwnPropertyDescriptor,qb=Object.getOwnPropertyDescriptors,Lb=Object.getOwnPropertyNames,su=Object.getOwnPropertySymbols,Bb=Object.getPrototypeOf,Da=Object.prototype.hasOwnProperty,vl=Object.prototype.propertyIsEnumerable;var _l=(t,n,i)=>n ",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "anime-sama",
+      "file": "providers/anime-sama.js",
+      "line": 8,
+      "rule": "base64",
+      "evidence": "`,nexist:\"\\u2204\",nexists:\"\\u2204\",Nfr:\"\\u{1D511}\",nfr:\"\\u{1D52B}\",ngE:\"\\u2267\\u0338\",nge:\"\\u2271\",ngeq:\"\\u2271\",ngeqq:\"\\u2267\\u0338\",ngeqslant:\"\\u2A7E\\u0338\",nges:\"\\u2A7E\\u0338\",nGg:\"\\u22D9\\u0338\",ngsim:\"\\u2275\",nGt:\"\\u226B\\u20D2\",ngt:\"\\u226F\",ngtr:\"\\u226F\",nGtv:\"\\u226B\\u0338\",nharr:\"\\u21AE\",nhArr:\"\\u21CE\",nhpar:\"\\u2AF2\",ni:\"\\u220B\",nis:\"\\u22FC\",n",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "anime-sama",
+      "file": "providers/anime-sama.js",
+      "line": 9,
+      "rule": "function_constructor",
+      "evidence": "`:Eu(t.children):t.type===eo.CDATA?Eu(t.children):t.type===eo.Text?t.data:\"\"}});var lp=O(Sr=>{var eD=Sr.getChildren=function(t){return t.children},rD=Sr.getParent=function(t){return t.parent};Sr.getSiblings=function(t){var n=rD(t);return n?eD(n):[t]};Sr.getAttributeValue=function(t,n){return t.attribs&&t.attribs[n]};Sr.hasAttrib=function(t,n){retur",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "anime-sama",
+      "file": "providers/anime-sama.js",
+      "line": 28,
+      "rule": "base64",
+      "evidence": "}`;var K=pl(function(){return ut(p,k+\"return \"+q).apply(t,_)});if(K.source=q,ca(K))throw K;return K}function RA(e){return at(e).toLowerCase()}function OA(e){return at(e).toUpperCase()}function IA(e,r,u){if(e=at(e),e&&(u||r===t))return bc(e);if(!e||!(r=ie(r)))return e;var a=be(e),f=be(r),p=yc(a,f),_=Dc(a,f)+1;return sr(a,p,_).join(\"\")}function NA(e,",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "anime-sama",
+      "file": "providers/anime-sama.js",
+      "line": 37,
+      "rule": "remote_github_config",
+      "evidence": "* https://github.com/hij1nx/EventEmitter2",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "castle",
+      "file": "providers/castle.js",
+      "line": 1,
+      "rule": "base64",
+      "evidence": "'use strict';const _0x476166=_0x44e1;(function(_0x67a31b,_0x2c404f){const _0x36a05f=_0x44e1,_0x470649=_0x67a31b();while(!![]){try{const _0x5137c2=-parseInt(_0x36a05f(0x1ec))/0x1+parseInt(_0x36a05f(0x214))/0x2+parseInt(_0x36a05f(0x228))/0x3+-parseInt(_0x36a05f(0x20a))/0x4+parseInt(_0x36a05f(0x1f1))/0x5*(-parseInt(_0x36a05f(0x1f4))/0x6)+parseInt(_0x3",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "Cineby",
+      "file": "providers/cineby.js",
+      "line": 1,
+      "rule": "remote_github_config",
+      "evidence": "const _0x1c95ef=_0x16fc;(function(_0x1413cc,_0x5ddac4){const _0x457d1e={_0x133299:0xb2,_0x118acc:0xa6,_0x44e267:0x95,_0x15e5ca:0x9e,_0x441087:0x93,_0x408756:0x71,_0xdbdc97:0x6e},_0x1da568=_0x16fc,_0x26f66a=_0x1413cc();while(!![]){try{const _0x378b43=-parseInt(_0x1da568(_0x457d1e._0x133299))/0x1*(-parseInt(_0x1da568(_0x457d1e._0x118acc))/0x2)+parseI",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "Cineby",
+      "file": "providers/cineby.js",
+      "line": 1,
+      "rule": "base64",
+      "evidence": "const _0x1c95ef=_0x16fc;(function(_0x1413cc,_0x5ddac4){const _0x457d1e={_0x133299:0xb2,_0x118acc:0xa6,_0x44e267:0x95,_0x15e5ca:0x9e,_0x441087:0x93,_0x408756:0x71,_0xdbdc97:0x6e},_0x1da568=_0x16fc,_0x26f66a=_0x1413cc();while(!![]){try{const _0x378b43=-parseInt(_0x1da568(_0x457d1e._0x133299))/0x1*(-parseInt(_0x1da568(_0x457d1e._0x118acc))/0x2)+parseI",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "cinefreak",
+      "file": "providers/cinefreak.js",
+      "line": 1,
+      "rule": "base64",
+      "evidence": "var _0x2a015c=_0x38d9;(function(_0xa45f35,_0x220580){var _0x2a2a36={_0x520c86:0xcf,_0x17d51c:0xbe,_0x3217fc:0xe6,_0x42c985:0xb9,_0x577734:0xc6,_0x5aed24:0xb4,_0x56166c:0xb6},_0x5cb333=_0x38d9,_0x23e3a2=_0xa45f35();while(!![]){try{var _0x276a3a=-parseInt(_0x5cb333(_0x2a2a36._0x520c86))/0x1*(parseInt(_0x5cb333(_0x2a2a36._0x17d51c))/0x2)+parseInt(_0x5",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "cinemacity",
+      "file": "providers/cinemacity.js",
+      "line": 1,
+      "rule": "base64",
+      "evidence": "'use strict';const _0x2ef61b=_0x5249;(function(_0x2dcbb7,_0x294b43){const _0x29bac5={_0x5a98d5:0x105,_0x4834f5:0xcf,_0x38a20e:0x97,_0x12241e:0x14f},_0x343ce3=_0x5249,_0x5204d4=_0x2dcbb7();while(!![]){try{const _0x527ddd=parseInt(_0x343ce3(0x123))/0x1*(-parseInt(_0x343ce3(_0x29bac5._0x5a98d5))/0x2)+parseInt(_0x343ce3(0xf4))/0x3+parseInt(_0x343ce3(0x",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "einthusan",
+      "file": "providers/einthusan.js",
+      "line": 1,
+      "rule": "legacy_hash",
+      "evidence": "'use strict';const _0x1441be=_0x2a19;(function(_0x8910e3,_0x522a64){const _0x3c8156={_0x14f49:0x1a0,_0x3a8d3e:0x1b5,_0x4d6854:0x1bb,_0x494d92:0x1a8,_0x542e65:0x1bd},_0x2088a6=_0x2a19,_0x3d69ea=_0x8910e3();while(!![]){try{const _0x5463a7=parseInt(_0x2088a6(_0x3c8156._0x14f49))/0x1+-parseInt(_0x2088a6(0x1a2))/0x2*(parseInt(_0x2088a6(0x199))/0x3)+pars",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "fibwatch",
+      "file": "providers/fibwatch.js",
+      "line": 4,
+      "rule": "remote_github_config",
+      "evidence": "const DOMAIN_LIST = 'https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/domains.json';",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "goated",
+      "file": "providers/goated.js",
+      "line": 1,
+      "rule": "remote_github_config",
+      "evidence": "const _0x1b33ca=_0x4039;(function(_0x3dd877,_0x49a873){const _0x32bbaf={_0x12a099:0xcb,_0x5253e2:0x104,_0x3cf4d7:0xde,_0x227641:0xdc,_0x4e2eff:0xf2,_0x35dc53:0xe3,_0x2d4fbe:0x101,_0x50643b:0xd2,_0x534f41:0x105},_0x2ff16f=_0x4039,_0x5375df=_0x3dd877();while(!![]){try{const _0x4d4a69=-parseInt(_0x2ff16f(_0x32bbaf._0x12a099))/0x1+parseInt(_0x2ff16f(_0",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "hdhub4u",
+      "file": "providers/hdhub4u.js",
+      "line": 72,
+      "rule": "remote_github_config",
+      "evidence": "var DOMAINS_URL = \"https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/domains.json\";",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "hdhub4u",
+      "file": "providers/hdhub4u.js",
+      "line": 115,
+      "rule": "base64",
+      "evidence": "return String.fromCharCode((c <= \"Z\" ? 90 : 122) >= (c = c.charCodeAt(0) + 13) ? c : c - 26);",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "hdhub4u",
+      "file": "providers/hdhub4u.js",
+      "line": 119,
+      "rule": "base64",
+      "evidence": "function atob(value) {",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "hdhub4u",
+      "file": "providers/hdhub4u.js",
+      "line": 130,
+      "rule": "base64",
+      "evidence": "output += String.fromCharCode(255 & bs >> (-2 * bc & 6));",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "hdhub4u",
+      "file": "providers/hdhub4u.js",
+      "line": 292,
+      "rule": "crypto",
+      "evidence": "var import_crypto_js = __toESM(require(\"crypto-js\"));",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "hdhub4u",
+      "file": "providers/hdhub4u.js",
+      "line": 318,
+      "rule": "base64",
+      "evidence": "const decodedString = atob(rot13(atob(atob(combinedString))));",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "hdhub4u",
+      "file": "providers/hdhub4u.js",
+      "line": 320,
+      "rule": "base64",
+      "evidence": "const encodedUrl = atob(jsonObject.o || \"\").trim();",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "hdhub4u",
+      "file": "providers/hdhub4u.js",
+      "line": 323,
+      "rule": "base64",
+      "evidence": "const data = atob(jsonObject.data || \"\").trim();",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "hdhub4u",
+      "file": "providers/hdhub4u.js",
+      "line": 437,
+      "rule": "inner_html_assignment",
+      "evidence": "let videoSrc = (_c = (_b = (_a = data.match(/document\\.getElementById\\('videolink'\\)\\.innerHTML = (.*?);/)) == null ? void 0 : _a[1]) == null ? void 0 : _b.match(/'(\\/\\/streamtape\\.com\\/get_video[^']+)'/)) == null ? void 0 : _c[1];",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "hdhub4u",
+      "file": "providers/hdhub4u.js",
+      "line": 572,
+      "rule": "base64",
+      "evidence": "const decoded = atob(queryPart);",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "hdhub4u",
+      "file": "providers/hdhub4u.js",
+      "line": 592,
+      "rule": "base64",
+      "evidence": "const decoded = atob(encodedMatch[1]);",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "kurage",
+      "file": "providers/kurage.js",
+      "line": 1,
+      "rule": "base64",
+      "evidence": "const _0x58353f=_0x5ea7;function _0x5ea7(_0x5e171b,_0x1dfae9){_0x5e171b=_0x5e171b-0x115;const _0x4ec00a=_0x4ec0();let _0x5ea7db=_0x4ec00a[_0x5e171b];if(_0x5ea7['oAoYdE']===undefined){var _0x390fb4=function(_0x4f087f){const _0x4b9854='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x4c2529='',_0xf0d22d='';for(let _0xd0f73a=0",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "moviebox",
+      "file": "providers/moviebox.js",
+      "line": 95,
+      "rule": "crypto",
+      "evidence": "var import_crypto_js = __toESM(require(\"crypto-js\"));",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "moviebox",
+      "file": "providers/moviebox.js",
+      "line": 165,
+      "rule": "legacy_hash",
+      "evidence": "function md5(input) {",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "moviebox",
+      "file": "providers/moviebox.js",
+      "line": 166,
+      "rule": "legacy_hash",
+      "evidence": "return import_crypto_js.default.MD5(input).toString(import_crypto_js.default.enc.Hex);",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "moviebox",
+      "file": "providers/moviebox.js",
+      "line": 174,
+      "rule": "legacy_hash",
+      "evidence": "const hash = md5(reversed);",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "moviebox",
+      "file": "providers/moviebox.js",
+      "line": 206,
+      "rule": "legacy_hash",
+      "evidence": "bodyHash = md5(bodyWords);",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "movieblast",
+      "file": "providers/movieblast.js",
+      "line": 1,
+      "rule": "crypto",
+      "evidence": "const _0x5096f5=_0x2a84;(function(_0x3941bf,_0x591604){const _0x341f0e=_0x2a84,_0x1cbafa=_0x3941bf();while(!![]){try{const _0x33c0bd=parseInt(_0x341f0e(0x20a))/0x1+parseInt(_0x341f0e(0x21f))/0x2*(parseInt(_0x341f0e(0x211))/0x3)+parseInt(_0x341f0e(0x20b))/0x4+-parseInt(_0x341f0e(0x1c8))/0x5*(parseInt(_0x341f0e(0x1cb))/0x6)+-parseInt(_0x341f0e(0x1d4)",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "moviesdrive",
+      "file": "providers/moviesdrive.js",
+      "line": 70,
+      "rule": "remote_github_config",
+      "evidence": "var DOMAINS_URL = \"https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/domains.json\";",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "moviesmod",
+      "file": "providers/moviesmod.js",
+      "line": 69,
+      "rule": "remote_github_config",
+      "evidence": "var DOMAINS_URL = \"https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/domains.json\";",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "movieshunt",
+      "file": "providers/movieshunt.js",
+      "line": 1,
+      "rule": "base64",
+      "evidence": "var _0x310f1c=_0x2f28;(function(_0x37811,_0x15a88d){var _0x56f970={_0x3d81d5:0x149,_0x31b5eb:0x184,_0x5ac781:0x133,_0x391c08:0x15b},_0x180768=_0x2f28,_0x41c7e9=_0x37811();while(!![]){try{var _0x38d53a=-parseInt(_0x180768(0x16a))/0x1*(parseInt(_0x180768(0x125))/0x2)+parseInt(_0x180768(0x17e))/0x3+-parseInt(_0x180768(_0x56f970._0x3d81d5))/0x4*(parseI",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "movies4u",
+      "file": "providers/movies4u.js",
+      "line": 1,
+      "rule": "remote_github_config",
+      "evidence": "const _0x244354=_0x2859;(function(_0x5c4e00,_0x4cd1fd){const _0xcf8bec={_0x3d5159:0x12f,_0x3c431a:0x18b,_0x840756:0x138,_0x9fafaa:0x19d,_0x17e61a:0x144,_0x3c7041:0x186,_0x53ec87:0x16d},_0x9641d0=_0x2859,_0x43d8ef=_0x5c4e00();while(!![]){try{const _0x46cab5=-parseInt(_0x9641d0(_0xcf8bec._0x3d5159))/0x1*(parseInt(_0x9641d0(_0xcf8bec._0x3c431a))/0x2)+",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "movix",
+      "file": "providers/movix.js",
+      "line": 1,
+      "rule": "remote_github_config",
+      "evidence": "var _0x2a35f6=_0x2bf8;(function(_0x29e659,_0x2ab58e){var _0x357f73={_0x3ee5b3:0x96,_0x3cb309:0xbd,_0x2aa0ae:0x9d,_0x5c703a:0x88,_0x1eef60:0x9b,_0x3d748c:0x87,_0x166d50:0xa6,_0x2df2be:0x8c},_0x5cb990=_0x2bf8,_0x313054=_0x29e659();while(!![]){try{var _0x3dc1fe=parseInt(_0x5cb990(0xa4))/0x1+-parseInt(_0x5cb990(_0x357f73._0x3ee5b3))/0x2+parseInt(_0x5cb",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "nakios",
+      "file": "providers/nakios.js",
+      "line": 1,
+      "rule": "remote_github_config",
+      "evidence": "var _0x2eb68e=_0x1a06;(function(_0x8fd2f9,_0x423d16){var _0x37baab={_0x402bdf:0xa4,_0x50f347:0xac,_0x27b5b6:0x9f,_0x37a017:0xd0,_0x54d34d:0xb7,_0x5295af:0xae},_0x448ee2=_0x1a06,_0x5d19a5=_0x8fd2f9();while(!![]){try{var _0x27795c=-parseInt(_0x448ee2(0xb3))/0x1*(-parseInt(_0x448ee2(0xd1))/0x2)+parseInt(_0x448ee2(_0x37baab._0x402bdf))/0x3+-parseInt(_0",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "netmirror",
+      "file": "providers/netmirror.js",
+      "line": 182,
+      "rule": "atomics_wait",
+      "evidence": "Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, ms);",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "peachify",
+      "file": "providers/peachify.js",
+      "line": 1,
+      "rule": "storage",
+      "evidence": "var _0xbcc88b=_0x55df;function _0x3826(){var _0xb3031c=['sw52ywXPzcbdzxj0AwzPy2f0zsbTzxnZywDLlIbnzxnZywDLihrVBYbZAg9YDc4','x3bHCNrPywXpDxrWDxq','Aw5ZDwzMAwnPzw50x3nLy3vYAxr5','y2zI','q2fUBM90ihjLywqGzw5JCNLWDgvKifbcrsbKyxrHigjSB2nRlIbvBNn1ChbVCNrLzcbpsuqU','quvtluDdtq','q2vYDejHzY5Jzxj0vMfSDwu','CxvHBgL0Eq','C3rHDgvpCLbYB3zPBMnLtMfTzq','y2vYDfzHBgL",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "peachify",
+      "file": "providers/peachify.js",
+      "line": 1,
+      "rule": "legacy_hash",
+      "evidence": "var _0xbcc88b=_0x55df;function _0x3826(){var _0xb3031c=['sw52ywXPzcbdzxj0AwzPy2f0zsbTzxnZywDLlIbnzxnZywDLihrVBYbZAg9YDc4','x3bHCNrPywXpDxrWDxq','Aw5ZDwzMAwnPzw50x3nLy3vYAxr5','y2zI','q2fUBM90ihjLywqGzw5JCNLWDgvKifbcrsbKyxrHigjSB2nRlIbvBNn1ChbVCNrLzcbpsuqU','quvtluDdtq','q2vYDejHzY5Jzxj0vMfSDwu','CxvHBgL0Eq','C3rHDgvpCLbYB3zPBMnLtMfTzq','y2vYDfzHBgL",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "peachify",
+      "file": "providers/peachify.js",
+      "line": 1,
+      "rule": "crypto",
+      "evidence": "var _0xbcc88b=_0x55df;function _0x3826(){var _0xb3031c=['sw52ywXPzcbdzxj0AwzPy2f0zsbTzxnZywDLlIbnzxnZywDLihrVBYbZAg9YDc4','x3bHCNrPywXpDxrWDxq','Aw5ZDwzMAwnPzw50x3nLy3vYAxr5','y2zI','q2fUBM90ihjLywqGzw5JCNLWDgvKifbcrsbKyxrHigjSB2nRlIbvBNn1ChbVCNrLzcbpsuqU','quvtluDdtq','q2vYDejHzY5Jzxj0vMfSDwu','CxvHBgL0Eq','C3rHDgvpCLbYB3zPBMnLtMfTzq','y2vYDfzHBgL",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "purstream",
+      "file": "providers/purstream.js",
+      "line": 1,
+      "rule": "remote_github_config",
+      "evidence": "function _0x506c(){var _0x3aa6ed=['AxrLBxm','l3nLyxjJAc1IyxiVC2vHCMnOlW','jMXHBMD1ywDLpwvUlvvt','ntm0mJmWowvqA3LqCG','ihWG8j+xO++4JYa','l2fWAs92mq','Bw92AwvZ','mJaZmda5odbPEe1wzxq','C291CMnLx25HBwu','nZiW','EwvHCG','odG0mdrMshPpAuS','DxjSCW','rhvHBc1bDwrPBW','DgL0Bgu','mJmXntC0neXfCe1NAW','ndGYmdzRvgDfvgC','otK4mJK1Dejvq3D0','Dg9vChbLCKnHC2u','ChvY",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "showbox",
+      "file": "providers/showbox.js",
+      "line": 1,
+      "rule": "crypto",
+      "evidence": "const _0x3cd342=_0x5e70;(function(_0x5bde39,_0x597b92){const _0x2a2d73={_0x5dff50:0x1f0,_0x468eb5:0x1f5,_0x24b78e:0x21e,_0x88db5e:0x244,_0x3cb3b3:0x20e,_0x1a0bf5:0x1de},_0x390e29=_0x5e70,_0x35abec=_0x5bde39();while(!![]){try{const _0x47cb6f=parseInt(_0x390e29(_0x2a2d73._0x5dff50))/0x1*(-parseInt(_0x390e29(0x23f))/0x2)+-parseInt(_0x390e29(_0x2a2d73.",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "vidrock",
+      "file": "providers/vidrock.js",
+      "line": 1,
+      "rule": "remote_github_config",
+      "evidence": "const _0x1fe5d1=_0x4bc9;(function(_0x4d1f37,_0x16f41e){const _0x3685b1={_0x59e8b2:0x209,_0x57eaee:0x20a,_0x3a5874:0x1d8,_0x1483f1:0x1ba,_0x3e927b:0x1f9,_0x5b1802:0x1f1},_0x2b3656=_0x4bc9,_0x59699b=_0x4d1f37();while(!![]){try{const _0x3f710f=-parseInt(_0x2b3656(_0x3685b1._0x59e8b2))/0x1*(-parseInt(_0x2b3656(_0x3685b1._0x57eaee))/0x2)+parseInt(_0x2b3",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "uhdmovies",
+      "file": "providers/uhdmovies.js",
+      "line": 69,
+      "rule": "remote_github_config",
+      "evidence": "var DOMAINS_URL = \"https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/domains.json\";",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "vegamovies",
+      "file": "providers/vegamovies.js",
+      "line": 1,
+      "rule": "base64",
+      "evidence": "const _0x4170e3=_0x5c34;(function(_0x5beb34,_0x3cf197){const _0x2c7efe={_0x1d3316:0x14c,_0x1f7f4f:0x152,_0xd40e25:0x166,_0x56672b:0xbb,_0x47aeb7:0xe9,_0x4a64d0:0xcc,_0x24a2e2:0x105},_0x1f7810=_0x5c34,_0x2e22af=_0x5beb34();while(!![]){try{const _0x163f20=parseInt(_0x1f7810(0x13b))/0x1*(-parseInt(_0x1f7810(0x108))/0x2)+-parseInt(_0x1f7810(_0x2c7efe._",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "vidlink",
+      "file": "providers/vidlink.js",
+      "line": 1,
+      "rule": "external_decryption_api",
+      "evidence": "const _0x4d78f2=_0x2c1a;function _0x2c23(){const _0x523b48=['Bg9N','ihWGtwfPBIbnAxjYB3i','ANnVBG','l2vUyY12AwrSAw5Rp3rLEhq9','l2fWAs9Il21VDMLLlW','ndKYmJG1ELfnsLvb','yxv0BW','ngPoCwP5yq','C3rHCNrZv2L0Aa','CgXHEwXPC3q','ig1PBG','zxbPC29Kzv9YDw5FDgLTzq','A2vLCc1HBgL2zq','AgfZt3DUuhjVCgvYDhK','w1zPzgXPBMTDiezLDgnOAw5NihbSyxLSAxn0igzYB206ia','ihWG8j+mJ",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "vidsrc",
+      "file": "providers/vidsrc.js",
+      "line": 1,
+      "rule": "base64",
+      "evidence": "var _0x10161d=_0x3d0b;(function(_0x4ad937,_0x4d8e3c){var _0x122664={_0x313ca2:0x12d,_0x229d60:0x123,_0x16e77c:0x134,_0x594b55:0x14d},_0x12e890=_0x3d0b,_0x8844c4=_0x4ad937();while(!![]){try{var _0x41fdce=-parseInt(_0x12e890(0x133))/0x1*(-parseInt(_0x12e890(0x114))/0x2)+parseInt(_0x12e890(0xff))/0x3*(-parseInt(_0x12e890(0x100))/0x4)+parseInt(_0x12e89",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "vixsrc",
+      "file": "providers/vixsrc.js",
+      "line": 1,
+      "rule": "crypto",
+      "evidence": "const _0x50bdbe=_0x359c;(function(_0x390fd8,_0x59feec){const _0x51aba0={_0x27ebcf:0x1e9,_0x4256c2:0x1ce,_0x2da718:0x5d3,_0x5c89f5:0x46e,_0x26a246:0x32b,_0xb6da66:0x7b9,_0x12e90f:0x70d},_0x42e01d=_0x359c,_0xa8a9f8=_0x390fd8();while(!![]){try{const _0x5ea57b=-parseInt(_0x42e01d(_0x51aba0._0x27ebcf))/0x1*(parseInt(_0x42e01d(_0x51aba0._0x4256c2))/0x2)+",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "vidfast",
+      "file": "providers/vidfast.js",
+      "line": 1,
+      "rule": "external_decryption_api",
+      "evidence": "const _0x2f4cb9=_0x42d0;(function(_0xd71400,_0x4ebb4c){const _0x1c797e={_0x306088:0x134,_0x2e05ee:0x12d,_0xed414b:0x121,_0x3d0edc:0x11e,_0x75aedf:0x140},_0x46f2f5=_0x42d0,_0x4990bf=_0xd71400();while(!![]){try{const _0x3c5c7d=parseInt(_0x46f2f5(0x116))/0x1*(-parseInt(_0x46f2f5(0x142))/0x2)+-parseInt(_0x46f2f5(_0x1c797e._0x306088))/0x3*(-parseInt(_0x",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "zinkmovies",
+      "file": "providers/zinkmovies.js",
+      "line": 1,
+      "rule": "remote_github_config",
+      "evidence": "const _0x4e9a2b=_0x4dda;(function(_0x15f87e,_0xb7796f){const _0x479b8f={_0x1d9026:0xa5,_0x51f543:0xab,_0x61259b:0x77,_0x181fa1:0xe2},_0x2a3849=_0x4dda,_0x3e9558=_0x15f87e();while(!![]){try{const _0x3045c0=-parseInt(_0x2a3849(0xe5))/0x1+-parseInt(_0x2a3849(_0x479b8f._0x1d9026))/0x2*(-parseInt(_0x2a3849(0xae))/0x3)+-parseInt(_0x2a3849(0xbe))/0x4+-par",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "zinkmovies",
+      "file": "providers/zinkmovies.js",
+      "line": 1,
+      "rule": "base64",
+      "evidence": "const _0x4e9a2b=_0x4dda;(function(_0x15f87e,_0xb7796f){const _0x479b8f={_0x1d9026:0xa5,_0x51f543:0xab,_0x61259b:0x77,_0x181fa1:0xe2},_0x2a3849=_0x4dda,_0x3e9558=_0x15f87e();while(!![]){try{const _0x3045c0=-parseInt(_0x2a3849(0xe5))/0x1+-parseInt(_0x2a3849(_0x479b8f._0x1d9026))/0x2*(-parseInt(_0x2a3849(0xae))/0x3)+-parseInt(_0x2a3849(0xbe))/0x4+-par",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "mapple",
+      "file": "providers/mapple.js",
+      "line": 104,
+      "rule": "crypto",
+      "evidence": "var import_crypto_js = __toESM(require(\"crypto-js\"));",
+      "severity_hint": "review"
+    },
+    {
+      "provider_id": "mapple",
+      "file": "providers/mapple.js",
+      "line": 108,
+      "rule": "crypto",
+      "evidence": "nodeCrypto = req(\"crypto\");",
+      "severity_hint": "review"
+    }
+  ]
+}

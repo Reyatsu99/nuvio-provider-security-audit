@@ -1,0 +1,3251 @@
+{
+  "generated_at": "2026-12-19T13:32:13.282318+00:00",
+  "upstream_repository": "NuvioPlugin/All-in-One-Nuvio",
+  "upstream_branch": "main",
+  "upstream_commit": "3f09a6ff4360498895e622877af7a32212f75038",
+  "manifest_git_blob_sha": "6cd7241cdd8ef6b597e7704f2ee6de4657fc83a1",
+  "manifest_name": "All-in-One-Nuvio",
+  "manifest_version": "1.0.0",
+  "provider_count": 66,
+  "enabled_count": 66,
+  "provider_files_scanned": 66,
+  "providers": [
+    {
+      "id": "allanime",
+      "name": "AllAnime",
+      "version": "1.0.0",
+      "author": "",
+      "filename": "providers/allanime.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "ja"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/allanime.js",
+        "git_blob_sha": "525db1280a967f65c6effbb63db1644aad0dbbb1",
+        "sha256": "25fb224e2ac0575055aca1dfce4263bc069780b99d86433692f770289971c3ce",
+        "bytes": 19281,
+        "lines": 1,
+        "literal_hostnames": [
+          "allanime.day",
+          "api.themoviedb.org",
+          "graphql.anilist.co"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": true,
+          "base64": false,
+          "generated_identifiers": 789,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "4khdhub",
+      "name": "4KHDHub",
+      "version": "1.0.3",
+      "author": "Nuvio Team",
+      "filename": "providers/4khdhub.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mkv"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "hasSettings": false,
+      "source": {
+        "filename": "providers/4khdhub.js",
+        "git_blob_sha": "f9b3fd230444743806c86aa9aa5284c746722e9c",
+        "sha256": "b15a2919b7d776febed7c9ad254f96a6216c977be351b8133835ca4f9a1ec215",
+        "bytes": 18427,
+        "lines": 490,
+        "literal_hostnames": [
+          "4khdhub.click",
+          "api.themoviedb.org",
+          "raw.githubusercontent.com"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": true,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": true,
+          "generated_identifiers": 0,
+          "huge_one_line": false
+        }
+      }
+    },
+    {
+      "id": "1shows",
+      "name": "1Shows",
+      "version": "1.0.0",
+      "author": "A2R14N - Nuvio Team",
+      "filename": "providers/1shows.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mkv",
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "hasSettings": false,
+      "source": {
+        "filename": "providers/1shows.js",
+        "git_blob_sha": "9f01c530862e808a362866f2030cc47ab70e288f",
+        "sha256": "9d8e329755b00a42b1c05cd06a764a2993e1874f67b3b4e2a96b25894d62ceba",
+        "bytes": 53816,
+        "lines": 1,
+        "literal_hostnames": [
+          "api.themoviedb.org",
+          "streamtape.com",
+          "www.1shows.org"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": true,
+          "base64": false,
+          "generated_identifiers": 2640,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "allwish",
+      "name": "🌟 All-Wish",
+      "version": "1.0.1",
+      "author": "Kabir",
+      "filename": "providers/allwish.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "ja"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/allwish.js",
+        "git_blob_sha": "aac3c86fbb6d10af8ed541e5a4c8c685213e8501",
+        "sha256": "647edc750491af2165d0d8ab9d49e799c87e5d6e7571728e63582936589562a8",
+        "bytes": 28681,
+        "lines": 1,
+        "literal_hostnames": [
+          "api.themoviedb.org",
+          "megaplay.buzz"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": true,
+          "base64": false,
+          "generated_identifiers": 1279,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "animekai",
+      "name": "AnimeKai",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "filename": "providers/animekai.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/animekai.js",
+        "git_blob_sha": "bbc36809cdc88e867270f3cd7cd559868bea34bd",
+        "sha256": "15ea49f3f86be417b8f03e6395b8d0a6a0a1c5eedc2d133520cb627e2840be3d",
+        "bytes": 24779,
+        "lines": 1,
+        "literal_hostnames": [
+          "www3.anikai.cc"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 1309,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "anizone",
+      "name": "AniZone",
+      "version": "1.0.2",
+      "author": "Nuvio Team",
+      "filename": "providers/anizone.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "ja"
+      ],
+      "hasSettings": false,
+      "source": {
+        "filename": "providers/anizone.js",
+        "git_blob_sha": "4adac706180d16390fab4adf836b33423de98083",
+        "sha256": "f466a0a57eca8027a7e8fe717007bfeb29486beab073b84b5afefcd9e1806960",
+        "bytes": 29139,
+        "lines": 800,
+        "literal_hostnames": [
+          "anizone.to",
+          "api.ani.zip",
+          "api.jikan.moe",
+          "api.themoviedb.org",
+          "arm.haglund.dev",
+          "cinemeta-live.strem.io",
+          "v3-cinemeta.strem.io"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": true,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 0,
+          "huge_one_line": false
+        }
+      }
+    },
+    {
+      "id": "anikototv",
+      "name": "AnikotoTV",
+      "version": "1.0.5",
+      "author": "piratezoro9",
+      "filename": "providers/anikototv.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "formats": [
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "ja"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/anikototv.js",
+        "git_blob_sha": "1f5c486dfd436ac8632b23214d6660370fc24434",
+        "sha256": "4b75a13ad9f3a9e7c067e8cbd18a66830cce4ad0d7e75ed28eca66cf1ed32b5d",
+        "bytes": 20172,
+        "lines": 1,
+        "literal_hostnames": [
+          "api.themoviedb.org",
+          "graphql.anilist.co"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 945,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "anidb",
+      "name": "AniDB",
+      "version": "1.0.0",
+      "author": "Nuvio Team (ChillPill)",
+      "filename": "providers/anidb.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "ja",
+        "ko"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/anidb.js",
+        "git_blob_sha": "e3ce809b7f80caa6dad056af275792bfc2165db8",
+        "sha256": "60ec5bba1e6d0052b9fa495ddaeec23841a43dcaee18158db5f222e055c0c209",
+        "bytes": 14671,
+        "lines": 1,
+        "literal_hostnames": [
+          "api.themoviedb.org"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 740,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "animepahe",
+      "name": "AnimePahe",
+      "version": "1.0.1",
+      "author": "Nuvio Team",
+      "filename": "providers/animepahe.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "ja"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/animepahe.js",
+        "git_blob_sha": "374698a4b79ca96ee243c7f6777d9ac39d5de20c",
+        "sha256": "d9193dfaf16d14f2988e62f8581e9a6cbbdd61a398ea3776f92522a5417c2132",
+        "bytes": 22879,
+        "lines": 593,
+        "literal_hostnames": [
+          "animepahe.com",
+          "animepahe.org",
+          "animepahe.pw",
+          "api.jikan.moe",
+          "api.themoviedb.org",
+          "id-mapping-api-malid.hf.space",
+          "kwik.cx",
+          "pahe.win"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": true,
+          "generated_identifiers": 0,
+          "huge_one_line": false
+        }
+      }
+    },
+    {
+      "id": "animesalt",
+      "name": "AnimeSalt",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "filename": "providers/animesalt.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "hi",
+        "ta",
+        "te",
+        "en",
+        "ja"
+      ],
+      "hasSettings": false,
+      "source": {
+        "filename": "providers/animesalt.js",
+        "git_blob_sha": "2e79ac656b63f6ddaa1998c371437f8062e70518",
+        "sha256": "a60500654cb149f09411793dfedbac4313fd90db331f29151c8a0b9ea9028094",
+        "bytes": 24632,
+        "lines": 625,
+        "literal_hostnames": [
+          "abyssplayer.com",
+          "animesalt.cx",
+          "api.themoviedb.org",
+          "enc-dec.app",
+          "playhydrax.com",
+          "short.icu"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": true,
+          "promise_race_timeout": false,
+          "abort_timeout": true,
+          "legacy_hash": false,
+          "crypto": true,
+          "base64": true,
+          "generated_identifiers": 0,
+          "huge_one_line": false
+        }
+      }
+    },
+    {
+      "id": "animedekho",
+      "name": "AnimeDekho",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "filename": "providers/animedekho.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "hi",
+        "en",
+        "ja"
+      ],
+      "hasSettings": false,
+      "source": {
+        "filename": "providers/animedekho.js",
+        "git_blob_sha": "af522cdedae6d07707da6c99d67e003b5d47d269",
+        "sha256": "d192eee7e370e1766d7e81180646fc2e0b3bfec6e9beaeb03ceece13647f0998",
+        "bytes": 25853,
+        "lines": 695,
+        "literal_hostnames": [
+          "abyssplayer.com",
+          "animedekho.app",
+          "api.themoviedb.org",
+          "blakiteapi.xyz",
+          "enc-dec.app",
+          "playhydrax.com",
+          "short.icu"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": true,
+          "promise_race_timeout": false,
+          "abort_timeout": true,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": true,
+          "generated_identifiers": 0,
+          "huge_one_line": false
+        }
+      }
+    },
+    {
+      "id": "animetsu",
+      "name": "Animetsu",
+      "version": "1.0.0",
+      "author": "piratezoro9",
+      "filename": "providers/animetsu.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "ja"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/animetsu.js",
+        "git_blob_sha": "14f3854fab676831ed0b1131277416c0c9decea1",
+        "sha256": "243edd8c76b0995a72e02ba6ff7ca47add6063b1d471ebe378d3d6842bd8cadb",
+        "bytes": 22545,
+        "lines": 1,
+        "literal_hostnames": [
+          "aiometadata.elfhosted.com",
+          "animetsu.live",
+          "api.themoviedb.org",
+          "api4.thetvdb.com",
+          "graphql.anilist.co"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 1031,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "animeworld",
+      "name": "🗡️ AnimeWorld",
+      "version": "1.0.0",
+      "author": "piratezoro9",
+      "filename": "providers/animeworld.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "hi",
+        "en",
+        "ja"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/animeworld.js",
+        "git_blob_sha": "56b276e7a700c0400d30fe4e59d66e40c56c90a8",
+        "sha256": "bb241938cc73484976226c98bf2412cc53ab5205843627e6bb3fa7eaa73e61d4",
+        "bytes": 11372,
+        "lines": 1,
+        "literal_hostnames": [
+          "play.zephyrix.top",
+          "watchanimeworld.top"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 562,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "anime-sama",
+      "name": "🐍 Anime-Sama",
+      "version": "1.1.27",
+      "author": "Gowaru",
+      "filename": "providers/anime-sama.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mp4",
+        "mkv"
+      ],
+      "contentLanguage": [
+        "fr"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/anime-sama.js",
+        "git_blob_sha": "771d287be338a704b826ed93f1c18ea28992da21",
+        "sha256": "264b604bab0dedf5f1b50cd0b165ecb50fffb516c6cb8eca50ba07c0bcbec995",
+        "bytes": 274214,
+        "lines": 67,
+        "literal_hostnames": [
+          "anime-sama.to",
+          "api.themoviedb.org",
+          "arm.haglund.dev",
+          "github.com",
+          "lodash.com",
+          "npms.io",
+          "openjsf.org",
+          "sendvid.com",
+          "streamtape.com",
+          "underscorejs.org",
+          "v3-cinemeta.strem.io",
+          "video.sibnet.ru",
+          "vidmoly.me",
+          "vidoza.net",
+          "www.myvi.ru",
+          "www.themoviedb.org",
+          "younetu.org"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": true,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": true,
+          "external_decryption_api": false,
+          "promise_race_timeout": true,
+          "abort_timeout": true,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": true,
+          "generated_identifiers": 0,
+          "huge_one_line": false
+        }
+      }
+    },
+    {
+      "id": "allmovieland",
+      "name": "AllMovieLand",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "filename": "providers/allmovieland.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ta",
+        "te"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/allmovieland.js",
+        "git_blob_sha": "2d6079df27229b475797098c09a9f5c6dc4fb2cb",
+        "sha256": "0b4533ed32c82b28813b97fe9deb44d97d1f1884adf1a8208d231967347ae3ce",
+        "bytes": 14517,
+        "lines": 1,
+        "literal_hostnames": [
+          "allmovieland.you"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 652,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "animezey",
+      "name": "AnimeZeY",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "filename": "providers/animezey.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "pt"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/animezey.js",
+        "git_blob_sha": "1dab7e5706ac8e580026a80a3e007e3919ec5a71",
+        "sha256": "46e83c8d710830679b7f17eacb03e014fc4195237cd423fe63254862549f24ff",
+        "bytes": 47785,
+        "lines": 1,
+        "literal_hostnames": [],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 2387,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "desiflix",
+      "name": "DesiFlix",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "filename": "providers/desiflix.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "hasSettings": false,
+      "source": {
+        "filename": "providers/desiflix.js",
+        "git_blob_sha": "575c9abbe0d9834cf181b1b6b8722eed03f87aa0",
+        "sha256": "89d80b0ac5aac7e946680f35f3fa7ba4859e2a9e9ab42ef8a811b51518e63cac",
+        "bytes": 14501,
+        "lines": 1,
+        "literal_hostnames": [
+          "api.themoviedb.org",
+          "manifest.desitvhub.eu.org"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 746,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "castle",
+      "name": "🏰 Castle",
+      "version": "2.0.0",
+      "author": "Nuvio Team",
+      "filename": "providers/castle.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/castle.js",
+        "git_blob_sha": "ca94234401d95be8b6a6878c15bcdd966c4bdd14",
+        "sha256": "1b23fb0b7740e707fb2e3c5f6f69ca51c4bb4fc6afc8f1ae851af22e3f66bb89",
+        "bytes": 23481,
+        "lines": 1,
+        "literal_hostnames": [
+          "api.hlowb.com"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": true,
+          "generated_identifiers": 1012,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "Cineby",
+      "name": "Cineby",
+      "version": "1.9.2",
+      "author": "Nuvio Team",
+      "filename": "providers/cineby.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "ar",
+        "en"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/cineby.js",
+        "git_blob_sha": "1d4ee611ab10d580dcbbbc1b866b87a1e46b454d",
+        "sha256": "06a14293c93a83d3060684e042e7087031463c775717f8b5f1dfeaa0ba30d429",
+        "bytes": 19736,
+        "lines": 1,
+        "literal_hostnames": [
+          "api.themoviedb.org",
+          "raw.githubusercontent.com",
+          "www.cineby.at"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": true,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": true,
+          "generated_identifiers": 985,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "cinefreak",
+      "name": "CineFreak",
+      "version": "1.0.0",
+      "author": "piratezoro9",
+      "filename": "providers/cinefreak.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/cinefreak.js",
+        "git_blob_sha": "d2a3074c9d02a62c5907728cdfcf15c8679d0d87",
+        "sha256": "422d7f2fc6c51ea3d4f77596382cd817b1d482997c46ff7509b6ce11b205404d",
+        "bytes": 30268,
+        "lines": 1,
+        "literal_hostnames": [
+          "api.themoviedb.org",
+          "cinefreak.nl"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": true,
+          "generated_identifiers": 1578,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "moonflix",
+      "name": "MoonFlix",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "filename": "providers/moonflix.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mp4",
+        "mkv"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/moonflix.js",
+        "git_blob_sha": "b68f5875e4f11822746516b16c8319f9d2448ed7",
+        "sha256": "e4928ad7affd0f9d417fee3c3f90bcaf0f37ed2c577ab52dd391a6cd1635f12f",
+        "bytes": 13234,
+        "lines": 1,
+        "literal_hostnames": [
+          "api.themoviedb.org",
+          "confident-harmony-production-0578.up.railway.app",
+          "hvhyu-production.up.railway.app",
+          "player.moonflix.website",
+          "series-production-5c1c.up.railway.app"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 661,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "cinemacity",
+      "name": "CinemaCity",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "filename": "providers/cinemacity.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ar"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/cinemacity.js",
+        "git_blob_sha": "83bf253fbd3e7d789e403bb084a98c974dde027b",
+        "sha256": "faccc37938836b50acc6a8862e14b818a086289b63ba9c6d18d654ca933d8aac",
+        "bytes": 49155,
+        "lines": 1,
+        "literal_hostnames": [
+          "animemapping.realbestia.com",
+          "api.themoviedb.org"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": true,
+          "generated_identifiers": 2431,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "ctgmovies",
+      "name": "CTGMovies",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "filename": "providers/ctgmovies.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4",
+        "mkv"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/ctgmovies.js",
+        "git_blob_sha": "2b586b846faf802fab628f984e05fc41b1961313",
+        "sha256": "29128d8b2dac99a3ae3ff8e771ccbe14598efab021981b02867c7f3f7fc0e6c4",
+        "bytes": 24938,
+        "lines": 1,
+        "literal_hostnames": [
+          "cockpit.103.109.92.178.nip.io",
+          "ctgmovies.com"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 1304,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "dahmermovies",
+      "name": "Dahmermovies",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "filename": "providers/dahmermovies.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/dahmermovies.js",
+        "git_blob_sha": "c44961df08b82b7a45ef9888f2b58f6fe7c9d774",
+        "sha256": "891e5d0661a57ad5c0cdd64cf612f37098e7f86a95fc4096c09c87695ee86d1e",
+        "bytes": 8460,
+        "lines": 1,
+        "literal_hostnames": [
+          "a.111477.xyz"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 382,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "dahmermovies-tv",
+      "name": "Dahmermovies-TV",
+      "version": "1.0.1",
+      "author": "Nuvio Team",
+      "filename": "providers/dahmermovies-4k.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/dahmermovies-4k.js",
+        "git_blob_sha": "36eff02ac020ef94c9775a58802cc5039a37e417",
+        "sha256": "aa7da3b571ac5fcbce194e31e54b6c57f5e34c84f457097cd16c474d841fe479",
+        "bytes": 7831,
+        "lines": 1,
+        "literal_hostnames": [
+          "api.themoviedb.org"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 364,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "dooflix",
+      "name": "DooFlix",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "filename": "providers/dooflix.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "es"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/dooflix.js",
+        "git_blob_sha": "c9bdb222d26d556a999da369edc7c91799615a04",
+        "sha256": "2691befa44f5d8d8f30c1711021a9fb0fdfe09a90f5640dd97ede5670f3dca5a",
+        "bytes": 6343,
+        "lines": 1,
+        "literal_hostnames": [],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 273,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "einthusan",
+      "name": "Einthustan",
+      "version": "1.0.0",
+      "author": "✮☆[D3ADLY]☆✮",
+      "filename": "providers/einthusan.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "hi",
+        "ta",
+        "te",
+        "ba"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/einthusan.js",
+        "git_blob_sha": "19ef79c231f2dd7b1719166490d7c2dc6294d662",
+        "sha256": "34adb013fbac73ba3688f9bcc93e6418e28aeda1433dd04eb50cdec9cb6a82c8",
+        "bytes": 18635,
+        "lines": 1,
+        "literal_hostnames": [
+          "cdn2.einthusan.io",
+          "einthusan.asaddon.com",
+          "einthusan.tv"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": true,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 816,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "fibwatch",
+      "name": "FibWatch",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "filename": "providers/fibwatch.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4",
+        "mkv"
+      ],
+      "contentLanguage": [
+        "hi",
+        "bn",
+        "en"
+      ],
+      "hasSettings": false,
+      "source": {
+        "filename": "providers/fibwatch.js",
+        "git_blob_sha": "ddb2ef1140911b7ce5db8f130a8359d27f2e6c5f",
+        "sha256": "44c70f6199f09be51dba7e1e71ea0395260de31ea745ba2b3d2ae2950456d204",
+        "bytes": 8078,
+        "lines": 159,
+        "literal_hostnames": [
+          "api.themoviedb.org",
+          "fibwatch.art",
+          "raw.githubusercontent.com"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": true,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 0,
+          "huge_one_line": false
+        }
+      }
+    },
+    {
+      "id": "goated",
+      "name": "🐐 Goated",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "filename": "providers/goated.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mkv",
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ru",
+        "es"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/goated.js",
+        "git_blob_sha": "c4f7b12f054b458a57044d63cab23b0f60a5bdb3",
+        "sha256": "b4966c7fd78842d59085fe197bc89ddbbc6c23c9a0f9c5ba6b114eedb7673f00",
+        "bytes": 21628,
+        "lines": 1,
+        "literal_hostnames": [
+          "api.reallyfast.xyz",
+          "api.themoviedb.org",
+          "goated.cx",
+          "raw.githubusercontent.com"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": true,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 1075,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "gramcinema",
+      "name": "GramCinema",
+      "version": "1.0.0",
+      "author": "Xyr0nX • =[D3adly]=",
+      "filename": "providers/gramcinema.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ta",
+        "ru"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/gramcinema.js",
+        "git_blob_sha": "70243bfcc00f454e94b724dc67245900175db4bd",
+        "sha256": "03865cdddc4b4ae9e8155e1ccdf691b725ede65a9d86b3f4ca9b4943eed9d0bb",
+        "bytes": 17002,
+        "lines": 1,
+        "literal_hostnames": [
+          "api.themoviedb.org",
+          "bollywood.eu.org"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 825,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "hdghartv",
+      "name": "HDGharTV",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "filename": "providers/hdghartv.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "hasSettings": false,
+      "source": {
+        "filename": "providers/hdghartv.js",
+        "git_blob_sha": "894f178c72e4e48362736fa09b12247e308a4ceb",
+        "sha256": "8f6931a418a437f64d697f6eafdc27b8c2408cefd9accc5c7e7d9810871ed81a",
+        "bytes": 10347,
+        "lines": 1,
+        "literal_hostnames": [
+          "api.themoviedb.org"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 527,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "hdhub4u",
+      "name": "HDHub4u",
+      "version": "1.1.1",
+      "author": "Nuvio Team",
+      "filename": "providers/hdhub4u.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "hin"
+      ],
+      "hasSettings": false,
+      "source": {
+        "filename": "providers/hdhub4u.js",
+        "git_blob_sha": "461e5963669dc03d5140a0d7b60636d45a24fb45",
+        "sha256": "790a4dd3367eed5e47675cda920f3e2d0fed41a22e9303f6fb8269d54b89b780",
+        "bytes": 35551,
+        "lines": 846,
+        "literal_hostnames": [
+          "api.themoviedb.org",
+          "new6.hdhub4u.cl",
+          "raw.githubusercontent.com",
+          "search.hdhub4u.glass"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": true,
+          "remote_github_config": true,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": true,
+          "base64": true,
+          "generated_identifiers": 0,
+          "huge_one_line": false
+        }
+      }
+    },
+    {
+      "id": "hianime",
+      "name": "HiAnime",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "filename": "providers/hianime.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "ja",
+        "en"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/hianime.js",
+        "git_blob_sha": "7becfbdf6b85080dc3d4a8d1229f7c9a6d45ff52",
+        "sha256": "11124b38985b9780ad49e040b5d30a7143bc9541e27c7e314e70d9778a227af9",
+        "bytes": 16871,
+        "lines": 1,
+        "literal_hostnames": [
+          "api.themoviedb.org"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 751,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "hindmoviez",
+      "name": "HindMoviez",
+      "version": "1.0.1",
+      "author": "Sanchit (@S4NCHITT) — Murph's Streams",
+      "filename": "providers/hindmoviez.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/hindmoviez.js",
+        "git_blob_sha": "3655c672e7c6c583ebda10d8d1bab42216288746",
+        "sha256": "86b8c3a4dff3c98c05db88eb075936b2f4ec00d504b967f1150bdfbd6fa620ac",
+        "bytes": 30964,
+        "lines": 1,
+        "literal_hostnames": [
+          "mvlink.blog"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 1545,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "kurage",
+      "name": "Kurage",
+      "version": "1.0.0",
+      "author": "Paregi12",
+      "filename": "providers/kurage.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "ja"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/kurage.js",
+        "git_blob_sha": "80660e15748923d1227725841f034e418438eb34",
+        "sha256": "668797edb270c5fed931b08e0c92ca6693420041838f3b8ef49e28ddb1e7e463",
+        "bytes": 16396,
+        "lines": 1,
+        "literal_hostnames": [
+          "arm.haglund.dev",
+          "kurage.live",
+          "v3-cinemeta.strem.io"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": true,
+          "generated_identifiers": 783,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "moviebox",
+      "name": "MovieBox",
+      "version": "1.2.3",
+      "author": "Nuvio Team",
+      "filename": "providers/moviebox.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mp4",
+        "mpd"
+      ],
+      "contentLanguage": [
+        "en",
+        "hin",
+        "tam",
+        "tel"
+      ],
+      "hasSettings": false,
+      "source": {
+        "filename": "providers/moviebox.js",
+        "git_blob_sha": "e3e4f86636d83715014c2197fea7f8b0965834b3",
+        "sha256": "874dc691ce22292ffcbc7ef797000c5c2d7b26a1cc9d674503c4830ca17572d4",
+        "bytes": 29677,
+        "lines": 755,
+        "literal_hostnames": [
+          "api.themoviedb.org",
+          "api3.aoneroom.com",
+          "api4.aoneroom.com",
+          "api4sg.aoneroom.com",
+          "api5.aoneroom.com",
+          "api6.aoneroom.com",
+          "apig.inmoviebox.com",
+          "moviebox.ph"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": true,
+          "crypto": true,
+          "base64": false,
+          "generated_identifiers": 0,
+          "huge_one_line": false
+        }
+      }
+    },
+    {
+      "id": "movieblast",
+      "name": "MovieBlast",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "filename": "providers/movieblast.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ta",
+        "te"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/movieblast.js",
+        "git_blob_sha": "ea079e593c01caf757551085209f59c8e82fe904",
+        "sha256": "d3b04a5ee1a13fed77192b5226d46001508fe321fa747f0c519d0c23d5b1a974",
+        "bytes": 13423,
+        "lines": 1,
+        "literal_hostnames": [
+          "app.cloud-mb.xyz"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": true,
+          "base64": false,
+          "generated_identifiers": 579,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "moviesdrive",
+      "name": "MoviesDrive",
+      "version": "3.0.1",
+      "author": "Nuvio Team",
+      "filename": "providers/moviesdrive.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "hin"
+      ],
+      "hasSettings": false,
+      "source": {
+        "filename": "providers/moviesdrive.js",
+        "git_blob_sha": "de57cb522d42e33d099d0f1818a1ec1d3485e018",
+        "sha256": "d0e4e1b65490f2f3111d0f57253a746bcd4d4b0fd21ca5f1531463381518fdb4",
+        "bytes": 19020,
+        "lines": 435,
+        "literal_hostnames": [
+          "api.themoviedb.org",
+          "new4.moviesdrive.christmas",
+          "pixeldrain.dev",
+          "raw.githubusercontent.com"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": true,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 0,
+          "huge_one_line": false
+        }
+      }
+    },
+    {
+      "id": "moviesmod",
+      "name": "MoviesMod",
+      "version": "1.0.1",
+      "author": "Nuvio Team",
+      "filename": "providers/moviesmod.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "hasSettings": false,
+      "source": {
+        "filename": "providers/moviesmod.js",
+        "git_blob_sha": "282a35e44184dc5d968bb5ac596008809419bbf7",
+        "sha256": "ed4b69ec3bd2ec4b07824cec352838a00dbcca6c937d339a6d5a5f2267fdfe41",
+        "bytes": 20499,
+        "lines": 496,
+        "literal_hostnames": [
+          "api.themoviedb.org",
+          "moviesmod.army",
+          "raw.githubusercontent.com"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": true,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 0,
+          "huge_one_line": false
+        }
+      }
+    },
+    {
+      "id": "movieshunt",
+      "name": "🎬 MoviesHunt",
+      "version": "1.0.0",
+      "author": "piratezoro9",
+      "filename": "providers/movieshunt.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie"
+      ],
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "hi",
+        "en"
+      ],
+      "hasSettings": false,
+      "source": {
+        "filename": "providers/movieshunt.js",
+        "git_blob_sha": "bb6e20756550902005fa6ceb79c203fd474522a9",
+        "sha256": "6796beaa02d57e69cb033eec47a14a3b74782a0d08bcfd260421f10d4041392e",
+        "bytes": 34626,
+        "lines": 1,
+        "literal_hostnames": [
+          "abhilinks.site",
+          "api.themoviedb.org",
+          "vcloud.zip"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": true,
+          "generated_identifiers": 1792,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "movies4u",
+      "name": "Movies4u",
+      "version": "1.0.2",
+      "author": "Nuvio Team",
+      "filename": "providers/movies4u.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ta"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/movies4u.js",
+        "git_blob_sha": "ba75db79a588259423af5f8136d973165ebdb531",
+        "sha256": "bc4308578b53310c050c71b8e1835e0e0068300bd19a7826eba0e394d62bfbdd",
+        "bytes": 30685,
+        "lines": 1,
+        "literal_hostnames": [
+          "api.themoviedb.org",
+          "lucky-star-3059.salman-sohail93.workers.dev",
+          "m4uplay.store",
+          "raw.githubusercontent.com"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": true,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 1464,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "movix",
+      "name": "Movix VF",
+      "version": "1.0.0",
+      "author": "wooodyhood",
+      "filename": "providers/movix.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "fr"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/movix.js",
+        "git_blob_sha": "cda3b75c744585363aa1c568a4752fa2e4f75ab4",
+        "sha256": "7b658f1f8d1456986d235a9aadee3cad314fb9ba7ddd907978e16a14b6054e74",
+        "bytes": 13379,
+        "lines": 1,
+        "literal_hostnames": [
+          "api.movix",
+          "api.themoviedb.org",
+          "movix",
+          "raw.githubusercontent.com"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": true,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 695,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "nakios",
+      "name": "Nakios",
+      "version": "3.8.2",
+      "author": "Wooodyhood",
+      "filename": "providers/nakios.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "fr",
+        "en"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/nakios.js",
+        "git_blob_sha": "dbc543bfbf40dda8121b25e83012cd85cae8e810",
+        "sha256": "450b43a5eaebb8b3f3710fcf393271f5d739df9e0967d1f175d36b4fae17c8da",
+        "bytes": 10282,
+        "lines": 1,
+        "literal_hostnames": [
+          "api.themoviedb.org",
+          "raw.githubusercontent.com"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": true,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 516,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "netmirror",
+      "name": "NetMirror",
+      "version": "1.0.10",
+      "author": "Nuvio Team",
+      "filename": "providers/netmirror.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": null,
+      "contentLanguage": [
+        "en"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/netmirror.js",
+        "git_blob_sha": "57a89bae7a77a6c34da18693cbb0405f24f3d359",
+        "sha256": "95ea2e460b6e59ecbe2c36463558f180ed8d61c49f2acfea25c77e9e7536f144",
+        "bytes": 18395,
+        "lines": 455,
+        "literal_hostnames": [
+          "api.themoviedb.org",
+          "net52.cc",
+          "userver.net52.cc"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": true,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 0,
+          "huge_one_line": false
+        }
+      }
+    },
+    {
+      "id": "persianstremio",
+      "name": "🌸 PersianStremio",
+      "version": "1.4.0",
+      "author": "Nuvio Team",
+      "filename": "providers/persianstremio.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "pe"
+      ],
+      "hasSettings": false,
+      "source": {
+        "filename": "providers/persianstremio.js",
+        "git_blob_sha": "682f66c08a89c5b7edd7cc68864f4ed905fc347f",
+        "sha256": "04c8664fd3977a3279fc262be15e2dde88b409e79eb27cc2ae0d1c0b1056b7f9",
+        "bytes": 12643,
+        "lines": 1,
+        "literal_hostnames": [
+          "api.themoviedb.org"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 623,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "peachify",
+      "name": "🍑 Peachify",
+      "version": "1.0.0",
+      "author": "piratezoro9",
+      "filename": "providers/peachify.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi",
+        "te",
+        "ta",
+        "pt"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/peachify.js",
+        "git_blob_sha": "78374427f2e37dd4eb105b999ee0b98559f7bfa4",
+        "sha256": "0f9f52a4c69bebe4c843c0b3ae06a410d3688569316446f45877ad964c316499",
+        "bytes": 720713,
+        "lines": 1,
+        "literal_hostnames": [
+          "usa.eat-peach.sbs",
+          "uwu.eat-peach.sbs"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": true,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": true,
+          "crypto": true,
+          "base64": false,
+          "generated_identifiers": 41318,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "playimdb",
+      "name": "PlayIMDb",
+      "version": "2.0.0",
+      "author": "PirateZoro9",
+      "filename": "providers/playimdb.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/playimdb.js",
+        "git_blob_sha": "d37e7e6f75d706a61e113d748e38ae1676e3b96a",
+        "sha256": "e00e7b0d65b15622e0b6bcdce3ccc92d6226853197962348ced4af47343f07ab",
+        "bytes": 11841,
+        "lines": 1,
+        "literal_hostnames": [
+          "api.themoviedb.org",
+          "nextgencloudfabric.com",
+          "streamdata.vaplayer.ru"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 594,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "purstream",
+      "name": "Purstream",
+      "version": "3.0.0",
+      "author": "wooodyhood",
+      "filename": "providers/purstream.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "fr"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/purstream.js",
+        "git_blob_sha": "a01290605b1308dd16676d0817ba915adf7581f2",
+        "sha256": "02173d75d873826f33e7bd45bb1c7973e557845548a8634b3ed1a5161c89abb8",
+        "bytes": 15917,
+        "lines": 1,
+        "literal_hostnames": [
+          "api.purstream",
+          "api.themoviedb.org",
+          "purstream",
+          "raw.githubusercontent.com"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": true,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 794,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "showbox",
+      "name": "ShowBox",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "filename": "providers/showbox.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/showbox.js",
+        "git_blob_sha": "873f3b87cc27d3b829fd3b0b5e7ffd160a04fcb0",
+        "sha256": "b90ce3c9aceca167d9f97d57ba2487029b0dd75e61abc4d7e8ad1dd97864a1d5",
+        "bytes": 27232,
+        "lines": 1,
+        "literal_hostnames": [
+          "api.themoviedb.org",
+          "www.febbox.com"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": true,
+          "base64": false,
+          "generated_identifiers": 1326,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "topcartoons",
+      "name": "TopCartoons",
+      "version": "1.0.0",
+      "author": "Phisher",
+      "filename": "providers/topcartoons.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/topcartoons.js",
+        "git_blob_sha": "767265986d2c86d66babbe312b8296e78933cc4f",
+        "sha256": "df33f490a73779f40b29ad612863fd4b192768567338a2171289fe5316e40ef6",
+        "bytes": 6234,
+        "lines": 1,
+        "literal_hostnames": [],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 285,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "torrentio",
+      "name": "🧲 Torrentio",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "filename": "providers/torrentio.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/torrentio.js",
+        "git_blob_sha": "4c46eef344ec0fd43ff76f377da8d848b366e341",
+        "sha256": "f3262aeda6ee8887a3ef6181ba3c947f4d6442dd167065874be451240fe775c8",
+        "bytes": 12723,
+        "lines": 1,
+        "literal_hostnames": [
+          "api.themoviedb.org"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 616,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "vidrock",
+      "name": "🪨 VidRock",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "filename": "providers/vidrock.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "hasSettings": false,
+      "source": {
+        "filename": "providers/vidrock.js",
+        "git_blob_sha": "c60ecac2bb3e9faa913103b4a3cb66ad3d1984a2",
+        "sha256": "9513cf00755eb1b6bbeb570f9524fde4c6eeffd7ea61d28ff3f7a9882a692f0a",
+        "bytes": 21377,
+        "lines": 1,
+        "literal_hostnames": [
+          "api.themoviedb.org",
+          "raw.githubusercontent.com",
+          "vidrock.net"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": true,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 1113,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "uhdmovies",
+      "name": "UHDMovies",
+      "version": "1.2.1",
+      "author": "Nuvio Team",
+      "filename": "providers/uhdmovies.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mkv"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "hasSettings": false,
+      "source": {
+        "filename": "providers/uhdmovies.js",
+        "git_blob_sha": "9b26fa819445fdd9c2aea0aebd2f7e88cd705552",
+        "sha256": "192f464e50f89f8968850156db24cd9ba751b373cf3f9bf20041c119293d1212",
+        "bytes": 19147,
+        "lines": 471,
+        "literal_hostnames": [
+          "api.themoviedb.org",
+          "raw.githubusercontent.com",
+          "uhdmovies.my"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": true,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 0,
+          "huge_one_line": false
+        }
+      }
+    },
+    {
+      "id": "vegamovies",
+      "name": "VegaMovies",
+      "version": "2.0",
+      "author": "piratezoro9",
+      "filename": "providers/vegamovies.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mp4",
+        "mkv"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/vegamovies.js",
+        "git_blob_sha": "7006168214b9825d5253829a3c9b76a1e064af75",
+        "sha256": "0641a31d6068d8d2f3e5ca5d734494b24f69b89d6a5d027ae1a7b5eee1953d1a",
+        "bytes": 50278,
+        "lines": 1,
+        "literal_hostnames": [
+          "api.themoviedb.org",
+          "vcloud.zip"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": true,
+          "generated_identifiers": 2511,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "vidlink",
+      "name": "VidLink",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "filename": "providers/vidlink.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/vidlink.js",
+        "git_blob_sha": "6af14448b145f612400dd62ec25cfd28f389e097",
+        "sha256": "bedc41b8caf7e7cb371b5b96bb949970278c8a51b83847eaa64f46ca0317c521",
+        "bytes": 14409,
+        "lines": 1,
+        "literal_hostnames": [
+          "api.themoviedb.org",
+          "vidlink.pro"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": true,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 716,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "videasy",
+      "name": "VidEasy",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "filename": "providers/videasy.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/videasy.js",
+        "git_blob_sha": "5500744a53ff6f87c015e9835242df43ef831c50",
+        "sha256": "8fb7fbc12e23d28185927a5a7f47fa65874ff0d1b1f3e01f4dbf9813c4fc7862",
+        "bytes": 23259,
+        "lines": 1,
+        "literal_hostnames": [
+          "www.vidking.net"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 1117,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "vidsrc",
+      "name": "VidSrc",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "filename": "providers/vidsrc.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/vidsrc.js",
+        "git_blob_sha": "3df71712efd5d70d6543f5d58889f6363531096b",
+        "sha256": "c83b23943f9783f2b57008fac62f5fd2a05fea0c826f4b1ca74d53198152b286",
+        "bytes": 21623,
+        "lines": 1,
+        "literal_hostnames": [
+          "api.themoviedb.org",
+          "vidsrc.me",
+          "whisperingauroras.com"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": true,
+          "generated_identifiers": 1093,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "vixsrc",
+      "name": "VixSrc",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "filename": "providers/vixsrc.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "Ita"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/vixsrc.js",
+        "git_blob_sha": "69ec018e09be5272b8c67dd6c3042fac80b4a5ef",
+        "sha256": "b38a464f826f7ea87fee2c4e483ccbe9d5925e8a89a678a816b77873245611eb",
+        "bytes": 1083944,
+        "lines": 1,
+        "literal_hostnames": [
+          "komiknostalgia.id"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": true,
+          "base64": false,
+          "generated_identifiers": 49498,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "vidfast",
+      "name": "VidFast",
+      "version": "1.0.0",
+      "author": "Dustincos",
+      "filename": "providers/vidfast.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/vidfast.js",
+        "git_blob_sha": "fbd509a55e7831bac6d907c764f4928cdf3c3fd4",
+        "sha256": "9750c41a72fe7978d81eabd1b3704529cac0c13a7830a1d608afec5c892271cd",
+        "bytes": 12862,
+        "lines": 1,
+        "literal_hostnames": [
+          "vidfast.vc"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": true,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 626,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "vidlove",
+      "name": "❤️ VidLove",
+      "version": "1.0.0",
+      "author": "Jeff",
+      "filename": "providers/vidlove.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8",
+        "mkv"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "hasSettings": false,
+      "source": {
+        "filename": "providers/vidlove.js",
+        "git_blob_sha": "ec1b7c5d2c035392ce88c1cc6a9db6c31ffccbe3",
+        "sha256": "a8516b7fcc81ce7013b51f3be9a905de9defe34d654e52c01d0a944dbb624a89",
+        "bytes": 12758,
+        "lines": 1,
+        "literal_hostnames": [
+          "api.themoviedb.org",
+          "ballerinacappuccinalovestungtungtungsahur.com",
+          "player.vidlove.cc"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 630,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "xpass",
+      "name": "XPass",
+      "version": "1.0.0",
+      "author": "Dustincos",
+      "filename": "providers/xpass.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/xpass.js",
+        "git_blob_sha": "2c39c7e87eb84660bad5b444bca63096d8e860f3",
+        "sha256": "ad02f9faf8385c8857123ccb2931aa171f219a43c822daef32822ce1a834dbe5",
+        "bytes": 8150,
+        "lines": 1,
+        "literal_hostnames": [
+          "play.xpass.top"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 354,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "zinkmovies",
+      "name": "ZinkMovies",
+      "version": "1.0.0",
+      "author": "Kabir",
+      "filename": "providers/zinkmovies.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ta",
+        "te"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/zinkmovies.js",
+        "git_blob_sha": "9d8ce4bd846f9cd78de73c634f265b92ef0ab48d",
+        "sha256": "5989f97be6cce82a382e7dc29b8bc8e4c0441146fb994cf1950607fe5cae8bce",
+        "bytes": 28416,
+        "lines": 1,
+        "literal_hostnames": [
+          "api.themoviedb.org",
+          "gemma416okl.com",
+          "i-arch-400.keymi417exx.com",
+          "raw.githubusercontent.com",
+          "zinkmovies.wtf"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": true,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": true,
+          "generated_identifiers": 1381,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "onlykdrama",
+      "name": "🫰 OnlyKDrama",
+      "version": "1.0.0",
+      "author": "Moiz Ahmed + Codex",
+      "filename": "providers/onlykdrama.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "ko"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/onlykdrama.js",
+        "git_blob_sha": "951f62343ed47edc2d474f363e7ffdf1f8ee29fe",
+        "sha256": "f96d16c8b4e067394dd41f41a7fbc1a5bb1c3179c5198d35faaaa627e3cac02e",
+        "bytes": 19899,
+        "lines": 1,
+        "literal_hostnames": [],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 936,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "kisskh",
+      "name": "💋 Kisskh",
+      "version": "1.0.0",
+      "author": "Michat88",
+      "filename": "providers/kisskh.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "ko",
+        "ch",
+        "ja",
+        "th"
+      ],
+      "hasSettings": true,
+      "source": {
+        "filename": "providers/kisskh.js",
+        "git_blob_sha": "dbca38cf019983694440e03705dcfb9b24195004",
+        "sha256": "81b0afffb337390782cace12c5d657c6aa42765d05f5da986022284a99bafb98",
+        "bytes": 22854,
+        "lines": 1,
+        "literal_hostnames": [
+          "aiometadata.elfhosted.com",
+          "api.themoviedb.org",
+          "api4.thetvdb.com"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 1180,
+          "huge_one_line": true
+        }
+      }
+    },
+    {
+      "id": "reanime",
+      "name": "Reanime",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "filename": "providers/reanime.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "mkv",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "hasSettings": false,
+      "source": {
+        "filename": "providers/reanime.js",
+        "git_blob_sha": "21295c82c0cd9e70205de203c6e3ad89cb12b3c1",
+        "sha256": "14492eb5a9ed8e1402d744fd1de49092e82683146d09c1cd463db002448857c5",
+        "bytes": 26336,
+        "lines": 683,
+        "literal_hostnames": [
+          "api.themoviedb.org",
+          "arm.haglund.dev",
+          "flixcloud.cc",
+          "graphql.anilist.co",
+          "reanime.cz",
+          "reanime.to",
+          "reanime.wtf",
+          "v3-cinemeta.strem.io"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": false,
+          "base64": false,
+          "generated_identifiers": 0,
+          "huge_one_line": false
+        }
+      }
+    },
+    {
+      "id": "mapple",
+      "name": "Mapple",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "filename": "providers/mapple.js",
+      "enabled": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "hasSettings": false,
+      "source": {
+        "filename": "providers/mapple.js",
+        "git_blob_sha": "722e76310e0ab2988ebf0738fca49fef5e7d23aa",
+        "sha256": "e729a36b0d3f860f7c28576e634bc690e185b7bdcd4fc1f117ae523e1dbbc013",
+        "bytes": 16208,
+        "lines": 481,
+        "literal_hostnames": [
+          "api.themoviedb.org",
+          "mapple.fun",
+          "sub.wyzie.io"
+        ],
+        "flags": {
+          "dynamic_eval": false,
+          "function_constructor": false,
+          "storage": false,
+          "atomics_wait": false,
+          "inner_html_assignment": false,
+          "remote_github_config": false,
+          "external_decryption_api": false,
+          "promise_race_timeout": false,
+          "abort_timeout": false,
+          "legacy_hash": false,
+          "crypto": true,
+          "base64": false,
+          "generated_identifiers": 0,
+          "huge_one_line": false
+        }
+      }
+    }
+  ],
+  "scan_errors": []
+}

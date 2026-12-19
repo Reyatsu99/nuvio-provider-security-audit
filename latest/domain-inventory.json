@@ -1,0 +1,898 @@
+{
+  "generated_at": "2026-12-19T13:32:13.282318+00:00",
+  "upstream_commit": "3f09a6ff4360498895e622877af7a32212f75038",
+  "provider_files_scanned": 66,
+  "unique_literal_hostnames": 116,
+  "extraction_note": "Literal HTTP(S) hostnames only. Template placeholders are excluded. Constructed, encoded, relative and remote-config destinations may be missed. Presence is not a trust verdict.",
+  "domains": [
+    {
+      "host": "4khdhub.click",
+      "provider_count": 1,
+      "providers": [
+        "4khdhub"
+      ]
+    },
+    {
+      "host": "a.111477.xyz",
+      "provider_count": 1,
+      "providers": [
+        "dahmermovies"
+      ]
+    },
+    {
+      "host": "abhilinks.site",
+      "provider_count": 1,
+      "providers": [
+        "movieshunt"
+      ]
+    },
+    {
+      "host": "abyssplayer.com",
+      "provider_count": 2,
+      "providers": [
+        "animedekho",
+        "animesalt"
+      ]
+    },
+    {
+      "host": "aiometadata.elfhosted.com",
+      "provider_count": 2,
+      "providers": [
+        "animetsu",
+        "kisskh"
+      ]
+    },
+    {
+      "host": "allanime.day",
+      "provider_count": 1,
+      "providers": [
+        "allanime"
+      ]
+    },
+    {
+      "host": "allmovieland.you",
+      "provider_count": 1,
+      "providers": [
+        "allmovieland"
+      ]
+    },
+    {
+      "host": "anime-sama.to",
+      "provider_count": 1,
+      "providers": [
+        "anime-sama"
+      ]
+    },
+    {
+      "host": "animedekho.app",
+      "provider_count": 1,
+      "providers": [
+        "animedekho"
+      ]
+    },
+    {
+      "host": "animemapping.realbestia.com",
+      "provider_count": 1,
+      "providers": [
+        "cinemacity"
+      ]
+    },
+    {
+      "host": "animepahe.com",
+      "provider_count": 1,
+      "providers": [
+        "animepahe"
+      ]
+    },
+    {
+      "host": "animepahe.org",
+      "provider_count": 1,
+      "providers": [
+        "animepahe"
+      ]
+    },
+    {
+      "host": "animepahe.pw",
+      "provider_count": 1,
+      "providers": [
+        "animepahe"
+      ]
+    },
+    {
+      "host": "animesalt.cx",
+      "provider_count": 1,
+      "providers": [
+        "animesalt"
+      ]
+    },
+    {
+      "host": "animetsu.live",
+      "provider_count": 1,
+      "providers": [
+        "animetsu"
+      ]
+    },
+    {
+      "host": "anizone.to",
+      "provider_count": 1,
+      "providers": [
+        "anizone"
+      ]
+    },
+    {
+      "host": "api.ani.zip",
+      "provider_count": 1,
+      "providers": [
+        "anizone"
+      ]
+    },
+    {
+      "host": "api.hlowb.com",
+      "provider_count": 1,
+      "providers": [
+        "castle"
+      ]
+    },
+    {
+      "host": "api.jikan.moe",
+      "provider_count": 2,
+      "providers": [
+        "animepahe",
+        "anizone"
+      ]
+    },
+    {
+      "host": "api.movix",
+      "provider_count": 1,
+      "providers": [
+        "movix"
+      ]
+    },
+    {
+      "host": "api.purstream",
+      "provider_count": 1,
+      "providers": [
+        "purstream"
+      ]
+    },
+    {
+      "host": "api.reallyfast.xyz",
+      "provider_count": 1,
+      "providers": [
+        "goated"
+      ]
+    },
+    {
+      "host": "api.themoviedb.org",
+      "provider_count": 47,
+      "providers": [
+        "1shows",
+        "4khdhub",
+        "Cineby",
+        "allanime",
+        "allwish",
+        "anidb",
+        "anikototv",
+        "anime-sama",
+        "animedekho",
+        "animepahe",
+        "animesalt",
+        "animetsu",
+        "anizone",
+        "cinefreak",
+        "cinemacity",
+        "dahmermovies-tv",
+        "desiflix",
+        "fibwatch",
+        "goated",
+        "gramcinema",
+        "hdghartv",
+        "hdhub4u",
+        "hianime",
+        "kisskh",
+        "mapple",
+        "moonflix",
+        "moviebox",
+        "movies4u",
+        "moviesdrive",
+        "movieshunt",
+        "moviesmod",
+        "movix",
+        "nakios",
+        "netmirror",
+        "persianstremio",
+        "playimdb",
+        "purstream",
+        "reanime",
+        "showbox",
+        "torrentio",
+        "uhdmovies",
+        "vegamovies",
+        "vidlink",
+        "vidlove",
+        "vidrock",
+        "vidsrc",
+        "zinkmovies"
+      ]
+    },
+    {
+      "host": "api3.aoneroom.com",
+      "provider_count": 1,
+      "providers": [
+        "moviebox"
+      ]
+    },
+    {
+      "host": "api4.aoneroom.com",
+      "provider_count": 1,
+      "providers": [
+        "moviebox"
+      ]
+    },
+    {
+      "host": "api4.thetvdb.com",
+      "provider_count": 2,
+      "providers": [
+        "animetsu",
+        "kisskh"
+      ]
+    },
+    {
+      "host": "api4sg.aoneroom.com",
+      "provider_count": 1,
+      "providers": [
+        "moviebox"
+      ]
+    },
+    {
+      "host": "api5.aoneroom.com",
+      "provider_count": 1,
+      "providers": [
+        "moviebox"
+      ]
+    },
+    {
+      "host": "api6.aoneroom.com",
+      "provider_count": 1,
+      "providers": [
+        "moviebox"
+      ]
+    },
+    {
+      "host": "apig.inmoviebox.com",
+      "provider_count": 1,
+      "providers": [
+        "moviebox"
+      ]
+    },
+    {
+      "host": "app.cloud-mb.xyz",
+      "provider_count": 1,
+      "providers": [
+        "movieblast"
+      ]
+    },
+    {
+      "host": "arm.haglund.dev",
+      "provider_count": 4,
+      "providers": [
+        "anime-sama",
+        "anizone",
+        "kurage",
+        "reanime"
+      ]
+    },
+    {
+      "host": "ballerinacappuccinalovestungtungtungsahur.com",
+      "provider_count": 1,
+      "providers": [
+        "vidlove"
+      ]
+    },
+    {
+      "host": "blakiteapi.xyz",
+      "provider_count": 1,
+      "providers": [
+        "animedekho"
+      ]
+    },
+    {
+      "host": "bollywood.eu.org",
+      "provider_count": 1,
+      "providers": [
+        "gramcinema"
+      ]
+    },
+    {
+      "host": "cdn2.einthusan.io",
+      "provider_count": 1,
+      "providers": [
+        "einthusan"
+      ]
+    },
+    {
+      "host": "cinefreak.nl",
+      "provider_count": 1,
+      "providers": [
+        "cinefreak"
+      ]
+    },
+    {
+      "host": "cinemeta-live.strem.io",
+      "provider_count": 1,
+      "providers": [
+        "anizone"
+      ]
+    },
+    {
+      "host": "cockpit.103.109.92.178.nip.io",
+      "provider_count": 1,
+      "providers": [
+        "ctgmovies"
+      ]
+    },
+    {
+      "host": "confident-harmony-production-0578.up.railway.app",
+      "provider_count": 1,
+      "providers": [
+        "moonflix"
+      ]
+    },
+    {
+      "host": "ctgmovies.com",
+      "provider_count": 1,
+      "providers": [
+        "ctgmovies"
+      ]
+    },
+    {
+      "host": "einthusan.asaddon.com",
+      "provider_count": 1,
+      "providers": [
+        "einthusan"
+      ]
+    },
+    {
+      "host": "einthusan.tv",
+      "provider_count": 1,
+      "providers": [
+        "einthusan"
+      ]
+    },
+    {
+      "host": "enc-dec.app",
+      "provider_count": 2,
+      "providers": [
+        "animedekho",
+        "animesalt"
+      ]
+    },
+    {
+      "host": "fibwatch.art",
+      "provider_count": 1,
+      "providers": [
+        "fibwatch"
+      ]
+    },
+    {
+      "host": "flixcloud.cc",
+      "provider_count": 1,
+      "providers": [
+        "reanime"
+      ]
+    },
+    {
+      "host": "gemma416okl.com",
+      "provider_count": 1,
+      "providers": [
+        "zinkmovies"
+      ]
+    },
+    {
+      "host": "github.com",
+      "provider_count": 1,
+      "providers": [
+        "anime-sama"
+      ]
+    },
+    {
+      "host": "goated.cx",
+      "provider_count": 1,
+      "providers": [
+        "goated"
+      ]
+    },
+    {
+      "host": "graphql.anilist.co",
+      "provider_count": 4,
+      "providers": [
+        "allanime",
+        "anikototv",
+        "animetsu",
+        "reanime"
+      ]
+    },
+    {
+      "host": "hvhyu-production.up.railway.app",
+      "provider_count": 1,
+      "providers": [
+        "moonflix"
+      ]
+    },
+    {
+      "host": "i-arch-400.keymi417exx.com",
+      "provider_count": 1,
+      "providers": [
+        "zinkmovies"
+      ]
+    },
+    {
+      "host": "id-mapping-api-malid.hf.space",
+      "provider_count": 1,
+      "providers": [
+        "animepahe"
+      ]
+    },
+    {
+      "host": "komiknostalgia.id",
+      "provider_count": 1,
+      "providers": [
+        "vixsrc"
+      ]
+    },
+    {
+      "host": "kurage.live",
+      "provider_count": 1,
+      "providers": [
+        "kurage"
+      ]
+    },
+    {
+      "host": "kwik.cx",
+      "provider_count": 1,
+      "providers": [
+        "animepahe"
+      ]
+    },
+    {
+      "host": "lodash.com",
+      "provider_count": 1,
+      "providers": [
+        "anime-sama"
+      ]
+    },
+    {
+      "host": "lucky-star-3059.salman-sohail93.workers.dev",
+      "provider_count": 1,
+      "providers": [
+        "movies4u"
+      ]
+    },
+    {
+      "host": "m4uplay.store",
+      "provider_count": 1,
+      "providers": [
+        "movies4u"
+      ]
+    },
+    {
+      "host": "manifest.desitvhub.eu.org",
+      "provider_count": 1,
+      "providers": [
+        "desiflix"
+      ]
+    },
+    {
+      "host": "mapple.fun",
+      "provider_count": 1,
+      "providers": [
+        "mapple"
+      ]
+    },
+    {
+      "host": "megaplay.buzz",
+      "provider_count": 1,
+      "providers": [
+        "allwish"
+      ]
+    },
+    {
+      "host": "moviebox.ph",
+      "provider_count": 1,
+      "providers": [
+        "moviebox"
+      ]
+    },
+    {
+      "host": "moviesmod.army",
+      "provider_count": 1,
+      "providers": [
+        "moviesmod"
+      ]
+    },
+    {
+      "host": "movix",
+      "provider_count": 1,
+      "providers": [
+        "movix"
+      ]
+    },
+    {
+      "host": "mvlink.blog",
+      "provider_count": 1,
+      "providers": [
+        "hindmoviez"
+      ]
+    },
+    {
+      "host": "net52.cc",
+      "provider_count": 1,
+      "providers": [
+        "netmirror"
+      ]
+    },
+    {
+      "host": "new4.moviesdrive.christmas",
+      "provider_count": 1,
+      "providers": [
+        "moviesdrive"
+      ]
+    },
+    {
+      "host": "new6.hdhub4u.cl",
+      "provider_count": 1,
+      "providers": [
+        "hdhub4u"
+      ]
+    },
+    {
+      "host": "nextgencloudfabric.com",
+      "provider_count": 1,
+      "providers": [
+        "playimdb"
+      ]
+    },
+    {
+      "host": "npms.io",
+      "provider_count": 1,
+      "providers": [
+        "anime-sama"
+      ]
+    },
+    {
+      "host": "openjsf.org",
+      "provider_count": 1,
+      "providers": [
+        "anime-sama"
+      ]
+    },
+    {
+      "host": "pahe.win",
+      "provider_count": 1,
+      "providers": [
+        "animepahe"
+      ]
+    },
+    {
+      "host": "pixeldrain.dev",
+      "provider_count": 1,
+      "providers": [
+        "moviesdrive"
+      ]
+    },
+    {
+      "host": "play.xpass.top",
+      "provider_count": 1,
+      "providers": [
+        "xpass"
+      ]
+    },
+    {
+      "host": "play.zephyrix.top",
+      "provider_count": 1,
+      "providers": [
+        "animeworld"
+      ]
+    },
+    {
+      "host": "player.moonflix.website",
+      "provider_count": 1,
+      "providers": [
+        "moonflix"
+      ]
+    },
+    {
+      "host": "player.vidlove.cc",
+      "provider_count": 1,
+      "providers": [
+        "vidlove"
+      ]
+    },
+    {
+      "host": "playhydrax.com",
+      "provider_count": 2,
+      "providers": [
+        "animedekho",
+        "animesalt"
+      ]
+    },
+    {
+      "host": "purstream",
+      "provider_count": 1,
+      "providers": [
+        "purstream"
+      ]
+    },
+    {
+      "host": "raw.githubusercontent.com",
+      "provider_count": 14,
+      "providers": [
+        "4khdhub",
+        "Cineby",
+        "fibwatch",
+        "goated",
+        "hdhub4u",
+        "movies4u",
+        "moviesdrive",
+        "moviesmod",
+        "movix",
+        "nakios",
+        "purstream",
+        "uhdmovies",
+        "vidrock",
+        "zinkmovies"
+      ]
+    },
+    {
+      "host": "reanime.cz",
+      "provider_count": 1,
+      "providers": [
+        "reanime"
+      ]
+    },
+    {
+      "host": "reanime.to",
+      "provider_count": 1,
+      "providers": [
+        "reanime"
+      ]
+    },
+    {
+      "host": "reanime.wtf",
+      "provider_count": 1,
+      "providers": [
+        "reanime"
+      ]
+    },
+    {
+      "host": "search.hdhub4u.glass",
+      "provider_count": 1,
+      "providers": [
+        "hdhub4u"
+      ]
+    },
+    {
+      "host": "sendvid.com",
+      "provider_count": 1,
+      "providers": [
+        "anime-sama"
+      ]
+    },
+    {
+      "host": "series-production-5c1c.up.railway.app",
+      "provider_count": 1,
+      "providers": [
+        "moonflix"
+      ]
+    },
+    {
+      "host": "short.icu",
+      "provider_count": 2,
+      "providers": [
+        "animedekho",
+        "animesalt"
+      ]
+    },
+    {
+      "host": "streamdata.vaplayer.ru",
+      "provider_count": 1,
+      "providers": [
+        "playimdb"
+      ]
+    },
+    {
+      "host": "streamtape.com",
+      "provider_count": 2,
+      "providers": [
+        "1shows",
+        "anime-sama"
+      ]
+    },
+    {
+      "host": "sub.wyzie.io",
+      "provider_count": 1,
+      "providers": [
+        "mapple"
+      ]
+    },
+    {
+      "host": "uhdmovies.my",
+      "provider_count": 1,
+      "providers": [
+        "uhdmovies"
+      ]
+    },
+    {
+      "host": "underscorejs.org",
+      "provider_count": 1,
+      "providers": [
+        "anime-sama"
+      ]
+    },
+    {
+      "host": "usa.eat-peach.sbs",
+      "provider_count": 1,
+      "providers": [
+        "peachify"
+      ]
+    },
+    {
+      "host": "userver.net52.cc",
+      "provider_count": 1,
+      "providers": [
+        "netmirror"
+      ]
+    },
+    {
+      "host": "uwu.eat-peach.sbs",
+      "provider_count": 1,
+      "providers": [
+        "peachify"
+      ]
+    },
+    {
+      "host": "v3-cinemeta.strem.io",
+      "provider_count": 4,
+      "providers": [
+        "anime-sama",
+        "anizone",
+        "kurage",
+        "reanime"
+      ]
+    },
+    {
+      "host": "vcloud.zip",
+      "provider_count": 2,
+      "providers": [
+        "movieshunt",
+        "vegamovies"
+      ]
+    },
+    {
+      "host": "video.sibnet.ru",
+      "provider_count": 1,
+      "providers": [
+        "anime-sama"
+      ]
+    },
+    {
+      "host": "vidfast.vc",
+      "provider_count": 1,
+      "providers": [
+        "vidfast"
+      ]
+    },
+    {
+      "host": "vidlink.pro",
+      "provider_count": 1,
+      "providers": [
+        "vidlink"
+      ]
+    },
+    {
+      "host": "vidmoly.me",
+      "provider_count": 1,
+      "providers": [
+        "anime-sama"
+      ]
+    },
+    {
+      "host": "vidoza.net",
+      "provider_count": 1,
+      "providers": [
+        "anime-sama"
+      ]
+    },
+    {
+      "host": "vidrock.net",
+      "provider_count": 1,
+      "providers": [
+        "vidrock"
+      ]
+    },
+    {
+      "host": "vidsrc.me",
+      "provider_count": 1,
+      "providers": [
+        "vidsrc"
+      ]
+    },
+    {
+      "host": "watchanimeworld.top",
+      "provider_count": 1,
+      "providers": [
+        "animeworld"
+      ]
+    },
+    {
+      "host": "whisperingauroras.com",
+      "provider_count": 1,
+      "providers": [
+        "vidsrc"
+      ]
+    },
+    {
+      "host": "www.1shows.org",
+      "provider_count": 1,
+      "providers": [
+        "1shows"
+      ]
+    },
+    {
+      "host": "www.cineby.at",
+      "provider_count": 1,
+      "providers": [
+        "Cineby"
+      ]
+    },
+    {
+      "host": "www.febbox.com",
+      "provider_count": 1,
+      "providers": [
+        "showbox"
+      ]
+    },
+    {
+      "host": "www.myvi.ru",
+      "provider_count": 1,
+      "providers": [
+        "anime-sama"
+      ]
+    },
+    {
+      "host": "www.themoviedb.org",
+      "provider_count": 1,
+      "providers": [
+        "anime-sama"
+      ]
+    },
+    {
+      "host": "www.vidking.net",
+      "provider_count": 1,
+      "providers": [
+        "videasy"
+      ]
+    },
+    {
+      "host": "www3.anikai.cc",
+      "provider_count": 1,
+      "providers": [
+        "animekai"
+      ]
+    },
+    {
+      "host": "younetu.org",
+      "provider_count": 1,
+      "providers": [
+        "anime-sama"
+      ]
+    },
+    {
+      "host": "zinkmovies.wtf",
+      "provider_count": 1,
+      "providers": [
+        "zinkmovies"
+      ]
+    }
+  ]
+}
