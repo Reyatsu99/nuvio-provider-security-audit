@@ -1,0 +1,130 @@
+{
+  "upstream_commit": "3f09a6ff4360498895e622877af7a32212f75038",
+  "batch": "05",
+  "provider_files": [
+    {
+      "path": "providers/vidlove.js",
+      "blob_sha": "ec1b7c5d2c035392ce88c1cc6a9db6c31ffccbe3",
+      "bytes": 12758,
+      "lines": 2,
+      "domains": [
+        "api.themoviedb.org",
+        "ballerinacappuccinalovestungtungtungsahur.com",
+        "player.vidlove.cc"
+      ],
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 630,
+        "huge_one_line": true
+      }
+    },
+    {
+      "path": "providers/vidrock.js",
+      "blob_sha": "c60ecac2bb3e9faa913103b4a3cb66ad3d1984a2",
+      "bytes": 21377,
+      "lines": 2,
+      "domains": [
+        "api.themoviedb.org",
+        "raw.githubusercontent.com",
+        "vidrock.net"
+      ],
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 1113,
+        "huge_one_line": true
+      }
+    },
+    {
+      "path": "providers/vidsrc.js",
+      "blob_sha": "3df71712efd5d70d6543f5d58889f6363531096b",
+      "bytes": 21623,
+      "lines": 2,
+      "domains": [
+        "api.themoviedb.org",
+        "vidsrc.me",
+        "whisperingauroras.com"
+      ],
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": true,
+        "generated_identifiers": 1093,
+        "huge_one_line": true
+      }
+    },
+    {
+      "path": "providers/vixsrc.js",
+      "blob_sha": "69ec018e09be5272b8c67dd6c3042fac80b4a5ef",
+      "bytes": 1083944,
+      "lines": 1,
+      "domains": [
+        "komiknostalgia.id"
+      ],
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": true,
+        "base64": false,
+        "generated_identifiers": 49498,
+        "huge_one_line": true
+      }
+    },
+    {
+      "path": "providers/xpass.js",
+      "blob_sha": "2c39c7e87eb84660bad5b444bca63096d8e860f3",
+      "bytes": 8150,
+      "lines": 1,
+      "domains": [
+        "play.xpass.top"
+      ],
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": false,
+        "generated_identifiers": 354,
+        "huge_one_line": true
+      }
+    },
+    {
+      "path": "providers/zinkmovies.js",
+      "blob_sha": "9d8ce4bd846f9cd78de73c634f265b92ef0ab48d",
+      "bytes": 28416,
+      "lines": 2,
+      "domains": [
+        "api.themoviedb.org",
+        "gemma416okl.com",
+        "i-arch-400.keymi417exx.com",
+        "raw.githubusercontent.com",
+        "zinkmovies.wtf"
+      ],
+      "flags": {
+        "eval_or_function": false,
+        "storage": false,
+        "atomics_wait": false,
+        "inner_html": false,
+        "crypto": false,
+        "base64": true,
+        "generated_identifiers": 1381,
+        "huge_one_line": true
+      }
+    }
+  ]
+}
