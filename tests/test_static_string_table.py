@@ -11,12 +11,12 @@ class StaticStringTableTests(unittest.TestCase):
     def test_direct_table_and_numeric_decoder(self):
         source = r"""function dec(i){i=i-0x10;return arr()[i];}
         var arr=function(){return ["alpha","https:\x2f\x2fexample.test","omega"];};
-        const host=dec(0x11);"""
+        const host=dec(0x11); const partial=dec(0x12);"""
         result = static_string_table.decode_source(source)
         self.assertEqual(result["status"], "partial")
         self.assertEqual(result["strings"][0]["value"], "https://example.test")
         self.assertFalse(result["rotation_applied"])
-        self.assertEqual(result["decoded_url_hosts"][0]["host"], "example.test")
+        self.assertEqual([x["host"] for x in result["decoded_url_hosts"]], ["example.test"])
 
     def test_safe_numeric_arithmetic_is_resolved(self):
         source = "function dec(i){i=i-0x20;return arr()[i];} var arr=()=>['a','b','c']; dec(0x20+1*1);"
