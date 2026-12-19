@@ -50,7 +50,7 @@ class StaticStringTableTests(unittest.TestCase):
         var alias=dec;const chosen=alias(0xcb);
         """
         result = static_string_table.decode_source(source)
-        self.assertTrue(result["rotation_verified"])
+        self.assertTrue(result["rotation_verified"], result)
         self.assertEqual(result["rotation_count"], 1)
         self.assertTrue(result["table_base64_decoded"])
         self.assertEqual(result["strings"][0]["value"], "20")
