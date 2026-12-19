@@ -15,6 +15,9 @@ Independent, reproducible static security, privacy, and reliability review of pr
 - [Initial manual observations](docs/findings/initial-observations.md)
 - [Remote configuration supply-chain review](docs/findings/remote-config-dependencies.md)
 - [External decryption service data-flow review](docs/findings/external-decryption-service.md)
+- [Current official runtime architecture](docs/runtime-architecture.md)
+- [Research source register](docs/research-sources.md)
+- [Operating the research workspace](docs/operations.md)
 
 ## Snapshot details
 
@@ -28,11 +31,26 @@ Independent, reproducible static security, privacy, and reliability review of pr
 - Duplicate provider IDs/paths: none in this snapshot
 - Manifest structural observations: NetMirror has no `formats` field; one language tag is not lowercase (`Ita`).
 
+## Live research workspace
+
+- [Latest automated snapshot](latest/README.md)
+- [Latest source commits and releases](latest/sources.json)
+- [Latest provider inventory](latest/provider-inventory.json)
+- [Latest hostname inventory](latest/domain-inventory.json)
+- [Latest static scan summary](latest/scan-summary.json)
+- [Latest source findings](latest/source-scan-findings.json)
+- [Latest GitHub issue tracker](latest/github-issues.json)
+- [Latest Reddit digest](latest/reddit/README.md)
+
+The refresh workflow runs every 12 hours and can also be started manually from GitHub Actions. It tracks official Nuvio Mobile/TV source, the All-in-One provider repository, the community plugin directory and a community provider reference. Reddit feeds are best-effort because anonymous RSS/JSON access may be throttled.
+
 ## Run locally
 
-Requires Python 3.10+; no third-party packages are required. Clone/download the upstream provider repository so that `manifest.json` and `providers/` are under the same root.
+Requires Python 3.10+; no third-party packages are required. The refresh script fetches the current configured GitHub sources itself.
 
 ```bash
+python scripts/update_research.py
+python scripts/collect_reddit.py
 python scripts/validate_manifest.py PATH_TO_PROVIDER_REPOSITORY
 python scripts/scan_providers.py PATH_TO_PROVIDER_REPOSITORY --json-out audit-results.json --markdown-out audit-results.md
 python scripts/extract_domains.py PATH_TO_PROVIDER_REPOSITORY --out domains.json
