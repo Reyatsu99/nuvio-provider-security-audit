@@ -17,7 +17,7 @@
     {
       "id": "nuvio_mobile",
       "repository": "NuvioMedia/NuvioMobile",
-      "branch": "main",
+      "branch": null,
       "role": "official Nuvio mobile client",
       "monitor": [
         "plugin parser",
@@ -32,7 +32,7 @@
     {
       "id": "nuvio_tv",
       "repository": "NuvioMedia/NuvioTV",
-      "branch": "main",
+      "branch": null,
       "role": "official Nuvio Android TV client",
       "monitor": [
         "plugin manager",
@@ -46,7 +46,7 @@
     {
       "id": "nuvio_plugin_index",
       "repository": "NuvioCommunity/plugins",
-      "branch": "main",
+      "branch": null,
       "role": "Nuvio ecosystem plugin/add-on directory",
       "monitor": [
         "README.md",
@@ -57,7 +57,7 @@
     {
       "id": "provider_reference",
       "repository": "onrcvndev/nuvio-providers",
-      "branch": "main",
+      "branch": null,
       "role": "community provider implementation and development guide; unofficial reference",
       "monitor": [
         "README.md",
@@ -104,5 +104,10 @@
     "no_author_or_profile_collection": true,
     "redact_secrets": true,
     "report_source_dates": true
-  }
+  },
+  "github_issue_repositories": [
+    "NuvioPlugin/All-in-One-Nuvio",
+    "NuvioMedia/NuvioMobile",
+    "NuvioMedia/NuvioTV"
+  ]
 }
