@@ -1,43 +1,74 @@
 #!/usr/bin/env python3
-"""Collect public Reddit search RSS metadata; no login, comments, or user profiles."""
+"""Collect public Reddit RSS/JSON post metadata; no login, comments, or user profiles."""
 import argparse,json,urllib.error,urllib.parse,urllib.request,xml.etree.ElementTree as ET
 from datetime import datetime,timezone
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 CONFIG=ROOT/"config"/"research-sources.json"
 OUT=ROOT/"latest"/"reddit"
-UA="NuvioResearchAudit/1.0 (public RSS research; GitHub Reyatsu99)"
+UA="Mozilla/5.0 (compatible; NuvioResearchAudit/1.0; public feed reader)"
 ATOM="{http://www.w3.org/2005/Atom}"
-def collect(subreddit,query):
- params=urllib.parse.urlencode({"q":query,"restrict_sr":"on","sort":"new","t":"month"})
- url=f"https://www.reddit.com/r/{subreddit}/search.rss?{params}"
- req=urllib.request.Request(url,headers={"User-Agent":UA,"Accept":"application/atom+xml"})
- with urllib.request.urlopen(req,timeout=25) as response:xml=response.read()
+RESTRICTED_IN_NUVIO=("scraper","torrent","debrid","stream scraping","third-party provider","provider troubleshooting")
+def request(url,accept):
+ req=urllib.request.Request(url,headers={"User-Agent":UA,"Accept":accept})
+ with urllib.request.urlopen(req,timeout=25) as response:return response.read()
+def parse_rss(xml,subreddit):
  root=ET.fromstring(xml);entries=[]
  for entry in root.findall(ATOM+"entry"):
   link=entry.find(ATOM+"link");content=entry.findtext(ATOM+"content",default="")
   entries.append({"title":entry.findtext(ATOM+"title",default=""),"url":link.attrib.get("href") if link is not None else None,
    "updated":entry.findtext(ATOM+"updated",default=""),"summary":" ".join(content.split())[:1400],
    "subreddit":subreddit,"evidence_class":"community_report_unverified"})
- return {"subreddit":subreddit,"query":query,"feed_url":url,"collected_at":datetime.now(timezone.utc).isoformat(),
-  "entry_count":len(entries),"entries":entries}
+ return entries
+def parse_json(payload,subreddit):
+ data=json.loads(payload.decode("utf-8"));children=data.get("data",{}).get("children",[]);entries=[]
+ for child in children:
+  post=child.get("data",{})
+  entries.append({"title":post.get("title",""),"url":"https://www.reddit.com"+post.get("permalink",""),
+   "updated":datetime.fromtimestamp(post.get("created_utc",0),timezone.utc).isoformat(),
+   "summary":" ".join((post.get("selftext") or "").split())[:1400],
+   "subreddit":subreddit,"evidence_class":"community_report_unverified"})
+ return entries
+def collect(subreddit):
+ attempts=[
+  (f"https://www.reddit.com/r/{subreddit}/new/.rss?limit=50","application/atom+xml",parse_rss),
+  (f"https://old.reddit.com/r/{subreddit}/new/.rss?limit=50","application/atom+xml",parse_rss),
+  (f"https://www.reddit.com/r/{subreddit}/new.json?limit=50","application/json",parse_json),
+ ]
+ failures=[]
+ for url,accept,parser in attempts:
+  try:
+   entries=parser(request(url,accept),subreddit)
+   filtered=0
+   if subreddit.lower()=="nuvio":
+    kept=[]
+    for item in entries:
+     text=(item["title"]+" "+item["summary"]).lower()
+     if any(term in text for term in RESTRICTED_IN_NUVIO):filtered+=1
+     else:kept.append(item)
+    entries=kept
+   return {"subreddit":subreddit,"feed_url":url,"collected_at":datetime.now(timezone.utc).isoformat(),
+    "entry_count":len(entries),"filtered_by_subreddit_policy":filtered,"entries":entries,"fallback_errors":failures}
+  except Exception as exc:failures.append({"url":url,"error":str(exc)})
+ raise RuntimeError(json.dumps(failures))
 def main():
  parser=argparse.ArgumentParser();parser.add_argument("--config",type=Path,default=CONFIG);parser.add_argument("--output",type=Path,default=OUT);args=parser.parse_args()
  config=json.loads(args.config.read_text(encoding="utf-8"));args.output.mkdir(parents=True,exist_ok=True);results=[];errors=[]
  for feed in config.get("reddit_feeds",[]):
   sub=feed["subreddit"]
   try:
-   result=collect(sub,feed["query"]);results.append(result)
+   result=collect(sub);results.append(result)
    (args.output/(sub+".json")).write_text(json.dumps(result,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
-  except (urllib.error.URLError,TimeoutError,OSError,ET.ParseError) as exc:errors.append({"subreddit":sub,"error":str(exc)})
+  except Exception as exc:errors.append({"subreddit":sub,"error":str(exc)})
  combined={"collected_at":datetime.now(timezone.utc).isoformat(),
-  "source_policy":"Public RSS metadata only; no Reddit login, comments, profiles, or private communities.","subreddits":results,"errors":errors}
+  "source_policy":"Public RSS/JSON post metadata only; no Reddit login, comments, author profiles, or private communities.",
+  "subreddits":results,"errors":errors}
  (args.output/"index.json").write_text(json.dumps(combined,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
  md=["# Reddit research digest","",f"Collected: {combined['collected_at']}","",
   "> Community reports are unverified leads. Confirm technical claims against source code, official docs, or reproducible tests.",""]
  for result in results:
-  md.extend([f"## r/{result['subreddit']}",""])
-  if not result["entries"]:md.append("_No matching posts in the current RSS result._")
+  md.extend([f"## r/{result['subreddit']}","",f"Posts collected: {result['entry_count']}; filtered by community policy: {result['filtered_by_subreddit_policy']}.",""])
+  if not result["entries"]:md.append("_No matching public posts in the feed window._")
   for item in result["entries"]:
    md.append(f"- [{item['title']}]({item['url']}) — {item['updated']}")
    if item["summary"]:md.append(f"  - {item['summary']}")
