@@ -36,6 +36,7 @@ def extract_array(src: str, name: str):
     patterns = [
         rf"\b(?:var|let|const)\s+{re.escape(name)}\s*=\s*function\s*\([^)]*\)\s*\{{\s*return\s*\[",
         rf"\bfunction\s+{re.escape(name)}\s*\([^)]*\)\s*\{{\s*return\s*\[",
+        rf"\bfunction\s+{re.escape(name)}\s*\([^)]*\)\s*\{{\s*(?:var|let|const)\s+{IDENT}\s*=\s*\[",
         rf"\b{re.escape(name)}\s*=\s*\(\s*\)\s*=>\s*\[",
     ]
     match = next((m for p in patterns if (m := re.search(p, src))), None)
@@ -52,7 +53,7 @@ def extract_array(src: str, name: str):
         return None
     return None
 
-def safe_number(expr: str):
+def safe_number(expr: str, object_maps=None):
     """Evaluate only integer literals and arithmetic AST nodes; no names or calls."""
     expr = expr.strip().replace("!==", "!=").replace("===", "==")
     if not re.fullmatch(r"[0-9a-fA-FxXbBoO_()+\-*/% \t]+", expr): return None
@@ -61,8 +62,10 @@ def safe_number(expr: str):
     expr = re.sub(r"(?<![\w])0o[0-7_]+", lambda m: str(int(m.group(0).replace("_",""),8)), expr)
     try: tree = ast.parse(expr, mode="eval")
     except SyntaxError: return None
+    object_maps = object_maps or {}
     def ev(n):
         if isinstance(n, ast.Expression): return ev(n.body)
+        if isinstance(n, ast.Attribute) and isinstance(n.value, ast.Name): return object_maps.get(n.value.id, {}).get(n.attr)
         if isinstance(n, ast.Constant) and type(n.value) is int: return n.value
         if isinstance(n, ast.UnaryOp) and isinstance(n.op,(ast.UAdd,ast.USub)):
             v=ev(n.operand); return v if isinstance(n.op,ast.UAdd) else -v
@@ -84,6 +87,8 @@ def find_decoder(src: str):
         off=re.search(rf"\b{re.escape(arg)}\s*=\s*{re.escape(arg)}\s*-\s*({NUMBER})",body)
         lookup=re.search(rf"\b({IDENT})\s*\(\s*\)\s*\[\s*{re.escape(arg)}\s*\]",body)
         if off and lookup: return {"decoder":name,"table":lookup.group(1),"offset":int(off.group(1),0)}
+        local_lookup=re.search(rf"\b(?:var|let|const)\s+({IDENT})\s*=\s*({IDENT})\s*\(\s*\)\s*;.*?\b\1\s*\[\s*{re.escape(arg)}\s*\]",body,re.S)
+        if off and local_lookup: return {"decoder":name,"table":local_lookup.group(2),"offset":int(off.group(1),0)}
     return None
 
 def find_rotation_count(src: str, table_name: str):
@@ -219,9 +224,10 @@ def decode_source(src: str):
     if any(x is None for x in decoded_table):
         decoded_table = rotated
     calls=[]
+    object_maps=_numeric_object_maps(src)
     pattern=re.compile(rf"\b{re.escape(dec['decoder'])}\s*\(\s*([^()]*(?:\([^()]*\)[^()]*)?)\s*\)")
     for m in pattern.finditer(src):
-        raw=safe_number(m.group(1))
+        raw=safe_number(m.group(1), object_maps)
         if raw is None: continue
         idx=raw-dec["offset"]
         if 0 <= idx < len(rotated):
