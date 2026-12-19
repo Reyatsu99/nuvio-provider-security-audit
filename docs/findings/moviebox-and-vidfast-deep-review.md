@@ -21,6 +21,8 @@ Source: [providers/moviebox.js at audited commit](https://github.com/NuvioPlugin
 6. **Host fallback and response parsing.** Requests are retried across configured API hosts for selected failure statuses, and successful response text is parsed as JSON. This increases resilience but also means the provider's network trust boundary includes each configured host.
 7. **No direct evidence in the reviewed file of arbitrary local file access, credential harvesting, or a user-account password collection flow.** This is a bounded source observation, not a guarantee about remote servers or future versions.
 
+The static string-table resolver reports MovieBox as unsupported because this file does not expose the recognized obfuscated table/decoder pattern. That is expected for this readable source and is not a security finding; the MovieBox observations above come from direct static source review.
+
 ### MovieBox risk interpretation
 
 - **Moderate supply-chain / privacy review priority:** provider requests disclose ordinary request metadata and interact with third-party MovieBox infrastructure. The anonymous token and device-emulation behavior should be documented for users.
