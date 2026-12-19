@@ -1,0 +1,187 @@
+{
+  "upstream_commit": "3f09a6ff4360498895e622877af7a32212f75038",
+  "provider_count": 66,
+  "scanned_count": 66,
+  "pattern_hits_by_rule": {
+    "crypto": {
+      "provider_count": 11,
+      "providers": [
+        "allanime",
+        "1shows",
+        "allwish",
+        "animesalt",
+        "hdhub4u",
+        "moviebox",
+        "movieblast",
+        "peachify",
+        "showbox",
+        "vixsrc",
+        "mapple"
+      ]
+    },
+    "generated_identifiers": {
+      "provider_count": 51,
+      "providers": [
+        "allanime",
+        "1shows",
+        "allwish",
+        "animekai",
+        "anikototv",
+        "anidb",
+        "animetsu",
+        "animeworld",
+        "allmovieland",
+        "animezey",
+        "desiflix",
+        "castle",
+        "Cineby",
+        "cinefreak",
+        "moonflix",
+        "cinemacity",
+        "ctgmovies",
+        "dahmermovies",
+        "dahmermovies-tv",
+        "dooflix",
+        "einthusan",
+        "goated",
+        "gramcinema",
+        "hdghartv",
+        "hianime",
+        "hindmoviez",
+        "kurage",
+        "movieblast",
+        "movieshunt",
+        "movies4u",
+        "movix",
+        "nakios",
+        "persianstremio",
+        "peachify",
+        "playimdb",
+        "purstream",
+        "showbox",
+        "topcartoons",
+        "torrentio",
+        "vidrock",
+        "vegamovies",
+        "vidlink",
+        "videasy",
+        "vidsrc",
+        "vixsrc",
+        "vidfast",
+        "vidlove",
+        "xpass",
+        "zinkmovies",
+        "onlykdrama",
+        "kisskh"
+      ]
+    },
+    "huge_one_line": {
+      "provider_count": 51,
+      "providers": [
+        "allanime",
+        "1shows",
+        "allwish",
+        "animekai",
+        "anikototv",
+        "anidb",
+        "animetsu",
+        "animeworld",
+        "allmovieland",
+        "animezey",
+        "desiflix",
+        "castle",
+        "Cineby",
+        "cinefreak",
+        "moonflix",
+        "cinemacity",
+        "ctgmovies",
+        "dahmermovies",
+        "dahmermovies-tv",
+        "dooflix",
+        "einthusan",
+        "goated",
+        "gramcinema",
+        "hdghartv",
+        "hianime",
+        "hindmoviez",
+        "kurage",
+        "movieblast",
+        "movieshunt",
+        "movies4u",
+        "movix",
+        "nakios",
+        "persianstremio",
+        "peachify",
+        "playimdb",
+        "purstream",
+        "showbox",
+        "topcartoons",
+        "torrentio",
+        "vidrock",
+        "vegamovies",
+        "vidlink",
+        "videasy",
+        "vidsrc",
+        "vixsrc",
+        "vidfast",
+        "vidlove",
+        "xpass",
+        "zinkmovies",
+        "onlykdrama",
+        "kisskh"
+      ]
+    },
+    "base64": {
+      "provider_count": 15,
+      "providers": [
+        "4khdhub",
+        "animepahe",
+        "animesalt",
+        "animedekho",
+        "anime-sama",
+        "castle",
+        "Cineby",
+        "cinefreak",
+        "cinemacity",
+        "hdhub4u",
+        "kurage",
+        "movieshunt",
+        "vegamovies",
+        "vidsrc",
+        "zinkmovies"
+      ]
+    },
+    "eval_or_function": {
+      "provider_count": 3,
+      "providers": [
+        "animekai",
+        "animepahe",
+        "anime-sama"
+      ]
+    },
+    "inner_html": {
+      "provider_count": 1,
+      "providers": [
+        "hdhub4u"
+      ]
+    },
+    "atomics_wait": {
+      "provider_count": 1,
+      "providers": [
+        "netmirror"
+      ]
+    },
+    "storage": {
+      "provider_count": 1,
+      "providers": [
+        "peachify"
+      ]
+    }
+  },
+  "important_limitations": [
+    "Heuristic pattern matches require manual source tracing.",
+    "Literal URL extraction does not resolve DNS or test endpoints.",
+    "No provider code was executed.",
+    "No behavioural verdict is inferred from obfuscation, crypto, or API use alone."
+  ]
+}
