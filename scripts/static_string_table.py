@@ -236,9 +236,7 @@ def decode_source(src: str):
         rotations, rotation_method, encoded_table = checksum
     if table: rotations %= len(table)
     rotated=table[rotations:]+table[:rotations] if table else table
-    decoded_table = [_decode_obfuscated_value(x, encoded_table) for x in rotated]
-    if any(x is None for x in decoded_table):
-        decoded_table = rotated
+    decoded_table = [(_decode_obfuscated_value(x, encoded_table) if encoded_table else x) or x for x in rotated]
     calls=[]
     object_maps=_numeric_object_maps(src)
     decoder_names = {dec["decoder"]}
