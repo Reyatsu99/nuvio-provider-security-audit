@@ -371,6 +371,36 @@ def main():
         "providers": string_table_findings,
         "interpretation": "Static partial resolution only. Decoded string contents are intentionally omitted from this committed summary; call reachability and unresolved bootstrap logic require manual review.",
     })
+    string_table_md = [
+        "# Static string-table triage",
+        "",
+        "Generated: " + stamp,
+        "Upstream commit: " + commit_sha,
+        "",
+        "- Provider files examined: " + str(len(string_table_findings)),
+        "- Providers with supported tables: " + str(sum(x.get("status") in {"partial", "table_extracted_no_calls"} for x in string_table_findings)),
+        "- Providers with decoded call sites: " + str(sum(bool(x.get("decoded_call_count")) for x in string_table_findings)),
+        "- Distinct decoded URL hosts: " + str(len({h.get("host") for x in string_table_findings for h in x.get("decoded_url_hosts", []) if h.get("host")})),
+        "",
+        "| Provider | Status | Table entries | Rotation | Verified | Decoded calls | Decoded URL hosts |",
+        "|---|---|---:|---:|:---:|---:|---|",
+    ]
+    for item in sorted(string_table_findings, key=lambda x: str(x.get("provider_id", "" )).lower()):
+        hosts = ", ".join(h.get("host", "") for h in item.get("decoded_url_hosts", [])) or "—"
+        table_size = str(item.get("table_length") or "—")
+        rotation = str(item.get("rotation_count", 0)) if item.get("rotation_method") != "unsupported" else "—"
+        verified = "yes" if item.get("rotation_verified") else "no"
+        string_table_md.append(
+            "| " + str(item.get("provider_id", "unknown")) + " | " + str(item.get("status", "unknown")) +
+            " | " + table_size + " | " + rotation + " | " + verified + " | " +
+            str(item.get("decoded_call_count", 0)) + " | " + hosts + " |"
+        )
+    string_table_md.extend([
+        "",
+        "Decoded strings are not proof of reachability or runtime behavior. This report contains hostnames only, not full decoded string contents. See [the methodology](../docs/static-string-table-tool.md).",
+        "",
+    ])
+    (output / "string-table-summary.md").write_text("\\n".join(string_table_md), encoding="utf-8")
     write_json(output / "change-summary.json", {"generated_at": stamp, **changes})
 
     markdown = [
