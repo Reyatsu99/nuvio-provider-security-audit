@@ -18,6 +18,7 @@ Independent, reproducible static security, privacy, and reliability review of pr
 - [Plugin settings credential-storage review](docs/findings/plugin-settings-are-not-a-secret-vault.md)
 - [Current official runtime architecture](docs/runtime-architecture.md)
 - [Research source register](docs/research-sources.md)
+- [Reddit community research snapshot](docs/reddit-community-research.md)
 - [Operating the research workspace](docs/operations.md)
 
 ## Snapshot details
