@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-19T15:15:31.602918+00:00",
+  "generated_at": "2026-12-19T15:16:53.407435+00:00",
   "upstream_commit": "3f09a6ff4360498895e622877af7a32212f75038",
   "tool_version": 2,
   "execution": "none",
   "provider_files_examined": 66,
   "providers_with_supported_tables": 51,
-  "providers_with_decoded_calls": 0,
+  "providers_with_decoded_calls": 51,
   "decoded_url_hosts": [],
   "providers": [
     {
       "provider_id": "allanime",
       "file": "providers/allanime.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x50b4",
         "table": "_0x210b",
@@ -22,7 +22,7 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 119,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
@@ -43,7 +43,7 @@
     {
       "provider_id": "1shows",
       "file": "providers/1shows.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x5656",
         "table": "_0x557d",
@@ -54,14 +54,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 165,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "allwish",
       "file": "providers/allwish.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0xf68e",
         "table": "_0xc8f3",
@@ -72,14 +72,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 228,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "animekai",
       "file": "providers/animekai.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x4817",
         "table": "_0xc6b9",
@@ -90,7 +90,7 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 110,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
@@ -111,7 +111,7 @@
     {
       "provider_id": "anikototv",
       "file": "providers/anikototv.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x18f4",
         "table": "_0x4615",
@@ -122,14 +122,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 130,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "anidb",
       "file": "providers/anidb.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x15ba",
         "table": "_0x3bbb",
@@ -140,7 +140,7 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 93,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
@@ -189,7 +189,7 @@
     {
       "provider_id": "animetsu",
       "file": "providers/animetsu.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x1ae2",
         "table": "_0x56cd",
@@ -200,14 +200,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 150,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "animeworld",
       "file": "providers/animeworld.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x3571",
         "table": "_0xf2c8",
@@ -218,7 +218,7 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 22,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
@@ -239,7 +239,7 @@
     {
       "provider_id": "allmovieland",
       "file": "providers/allmovieland.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x1535",
         "table": "_0x1ca4",
@@ -250,14 +250,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 109,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "animezey",
       "file": "providers/animezey.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0xc337",
         "table": "_0x50b3",
@@ -268,14 +268,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 118,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "desiflix",
       "file": "providers/desiflix.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x5931",
         "table": "_0x27f4",
@@ -286,14 +286,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 54,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "castle",
       "file": "providers/castle.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x44e1",
         "table": "_0x576f",
@@ -304,14 +304,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 217,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "Cineby",
       "file": "providers/cineby.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x16fc",
         "table": "_0x2157",
@@ -322,14 +322,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 80,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "cinefreak",
       "file": "providers/cinefreak.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x38d9",
         "table": "_0x5153",
@@ -340,14 +340,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 80,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "moonflix",
       "file": "providers/moonflix.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x20d2",
         "table": "_0x3948",
@@ -358,14 +358,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 16,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "cinemacity",
       "file": "providers/cinemacity.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x5249",
         "table": "_0x1e7f",
@@ -376,14 +376,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 273,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "ctgmovies",
       "file": "providers/ctgmovies.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x4700",
         "table": "_0x43ff",
@@ -394,14 +394,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 94,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "dahmermovies",
       "file": "providers/dahmermovies.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x1c29",
         "table": "_0x3cc9",
@@ -412,14 +412,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 72,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "dahmermovies-tv",
       "file": "providers/dahmermovies-4k.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x496e",
         "table": "_0x39aa",
@@ -430,14 +430,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 65,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "dooflix",
       "file": "providers/dooflix.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0xe5ff",
         "table": "_0x356d",
@@ -448,14 +448,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 59,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "einthusan",
       "file": "providers/einthusan.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x2a19",
         "table": "_0x4b0c",
@@ -466,7 +466,7 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 91,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
@@ -487,7 +487,7 @@
     {
       "provider_id": "goated",
       "file": "providers/goated.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x4039",
         "table": "_0x3353",
@@ -498,14 +498,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 110,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "gramcinema",
       "file": "providers/gramcinema.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x199d",
         "table": "_0x5eb7",
@@ -516,14 +516,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 91,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "hdghartv",
       "file": "providers/hdghartv.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x3e8b",
         "table": "_0x4c12",
@@ -534,7 +534,7 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 78,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
@@ -555,7 +555,7 @@
     {
       "provider_id": "hianime",
       "file": "providers/hianime.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x518a",
         "table": "_0x492a",
@@ -566,14 +566,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 152,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "hindmoviez",
       "file": "providers/hindmoviez.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x24c6",
         "table": "_0xdabc",
@@ -584,14 +584,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 119,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "kurage",
       "file": "providers/kurage.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x5ea7",
         "table": "_0x4ec0",
@@ -602,7 +602,7 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 95,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
@@ -623,7 +623,7 @@
     {
       "provider_id": "movieblast",
       "file": "providers/movieblast.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x2a84",
         "table": "_0x50a4",
@@ -634,7 +634,7 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 87,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
@@ -669,7 +669,7 @@
     {
       "provider_id": "movieshunt",
       "file": "providers/movieshunt.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x2f28",
         "table": "_0x16be",
@@ -680,14 +680,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 114,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "movies4u",
       "file": "providers/movies4u.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x2859",
         "table": "_0x4d9a",
@@ -698,14 +698,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 99,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "movix",
       "file": "providers/movix.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x2bf8",
         "table": "_0x157f",
@@ -716,14 +716,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 21,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "nakios",
       "file": "providers/nakios.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x1a06",
         "table": "_0x5146",
@@ -734,7 +734,7 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 60,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
@@ -755,7 +755,7 @@
     {
       "provider_id": "persianstremio",
       "file": "providers/persianstremio.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0xe0f7",
         "table": "_0x213d",
@@ -766,14 +766,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 51,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "peachify",
       "file": "providers/peachify.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x55df",
         "table": "_0x3826",
@@ -784,14 +784,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 179,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "playimdb",
       "file": "providers/playimdb.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x351c",
         "table": "_0xad54",
@@ -802,14 +802,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 74,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "purstream",
       "file": "providers/purstream.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x1911",
         "table": "_0x506c",
@@ -820,14 +820,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 24,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "showbox",
       "file": "providers/showbox.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x5e70",
         "table": "_0x5eb0",
@@ -838,14 +838,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 99,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "topcartoons",
       "file": "providers/topcartoons.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x3235",
         "table": "_0x1ca4",
@@ -856,14 +856,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 52,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "torrentio",
       "file": "providers/torrentio.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x2b8c",
         "table": "_0x3841",
@@ -874,14 +874,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 53,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "vidrock",
       "file": "providers/vidrock.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x4bc9",
         "table": "_0x572c",
@@ -892,7 +892,7 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 54,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
@@ -913,7 +913,7 @@
     {
       "provider_id": "vegamovies",
       "file": "providers/vegamovies.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x5c34",
         "table": "_0x28fa",
@@ -924,14 +924,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 192,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "vidlink",
       "file": "providers/vidlink.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x2c1a",
         "table": "_0x2c23",
@@ -942,14 +942,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 65,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "videasy",
       "file": "providers/videasy.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x4a66",
         "table": "_0x429a",
@@ -960,14 +960,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 81,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "vidsrc",
       "file": "providers/vidsrc.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x3d0b",
         "table": "_0x5e39",
@@ -978,14 +978,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 105,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "vixsrc",
       "file": "providers/vixsrc.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x359c",
         "table": "_0xeb7b",
@@ -996,14 +996,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 884,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "vidfast",
       "file": "providers/vidfast.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x42d0",
         "table": "_0x55f9",
@@ -1014,14 +1014,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 82,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "vidlove",
       "file": "providers/vidlove.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x8990",
         "table": "_0x4992",
@@ -1032,14 +1032,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 55,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "xpass",
       "file": "providers/xpass.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0xff43",
         "table": "_0x3a2e",
@@ -1050,14 +1050,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 89,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "zinkmovies",
       "file": "providers/zinkmovies.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x4dda",
         "table": "_0x24a9",
@@ -1068,14 +1068,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 114,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "onlykdrama",
       "file": "providers/onlykdrama.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x147b",
         "table": "_0x932f",
@@ -1086,14 +1086,14 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 18,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
     {
       "provider_id": "kisskh",
       "file": "providers/kisskh.js",
-      "status": "table_extracted_no_calls",
+      "status": "partial",
       "decoder": {
         "decoder": "_0x33a8",
         "table": "_0x211a",
@@ -1104,7 +1104,7 @@
       "rotation_method": "no supported static rotation loop",
       "rotation_verified": false,
       "table_base64_decoded": false,
-      "decoded_call_count": 0,
+      "decoded_call_count": 112,
       "decoded_url_hosts": [],
       "limitations": "Only literal-bounded rotation loops and numeric arithmetic are resolved. Check reachability and surrounding control flow manually."
     },
