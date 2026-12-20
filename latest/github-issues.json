@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20T05:16:24.550067+00:00",
+  "generated_at": "2026-12-20T17:25:00.918961+00:00",
   "repositories": [
     {
       "repository": "NuvioPlugin/All-in-One-Nuvio",
-      "fetched_at": "2026-12-20T05:16:24.550067+00:00",
+      "fetched_at": "2026-12-20T17:25:00.918961+00:00",
       "open_issues": [
         {
           "number": 59,
@@ -289,8 +289,80 @@
     },
     {
       "repository": "NuvioMedia/NuvioMobile",
-      "fetched_at": "2026-12-20T05:16:24.550067+00:00",
+      "fetched_at": "2026-12-20T17:25:00.918961+00:00",
       "open_issues": [
+        {
+          "number": 2594,
+          "title": "[Feature]: Dual subtitle, prefer built-in then add-ons",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/2594",
+          "state": "open",
+          "updated_at": "2026-12-20T13:55:34Z",
+          "created_at": "2026-11-10T04:22:16Z",
+          "comments": 4,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 3091,
+          "title": "[Bug]: Infuse starts from 0:00 when Trakt only has a percentage for the title",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3091",
+          "state": "open",
+          "updated_at": "2026-12-20T13:45:48Z",
+          "created_at": "2026-12-20T13:45:48Z",
+          "comments": 0,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 3090,
+          "title": "[Bug]: [MacOS] Search Auto-Scroll",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3090",
+          "state": "open",
+          "updated_at": "2026-12-20T13:23:52Z",
+          "created_at": "2026-12-20T13:22:26Z",
+          "comments": 0,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 3089,
+          "title": "[Feature]: Add a Wactched section in the library tab",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3089",
+          "state": "open",
+          "updated_at": "2026-12-20T13:15:53Z",
+          "created_at": "2026-12-20T13:15:53Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 3088,
+          "title": "[Feature]: friends section",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3088",
+          "state": "open",
+          "updated_at": "2026-12-20T12:39:46Z",
+          "created_at": "2026-12-20T12:39:46Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 3087,
+          "title": "[Feature]: sharing watchlists",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3087",
+          "state": "open",
+          "updated_at": "2026-12-20T12:17:49Z",
+          "created_at": "2026-12-20T12:17:49Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
         {
           "number": 3086,
           "title": "[Bug]: Changing the Continue Watching Window leaves old Next Up cards in the row",
@@ -456,37 +528,57 @@
           "labels": [
             "bug"
           ]
-        },
-        {
-          "number": 2822,
-          "title": "Continue Watching artwork ignores preferred TMDB language when using Trakt",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/2822",
-          "state": "open",
-          "updated_at": "2026-12-16T21:38:13Z",
-          "created_at": "2026-11-29T11:13:18Z",
-          "comments": 4,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 3057,
-          "title": "[Feature]: Support importing local/external subtitle files (.srt / .ass / .vtt) directly in the player",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3057",
-          "state": "open",
-          "updated_at": "2026-12-16T15:38:26Z",
-          "created_at": "2026-12-16T14:16:33Z",
-          "comments": 1,
-          "labels": [
-            "enhancement"
-          ]
         }
       ]
     },
     {
       "repository": "NuvioMedia/NuvioTV",
-      "fetched_at": "2026-12-20T05:16:24.550067+00:00",
+      "fetched_at": "2026-12-20T17:25:00.918961+00:00",
       "open_issues": [
+        {
+          "number": 4792,
+          "title": "[Feature]: Optional end-to-end encryption for synced credentials, Usenet sources and addon URLs",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/4792",
+          "state": "open",
+          "updated_at": "2026-12-20T12:26:10Z",
+          "created_at": "2026-11-23T17:30:31Z",
+          "comments": 3,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 5369,
+          "title": "[Bug]: Confirmed subtitle timing is lost when resuming the same video",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5369",
+          "state": "open",
+          "updated_at": "2026-12-20T12:01:23Z",
+          "created_at": "2026-12-20T12:01:23Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 5367,
+          "title": "[Feature]: Show digital releases of library movies in the calendar",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5367",
+          "state": "open",
+          "updated_at": "2026-12-20T11:44:45Z",
+          "created_at": "2026-12-20T11:44:45Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 5365,
+          "title": "[Bug]: 1.2.0-beta.8 crashes in EglManager::swapBuffers with EGL_BAD_ALLOC (12291) on Mali-G52",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5365",
+          "state": "open",
+          "updated_at": "2026-12-20T08:40:17Z",
+          "created_at": "2026-12-20T08:40:17Z",
+          "comments": 0,
+          "labels": [
+            "bug"
+          ]
+        },
         {
           "number": 5362,
           "title": "[Bug]: Connecting Bluetooth earphones during playback stalls ExoPlayer in STATE_BUFFERING indefinitely (E-AC-3 5.1, Onn 4K Plus)",
@@ -594,72 +686,12 @@
           "labels": [
             "enhancement"
           ]
-        },
-        {
-          "number": 5304,
-          "title": "[Feature]: Improve the Modern Sidebar with in-menu profile switching",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5304",
-          "state": "open",
-          "updated_at": "2026-12-18T03:36:25Z",
-          "created_at": "2026-12-17T19:59:47Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 5308,
-          "title": "[Feature]: Show the current mode on the player's aspect-ratio button",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5308",
-          "state": "open",
-          "updated_at": "2026-12-17T22:31:54Z",
-          "created_at": "2026-12-17T22:31:54Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 988,
-          "title": "[Feature]: Separate Nuvio account and Trakt account per profile",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/988",
-          "state": "open",
-          "updated_at": "2026-12-17T21:41:02Z",
-          "created_at": "2026-03-21T21:34:28Z",
-          "comments": 4,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 4603,
-          "title": "[Bug]: 4k video stuttering when player's interface (or part of it) is shown over playing video since v1.1.0 stable.",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/4603",
-          "state": "open",
-          "updated_at": "2026-12-17T19:09:07Z",
-          "created_at": "2026-11-12T16:42:23Z",
-          "comments": 8,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 5303,
-          "title": "Bug: Blue colour tint on integrated trailers on Fire TV",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5303",
-          "state": "open",
-          "updated_at": "2026-12-17T18:32:19Z",
-          "created_at": "2026-12-17T18:32:19Z",
-          "comments": 0,
-          "labels": [
-            "bug"
-          ]
         }
       ]
     },
     {
       "repository": "michat88/nuvio-providers",
-      "fetched_at": "2026-12-20T05:16:24.550067+00:00",
+      "fetched_at": "2026-12-20T17:25:00.918961+00:00",
       "open_issues": []
     }
   ]
