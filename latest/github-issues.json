@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-21T05:53:16.363613+00:00",
+  "generated_at": "2026-12-21T21:09:36.753168+00:00",
   "repositories": [
     {
       "repository": "NuvioPlugin/All-in-One-Nuvio",
-      "fetched_at": "2026-12-21T05:53:16.363613+00:00",
+      "fetched_at": "2026-12-21T21:09:36.753168+00:00",
       "open_issues": [
         {
           "number": 59,
@@ -289,8 +289,30 @@
     },
     {
       "repository": "NuvioMedia/NuvioMobile",
-      "fetched_at": "2026-12-21T05:53:16.363613+00:00",
+      "fetched_at": "2026-12-21T21:09:36.753168+00:00",
       "open_issues": [
+        {
+          "number": 3100,
+          "title": "[Feature]: Let addons provide clickable ratings on the details page (e.g. ČSFD)",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3100",
+          "state": "open",
+          "updated_at": "2026-12-21T13:13:26Z",
+          "created_at": "2026-12-21T13:13:26Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 3099,
+          "title": "[Feature]: Official iOS App Store distribution with optional community support",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3099",
+          "state": "open",
+          "updated_at": "2026-12-21T11:51:03Z",
+          "created_at": "2026-12-21T11:51:03Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
         {
           "number": 3095,
           "title": "[Feature]: Data saver / low-connection mode with separate auto-play settings",
@@ -482,70 +504,110 @@
           "labels": [
             "bug"
           ]
-        },
-        {
-          "number": 3077,
-          "title": "[Bug]: Timestamps are removed at 90% completion even when an episode has an outro timestamp",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3077",
-          "state": "open",
-          "updated_at": "2026-12-18T19:26:08Z",
-          "created_at": "2026-12-18T19:26:08Z",
-          "comments": 0,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 3074,
-          "title": "[Feature]: Full date release",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3074",
-          "state": "open",
-          "updated_at": "2026-12-18T15:37:55Z",
-          "created_at": "2026-12-18T15:37:55Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 3067,
-          "title": "[Bug]: [iOS] Player gets stuck in Picture-in-Picture mode after an incoming phone call",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3067",
-          "state": "open",
-          "updated_at": "2026-12-17T20:38:44Z",
-          "created_at": "2026-12-17T20:38:10Z",
-          "comments": 0,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 3066,
-          "title": "[Feature]: Ability to hide the Continue Watching row, but not the Upcoming one",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3066",
-          "state": "open",
-          "updated_at": "2026-12-17T12:58:50Z",
-          "created_at": "2026-12-17T12:58:50Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
         }
       ]
     },
     {
       "repository": "NuvioMedia/NuvioTV",
-      "fetched_at": "2026-12-21T05:53:16.363613+00:00",
+      "fetched_at": "2026-12-21T21:09:36.753168+00:00",
       "open_issues": [
         {
-          "number": 5384,
-          "title": "Adding IntroHater as a fallback skip source in Nuvio",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5384",
+          "number": 5401,
+          "title": "[Bug]: ​TV remote login fails with \"token expired\" despite remaining time",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5401",
           "state": "open",
-          "updated_at": "2026-12-21T04:18:33Z",
-          "created_at": "2026-12-21T04:18:33Z",
+          "updated_at": "2026-12-21T20:56:16Z",
+          "created_at": "2026-12-21T20:48:24Z",
+          "comments": 2,
+          "labels": [
+            "bug",
+            "needs-info"
+          ]
+        },
+        {
+          "number": 5402,
+          "title": "[Bug]: short summary here",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5402",
+          "state": "open",
+          "updated_at": "2026-12-21T20:50:58Z",
+          "created_at": "2026-12-21T20:50:44Z",
+          "comments": 1,
+          "labels": [
+            "bug",
+            "needs-info"
+          ]
+        },
+        {
+          "number": 5303,
+          "title": "Bug: Blue colour tint on integrated trailers on Fire TV",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5303",
+          "state": "open",
+          "updated_at": "2026-12-21T20:11:43Z",
+          "created_at": "2026-12-17T18:32:19Z",
+          "comments": 2,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 5393,
+          "title": "[Bug]: Plugin repository refresh does not remove providers deleted from the manifest",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5393",
+          "state": "open",
+          "updated_at": "2026-12-21T17:47:50Z",
+          "created_at": "2026-12-21T17:46:18Z",
           "comments": 0,
-          "labels": []
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 5365,
+          "title": "[Bug]: 1.2.0-beta.8 crashes in EglManager::swapBuffers with EGL_BAD_ALLOC (12291) on Mali-G52",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5365",
+          "state": "open",
+          "updated_at": "2026-12-21T16:19:48Z",
+          "created_at": "2026-12-20T08:40:17Z",
+          "comments": 5,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 5390,
+          "title": "[Feature]: Scope approval for faster fullDebug PR builds",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5390",
+          "state": "open",
+          "updated_at": "2026-12-21T13:52:57Z",
+          "created_at": "2026-12-21T13:52:57Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 5388,
+          "title": "[Bug]: Trailer subtitles get cut off by the trailer zoom and hidden behind details page text",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5388",
+          "state": "open",
+          "updated_at": "2026-12-21T12:13:23Z",
+          "created_at": "2026-12-21T12:12:37Z",
+          "comments": 1,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 5386,
+          "title": "[Feature]: Show digital releases of library movies in the calendar",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5386",
+          "state": "open",
+          "updated_at": "2026-12-21T09:25:43Z",
+          "created_at": "2026-12-21T09:25:43Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
         },
         {
           "number": 5383,
@@ -596,16 +658,6 @@
           ]
         },
         {
-          "number": 5376,
-          "title": "[Feature]: Scope approval for faster fullDebug PR builds",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5376",
-          "state": "open",
-          "updated_at": "2026-12-20T23:13:02Z",
-          "created_at": "2026-12-20T23:13:02Z",
-          "comments": 0,
-          "labels": []
-        },
-        {
           "number": 5375,
           "title": "[Bug]: Up Next shows episodes that air after midnight local time (date comparison instead of air time)",
           "url": "https://github.com/NuvioMedia/NuvioTV/issues/5375",
@@ -628,104 +680,12 @@
           "labels": [
             "enhancement"
           ]
-        },
-        {
-          "number": 1367,
-          "title": "[Feature]: Longer wait time for \"Skip Intro/Recap\"",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/1367",
-          "state": "open",
-          "updated_at": "2026-12-20T21:46:03Z",
-          "created_at": "2026-04-14T05:45:03Z",
-          "comments": 7,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 5303,
-          "title": "Bug: Blue colour tint on integrated trailers on Fire TV",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5303",
-          "state": "open",
-          "updated_at": "2026-12-20T19:16:12Z",
-          "created_at": "2026-12-17T18:32:19Z",
-          "comments": 1,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 5372,
-          "title": "[Feature]: Localize built-in Nuvio Catalog collection titles",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5372",
-          "state": "open",
-          "updated_at": "2026-12-20T17:38:27Z",
-          "created_at": "2026-12-20T17:38:27Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 4792,
-          "title": "[Feature]: Optional end-to-end encryption for synced credentials, Usenet sources and addon URLs",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/4792",
-          "state": "open",
-          "updated_at": "2026-12-20T12:26:10Z",
-          "created_at": "2026-11-23T17:30:31Z",
-          "comments": 3,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 5369,
-          "title": "[Bug]: Confirmed subtitle timing is lost when resuming the same video",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5369",
-          "state": "open",
-          "updated_at": "2026-12-20T12:01:23Z",
-          "created_at": "2026-12-20T12:01:23Z",
-          "comments": 0,
-          "labels": []
-        },
-        {
-          "number": 5367,
-          "title": "[Feature]: Show digital releases of library movies in the calendar",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5367",
-          "state": "open",
-          "updated_at": "2026-12-20T11:44:45Z",
-          "created_at": "2026-12-20T11:44:45Z",
-          "comments": 0,
-          "labels": []
-        },
-        {
-          "number": 5365,
-          "title": "[Bug]: 1.2.0-beta.8 crashes in EglManager::swapBuffers with EGL_BAD_ALLOC (12291) on Mali-G52",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5365",
-          "state": "open",
-          "updated_at": "2026-12-20T08:40:17Z",
-          "created_at": "2026-12-20T08:40:17Z",
-          "comments": 0,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 5362,
-          "title": "[Bug]: Connecting Bluetooth earphones during playback stalls ExoPlayer in STATE_BUFFERING indefinitely (E-AC-3 5.1, Onn 4K Plus)",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5362",
-          "state": "open",
-          "updated_at": "2026-12-19T23:29:56Z",
-          "created_at": "2026-12-19T23:29:56Z",
-          "comments": 0,
-          "labels": [
-            "bug"
-          ]
         }
       ]
     },
     {
       "repository": "michat88/nuvio-providers",
-      "fetched_at": "2026-12-21T05:53:16.363613+00:00",
+      "fetched_at": "2026-12-21T21:09:36.753168+00:00",
       "open_issues": []
     }
   ]

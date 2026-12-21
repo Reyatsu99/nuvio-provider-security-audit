@@ -7,7 +7,7 @@ Providers added: 0
 Providers removed: 0
 Providers modified: 0
 Providers unchanged: 66
-Repositories with new commits: 1
+Repositories with new commits: 2
 Literal hostnames added: 0
 Literal hostnames removed: 0
 
@@ -25,4 +25,5 @@ Literal hostnames removed: 0
 
 ## Repository commits
 
-- NuvioMedia/NuvioMobile: 2a575b32fdfe0509f9814cdf54e062a8218cde52 -> 172b5c21239f42b8a5ec3954d966e3bb38db7699
+- NuvioMedia/NuvioMobile: 172b5c21239f42b8a5ec3954d966e3bb38db7699 -> 9bfdc264c0684572e07747120a146e022c33f5a7
+- NuvioMedia/NuvioTV: 7a344a8fba3ab136e3afb1d7795bf1bfbf189de7 -> 4defafb868e0e941cb3a1b8a1423ce116af5942b
