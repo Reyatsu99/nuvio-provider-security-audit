@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:25:00.918961+00:00",
+  "generated_at": "2026-12-21T05:53:16.363613+00:00",
   "previous_upstream_commit": "3f09a6ff4360498895e622877af7a32212f75038",
   "current_upstream_commit": "3f09a6ff4360498895e622877af7a32212f75038",
   "providers": {
@@ -79,14 +79,8 @@
     {
       "id": "nuvio_mobile",
       "repository": "NuvioMedia/NuvioMobile",
-      "previous_commit": "451f164b350b9d0151ae31ec078661b47876b1e6",
-      "current_commit": "2a575b32fdfe0509f9814cdf54e062a8218cde52"
-    },
-    {
-      "id": "nuvio_tv",
-      "repository": "NuvioMedia/NuvioTV",
-      "previous_commit": "644ff62604cd01fd828ca1c47cb1a943afa6ce78",
-      "current_commit": "7a344a8fba3ab136e3afb1d7795bf1bfbf189de7"
+      "previous_commit": "2a575b32fdfe0509f9814cdf54e062a8218cde52",
+      "current_commit": "172b5c21239f42b8a5ec3954d966e3bb38db7699"
     }
   ],
   "hostnames_added": [],
