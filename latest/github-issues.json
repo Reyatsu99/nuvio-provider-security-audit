@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-21T21:09:36.753168+00:00",
+  "generated_at": "2026-12-22T06:50:43.366230+00:00",
   "repositories": [
     {
       "repository": "NuvioPlugin/All-in-One-Nuvio",
-      "fetched_at": "2026-12-21T21:09:36.753168+00:00",
+      "fetched_at": "2026-12-22T06:50:43.366230+00:00",
       "open_issues": [
         {
           "number": 59,
@@ -289,8 +289,32 @@
     },
     {
       "repository": "NuvioMedia/NuvioMobile",
-      "fetched_at": "2026-12-21T21:09:36.753168+00:00",
+      "fetched_at": "2026-12-22T06:50:43.366230+00:00",
       "open_issues": [
+        {
+          "number": 3106,
+          "title": "iOS crash after 1–5 min of playback: \"Thread stack size exceeded\" (SIGBUS) in QuickJS worker thread (1.1.0-beta.10, also beta.9 and 1.0.1)",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3106",
+          "state": "open",
+          "updated_at": "2026-12-21T22:25:36Z",
+          "created_at": "2026-12-21T22:25:36Z",
+          "comments": 0,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 2988,
+          "title": "[Feature]: Add an Upcoming & New Releases Section",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/2988",
+          "state": "open",
+          "updated_at": "2026-12-21T22:07:17Z",
+          "created_at": "2026-12-11T06:48:53Z",
+          "comments": 1,
+          "labels": [
+            "enhancement"
+          ]
+        },
         {
           "number": 3100,
           "title": "[Feature]: Let addons provide clickable ratings on the details page (e.g. ČSFD)",
@@ -504,13 +528,49 @@
           "labels": [
             "bug"
           ]
+        },
+        {
+          "number": 3077,
+          "title": "[Bug]: Timestamps are removed at 90% completion even when an episode has an outro timestamp",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3077",
+          "state": "open",
+          "updated_at": "2026-12-18T19:26:08Z",
+          "created_at": "2026-12-18T19:26:08Z",
+          "comments": 0,
+          "labels": [
+            "bug"
+          ]
         }
       ]
     },
     {
       "repository": "NuvioMedia/NuvioTV",
-      "fetched_at": "2026-12-21T21:09:36.753168+00:00",
+      "fetched_at": "2026-12-22T06:50:43.366230+00:00",
       "open_issues": [
+        {
+          "number": 5365,
+          "title": "[Bug]: 1.2.0-beta.8 crashes in EglManager::swapBuffers with EGL_BAD_ALLOC (12291) on Mali-G52",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5365",
+          "state": "open",
+          "updated_at": "2026-12-21T22:34:51Z",
+          "created_at": "2026-12-20T08:40:17Z",
+          "comments": 6,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 5403,
+          "title": "[Bug]: 4K H.265 playback stuck when switching between Nuvio and Stremio (Formuler Z11 Pro Max)",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5403",
+          "state": "open",
+          "updated_at": "2026-12-21T21:20:24Z",
+          "created_at": "2026-12-21T21:15:34Z",
+          "comments": 0,
+          "labels": [
+            "bug"
+          ]
+        },
         {
           "number": 5401,
           "title": "[Bug]: ​TV remote login fails with \"token expired\" despite remaining time",
@@ -557,18 +617,6 @@
           "updated_at": "2026-12-21T17:47:50Z",
           "created_at": "2026-12-21T17:46:18Z",
           "comments": 0,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 5365,
-          "title": "[Bug]: 1.2.0-beta.8 crashes in EglManager::swapBuffers with EGL_BAD_ALLOC (12291) on Mali-G52",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5365",
-          "state": "open",
-          "updated_at": "2026-12-21T16:19:48Z",
-          "created_at": "2026-12-20T08:40:17Z",
-          "comments": 5,
           "labels": [
             "bug"
           ]
@@ -646,18 +694,6 @@
           ]
         },
         {
-          "number": 5377,
-          "title": "[Bug]: Frame rate matching switches 1080i to 25 or 30 Hz and drops every second picture",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5377",
-          "state": "open",
-          "updated_at": "2026-12-20T23:34:59Z",
-          "created_at": "2026-12-20T23:34:59Z",
-          "comments": 0,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
           "number": 5375,
           "title": "[Bug]: Up Next shows episodes that air after midnight local time (date comparison instead of air time)",
           "url": "https://github.com/NuvioMedia/NuvioTV/issues/5375",
@@ -680,12 +716,36 @@
           "labels": [
             "enhancement"
           ]
+        },
+        {
+          "number": 1367,
+          "title": "[Feature]: Longer wait time for \"Skip Intro/Recap\"",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/1367",
+          "state": "open",
+          "updated_at": "2026-12-20T21:46:03Z",
+          "created_at": "2026-04-14T05:45:03Z",
+          "comments": 7,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 5372,
+          "title": "[Feature]: Localize built-in Nuvio Catalog collection titles",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5372",
+          "state": "open",
+          "updated_at": "2026-12-20T17:38:27Z",
+          "created_at": "2026-12-20T17:38:27Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
         }
       ]
     },
     {
       "repository": "michat88/nuvio-providers",
-      "fetched_at": "2026-12-21T21:09:36.753168+00:00",
+      "fetched_at": "2026-12-22T06:50:43.366230+00:00",
       "open_issues": []
     }
   ]

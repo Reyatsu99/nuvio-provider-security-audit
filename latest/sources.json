@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T21:09:36.753168+00:00",
+  "generated_at": "2026-12-22T06:50:43.366230+00:00",
   "repositories": {
     "all_in_one_scrapers": {
       "repository": "NuvioPlugin/All-in-One-Nuvio",
@@ -12,7 +12,7 @@
       "latest_release": null,
       "repository_url": "https://github.com/NuvioPlugin/All-in-One-Nuvio",
       "stars": 235,
-      "forks": 99,
+      "forks": 100,
       "updated_at": "2026-12-21T05:52:22Z"
     },
     "nuvio_mobile": {
@@ -20,9 +20,9 @@
       "role": "official Nuvio mobile client",
       "branch": "cmp-rewrite",
       "default_branch": "cmp-rewrite",
-      "latest_commit": "9bfdc264c0684572e07747120a146e022c33f5a7",
-      "commit_date": "2026-12-21T13:18:30Z",
-      "commit_url": "https://github.com/NuvioMedia/NuvioMobile/commit/9bfdc264c0684572e07747120a146e022c33f5a7",
+      "latest_commit": "57e2ea2cfe07edb6e904554cd1d78a59d751f61b",
+      "commit_date": "2026-12-22T02:42:01Z",
+      "commit_url": "https://github.com/NuvioMedia/NuvioMobile/commit/57e2ea2cfe07edb6e904554cd1d78a59d751f61b",
       "latest_release": {
         "tag": "1.0.1",
         "name": "1.0.1",
@@ -30,18 +30,18 @@
         "url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.0.1"
       },
       "repository_url": "https://github.com/NuvioMedia/NuvioMobile",
-      "stars": 5195,
-      "forks": 991,
-      "updated_at": "2026-12-21T20:33:42Z"
+      "stars": 5198,
+      "forks": 992,
+      "updated_at": "2026-12-22T03:30:11Z"
     },
     "nuvio_tv": {
       "repository": "NuvioMedia/NuvioTV",
       "role": "official Nuvio Android TV client",
       "branch": "dev",
       "default_branch": "dev",
-      "latest_commit": "4defafb868e0e941cb3a1b8a1423ce116af5942b",
-      "commit_date": "2026-12-21T14:59:05Z",
-      "commit_url": "https://github.com/NuvioMedia/NuvioTV/commit/4defafb868e0e941cb3a1b8a1423ce116af5942b",
+      "latest_commit": "2331864d672112a63ceea227b48ff4b58f1bc8fe",
+      "commit_date": "2026-12-22T05:04:00Z",
+      "commit_url": "https://github.com/NuvioMedia/NuvioTV/commit/2331864d672112a63ceea227b48ff4b58f1bc8fe",
       "latest_release": {
         "tag": "1.1.1",
         "name": "1.1.1 ",
@@ -50,8 +50,8 @@
       },
       "repository_url": "https://github.com/NuvioMedia/NuvioTV",
       "stars": 3955,
-      "forks": 862,
-      "updated_at": "2026-12-21T20:08:32Z"
+      "forks": 867,
+      "updated_at": "2026-12-22T05:04:48Z"
     },
     "nuvio_plugin_index": {
       "repository": "NuvioCommunity/plugins",
