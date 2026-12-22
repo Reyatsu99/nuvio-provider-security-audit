@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22T06:50:43.366230+00:00",
+  "generated_at": "2026-12-22T19:27:57.155619+00:00",
   "repositories": [
     {
       "repository": "NuvioPlugin/All-in-One-Nuvio",
-      "fetched_at": "2026-12-22T06:50:43.366230+00:00",
+      "fetched_at": "2026-12-22T19:27:57.155619+00:00",
       "open_issues": [
         {
           "number": 59,
@@ -289,8 +289,66 @@
     },
     {
       "repository": "NuvioMedia/NuvioMobile",
-      "fetched_at": "2026-12-22T06:50:43.366230+00:00",
+      "fetched_at": "2026-12-22T19:27:57.155619+00:00",
       "open_issues": [
+        {
+          "number": 3121,
+          "title": "[Bug]: Long loading screen when a .m3u8 address answers with a video file",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3121",
+          "state": "open",
+          "updated_at": "2026-12-22T18:01:39Z",
+          "created_at": "2026-12-22T16:54:57Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 3119,
+          "title": "[Bug]: Stip SDH Subtitles Not Working",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3119",
+          "state": "open",
+          "updated_at": "2026-12-22T15:10:47Z",
+          "created_at": "2026-12-22T15:08:41Z",
+          "comments": 0,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 3118,
+          "title": "[Feature]: Add Bingers integration",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3118",
+          "state": "open",
+          "updated_at": "2026-12-22T15:00:34Z",
+          "created_at": "2026-12-22T14:56:58Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 3117,
+          "title": "[Feature]: Allow selecting local subtitle files from device storage in the video player",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3117",
+          "state": "open",
+          "updated_at": "2026-12-22T12:27:44Z",
+          "created_at": "2026-12-22T12:27:44Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 3113,
+          "title": "Intermittent crash when returning to Nuvio from another app",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3113",
+          "state": "open",
+          "updated_at": "2026-12-22T09:46:06Z",
+          "created_at": "2026-12-22T09:42:01Z",
+          "comments": 0,
+          "labels": [
+            "bug"
+          ]
+        },
         {
           "number": 3106,
           "title": "iOS crash after 1–5 min of playback: \"Thread stack size exceeded\" (SIGBUS) in QuickJS worker thread (1.1.0-beta.10, also beta.9 and 1.0.1)",
@@ -420,143 +478,71 @@
           "labels": [
             "enhancement"
           ]
-        },
-        {
-          "number": 3087,
-          "title": "[Feature]: sharing watchlists",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3087",
-          "state": "open",
-          "updated_at": "2026-12-20T12:17:49Z",
-          "created_at": "2026-12-20T12:17:49Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 3086,
-          "title": "[Bug]: Changing the Continue Watching Window leaves old Next Up cards in the row",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3086",
-          "state": "open",
-          "updated_at": "2026-12-20T04:13:06Z",
-          "created_at": "2026-12-20T04:13:06Z",
-          "comments": 0,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 2861,
-          "title": "Option to use TVmaze streaming release dates for episodes instead of Cinemeta/TMDB dates",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/2861",
-          "state": "open",
-          "updated_at": "2026-12-20T03:07:51Z",
-          "created_at": "2026-12-02T04:21:31Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 3085,
-          "title": "[Feature]:",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3085",
-          "state": "open",
-          "updated_at": "2026-12-20T00:54:42Z",
-          "created_at": "2026-12-20T00:54:42Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 3083,
-          "title": "[Bug]: Watched titles aren't automatically added to the Completed section unless previously saved in Library",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3083",
-          "state": "open",
-          "updated_at": "2026-12-19T09:28:52Z",
-          "created_at": "2026-12-19T09:28:52Z",
-          "comments": 0,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 3034,
-          "title": "[Bug] 4K DV Profile 7 Remux: Black screen with audio only in ExoPlayer (DV7 fallback enabled) & heavy stutter in libmpv (v1.1.0-beta.8)",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3034",
-          "state": "open",
-          "updated_at": "2026-12-19T08:59:03Z",
-          "created_at": "2026-12-14T09:45:15Z",
-          "comments": 5,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 3080,
-          "title": "iOS: App crashes immediately on launch — EXC_BREAKPOINT",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3080",
-          "state": "open",
-          "updated_at": "2026-12-19T02:46:19Z",
-          "created_at": "2026-12-19T02:38:57Z",
-          "comments": 0,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 3078,
-          "title": "[Feature]: Use NuvioMobile as a TV remote for NuvioTV",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3078",
-          "state": "open",
-          "updated_at": "2026-12-18T23:57:20Z",
-          "created_at": "2026-12-18T23:57:20Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 2793,
-          "title": "[Bug]: double tabbar showing",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/2793",
-          "state": "open",
-          "updated_at": "2026-12-18T22:53:58Z",
-          "created_at": "2026-11-26T20:43:20Z",
-          "comments": 1,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 3077,
-          "title": "[Bug]: Timestamps are removed at 90% completion even when an episode has an outro timestamp",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3077",
-          "state": "open",
-          "updated_at": "2026-12-18T19:26:08Z",
-          "created_at": "2026-12-18T19:26:08Z",
-          "comments": 0,
-          "labels": [
-            "bug"
-          ]
         }
       ]
     },
     {
       "repository": "NuvioMedia/NuvioTV",
-      "fetched_at": "2026-12-22T06:50:43.366230+00:00",
+      "fetched_at": "2026-12-22T19:27:57.155619+00:00",
       "open_issues": [
         {
           "number": 5365,
           "title": "[Bug]: 1.2.0-beta.8 crashes in EglManager::swapBuffers with EGL_BAD_ALLOC (12291) on Mali-G52",
           "url": "https://github.com/NuvioMedia/NuvioTV/issues/5365",
           "state": "open",
-          "updated_at": "2026-12-21T22:34:51Z",
+          "updated_at": "2026-12-22T17:03:27Z",
           "created_at": "2026-12-20T08:40:17Z",
-          "comments": 6,
+          "comments": 8,
           "labels": [
             "bug"
+          ]
+        },
+        {
+          "number": 5419,
+          "title": "[Bug]: A stream that stops mid-episode is marked as watched and scrobbled at 100%",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5419",
+          "state": "open",
+          "updated_at": "2026-12-22T16:59:19Z",
+          "created_at": "2026-12-22T16:59:19Z",
+          "comments": 0,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 5417,
+          "title": "[Bug]: Long loading screen when a .m3u8 address answers with a video file",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5417",
+          "state": "open",
+          "updated_at": "2026-12-22T16:56:08Z",
+          "created_at": "2026-12-22T16:56:08Z",
+          "comments": 0,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 5414,
+          "title": "Since the last TV update, the trailers haven't been working correctly.",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5414",
+          "state": "open",
+          "updated_at": "2026-12-22T11:26:50Z",
+          "created_at": "2026-12-22T11:26:50Z",
+          "comments": 0,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 5411,
+          "title": "LAN endpoint exposing the playing item to home automation (engine, chosen audio track)",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5411",
+          "state": "open",
+          "updated_at": "2026-12-22T11:24:07Z",
+          "created_at": "2026-12-22T09:51:01Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
           ]
         },
         {
@@ -605,18 +591,6 @@
           "updated_at": "2026-12-21T20:11:43Z",
           "created_at": "2026-12-17T18:32:19Z",
           "comments": 2,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 5393,
-          "title": "[Bug]: Plugin repository refresh does not remove providers deleted from the manifest",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5393",
-          "state": "open",
-          "updated_at": "2026-12-21T17:47:50Z",
-          "created_at": "2026-12-21T17:46:18Z",
-          "comments": 0,
           "labels": [
             "bug"
           ]
@@ -716,36 +690,12 @@
           "labels": [
             "enhancement"
           ]
-        },
-        {
-          "number": 1367,
-          "title": "[Feature]: Longer wait time for \"Skip Intro/Recap\"",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/1367",
-          "state": "open",
-          "updated_at": "2026-12-20T21:46:03Z",
-          "created_at": "2026-04-14T05:45:03Z",
-          "comments": 7,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 5372,
-          "title": "[Feature]: Localize built-in Nuvio Catalog collection titles",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5372",
-          "state": "open",
-          "updated_at": "2026-12-20T17:38:27Z",
-          "created_at": "2026-12-20T17:38:27Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
         }
       ]
     },
     {
       "repository": "michat88/nuvio-providers",
-      "fetched_at": "2026-12-22T06:50:43.366230+00:00",
+      "fetched_at": "2026-12-22T19:27:57.155619+00:00",
       "open_issues": []
     }
   ]
