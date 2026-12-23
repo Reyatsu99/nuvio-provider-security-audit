@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T06:14:51.722062+00:00",
+  "generated_at": "2026-12-23T19:07:35.745066+00:00",
   "repositories": [
     {
       "repository": "NuvioPlugin/All-in-One-Nuvio",
-      "fetched_at": "2026-12-23T06:14:51.722062+00:00",
+      "fetched_at": "2026-12-23T19:07:35.745066+00:00",
       "open_issues": [
         {
           "number": 59,
@@ -289,8 +289,78 @@
     },
     {
       "repository": "NuvioMedia/NuvioMobile",
-      "fetched_at": "2026-12-23T06:14:51.722062+00:00",
+      "fetched_at": "2026-12-23T19:07:35.745066+00:00",
       "open_issues": [
+        {
+          "number": 3137,
+          "title": "[Bug]: Heating & battery drain issue",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3137",
+          "state": "open",
+          "updated_at": "2026-12-23T18:53:59Z",
+          "created_at": "2026-12-23T18:53:59Z",
+          "comments": 0,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 3133,
+          "title": "[Feature]: Kids profile option that hides Settings but keeps profile switching",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3133",
+          "state": "open",
+          "updated_at": "2026-12-23T18:06:21Z",
+          "created_at": "2026-12-23T18:06:21Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 3132,
+          "title": "[Feature]: Real-time stream source validation and reachability indica",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3132",
+          "state": "open",
+          "updated_at": "2026-12-23T17:58:51Z",
+          "created_at": "2026-12-23T17:50:48Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 3130,
+          "title": "[Bug]: Trailer category stays in English on movie and series details",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3130",
+          "state": "open",
+          "updated_at": "2026-12-23T15:23:45Z",
+          "created_at": "2026-12-23T15:14:28Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 3129,
+          "title": "[Feature]: Add \"LAST USED\" indicator to streaming source list",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3129",
+          "state": "open",
+          "updated_at": "2026-12-23T15:17:53Z",
+          "created_at": "2026-12-23T12:19:54Z",
+          "comments": 2,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 3090,
+          "title": "[Bug]: [MacOS] Search Auto-Scroll",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3090",
+          "state": "open",
+          "updated_at": "2026-12-23T08:28:11Z",
+          "created_at": "2026-12-20T13:22:26Z",
+          "comments": 1,
+          "labels": [
+            "bug"
+          ]
+        },
         {
           "number": 3127,
           "title": "[Feature]: Jellyfin-style UI",
@@ -370,82 +440,12 @@
           "labels": [
             "bug"
           ]
-        },
-        {
-          "number": 3106,
-          "title": "iOS crash after 1–5 min of playback: \"Thread stack size exceeded\" (SIGBUS) in QuickJS worker thread (1.1.0-beta.10, also beta.9 and 1.0.1)",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3106",
-          "state": "open",
-          "updated_at": "2026-12-21T22:25:36Z",
-          "created_at": "2026-12-21T22:25:36Z",
-          "comments": 0,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 2988,
-          "title": "[Feature]: Add an Upcoming & New Releases Section",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/2988",
-          "state": "open",
-          "updated_at": "2026-12-21T22:07:17Z",
-          "created_at": "2026-12-11T06:48:53Z",
-          "comments": 1,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 3100,
-          "title": "[Feature]: Let addons provide clickable ratings on the details page (e.g. ČSFD)",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3100",
-          "state": "open",
-          "updated_at": "2026-12-21T13:13:26Z",
-          "created_at": "2026-12-21T13:13:26Z",
-          "comments": 0,
-          "labels": []
-        },
-        {
-          "number": 3099,
-          "title": "[Feature]: Official iOS App Store distribution with optional community support",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3099",
-          "state": "open",
-          "updated_at": "2026-12-21T11:51:03Z",
-          "created_at": "2026-12-21T11:51:03Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 3095,
-          "title": "[Feature]: Data saver / low-connection mode with separate auto-play settings",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3095",
-          "state": "open",
-          "updated_at": "2026-12-20T23:02:24Z",
-          "created_at": "2026-12-20T23:02:24Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 3092,
-          "title": "[Bug]: Watched check marks repeatedly disappear after sync",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3092",
-          "state": "open",
-          "updated_at": "2026-12-20T18:19:49Z",
-          "created_at": "2026-12-20T18:19:49Z",
-          "comments": 0,
-          "labels": [
-            "bug"
-          ]
         }
       ]
     },
     {
       "repository": "NuvioMedia/NuvioTV",
-      "fetched_at": "2026-12-23T06:14:51.722062+00:00",
+      "fetched_at": "2026-12-23T19:07:35.745066+00:00",
       "open_issues": [
         {
           "number": 2941,
@@ -602,32 +602,6 @@
           ]
         },
         {
-          "number": 5401,
-          "title": "[Bug]: ​TV remote login fails with \"token expired\" despite remaining time",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5401",
-          "state": "open",
-          "updated_at": "2026-12-21T20:56:16Z",
-          "created_at": "2026-12-21T20:48:24Z",
-          "comments": 2,
-          "labels": [
-            "bug",
-            "needs-info"
-          ]
-        },
-        {
-          "number": 5402,
-          "title": "[Bug]: short summary here",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5402",
-          "state": "open",
-          "updated_at": "2026-12-21T20:50:58Z",
-          "created_at": "2026-12-21T20:50:44Z",
-          "comments": 1,
-          "labels": [
-            "bug",
-            "needs-info"
-          ]
-        },
-        {
           "number": 5303,
           "title": "Bug: Blue colour tint on integrated trailers on Fire TV",
           "url": "https://github.com/NuvioMedia/NuvioTV/issues/5303",
@@ -655,7 +629,7 @@
     },
     {
       "repository": "michat88/nuvio-providers",
-      "fetched_at": "2026-12-23T06:14:51.722062+00:00",
+      "fetched_at": "2026-12-23T19:07:35.745066+00:00",
       "open_issues": []
     }
   ]

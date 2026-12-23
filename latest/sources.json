@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T06:14:51.722062+00:00",
+  "generated_at": "2026-12-23T19:07:35.745066+00:00",
   "repositories": {
     "all_in_one_scrapers": {
       "repository": "NuvioPlugin/All-in-One-Nuvio",
@@ -11,9 +11,9 @@
       "commit_url": "https://github.com/NuvioPlugin/All-in-One-Nuvio/commit/3f09a6ff4360498895e622877af7a32212f75038",
       "latest_release": null,
       "repository_url": "https://github.com/NuvioPlugin/All-in-One-Nuvio",
-      "stars": 235,
+      "stars": 237,
       "forks": 100,
-      "updated_at": "2026-12-21T05:52:22Z"
+      "updated_at": "2026-12-23T12:15:58Z"
     },
     "nuvio_mobile": {
       "repository": "NuvioMedia/NuvioMobile",
@@ -30,18 +30,18 @@
         "url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.0.1"
       },
       "repository_url": "https://github.com/NuvioMedia/NuvioMobile",
-      "stars": 5212,
-      "forks": 999,
-      "updated_at": "2026-12-23T06:00:47Z"
+      "stars": 5219,
+      "forks": 1001,
+      "updated_at": "2026-12-23T15:33:14Z"
     },
     "nuvio_tv": {
       "repository": "NuvioMedia/NuvioTV",
       "role": "official Nuvio Android TV client",
       "branch": "dev",
       "default_branch": "dev",
-      "latest_commit": "903660b958a7fee1f7481c482b4351c7d78e1927",
-      "commit_date": "2026-12-23T02:53:15Z",
-      "commit_url": "https://github.com/NuvioMedia/NuvioTV/commit/903660b958a7fee1f7481c482b4351c7d78e1927",
+      "latest_commit": "d96970ca74498138ffcda781c07507071b1e6dbb",
+      "commit_date": "2026-12-23T10:54:05Z",
+      "commit_url": "https://github.com/NuvioMedia/NuvioTV/commit/d96970ca74498138ffcda781c07507071b1e6dbb",
       "latest_release": {
         "tag": "1.1.1",
         "name": "1.1.1 ",
@@ -49,9 +49,9 @@
         "url": "https://github.com/NuvioMedia/NuvioTV/releases/tag/1.1.1"
       },
       "repository_url": "https://github.com/NuvioMedia/NuvioTV",
-      "stars": 3962,
-      "forks": 879,
-      "updated_at": "2026-12-23T04:19:50Z"
+      "stars": 3966,
+      "forks": 880,
+      "updated_at": "2026-12-23T17:07:19Z"
     },
     "nuvio_plugin_index": {
       "repository": "NuvioCommunity/plugins",
