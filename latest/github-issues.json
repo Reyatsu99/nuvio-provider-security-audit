@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22T19:27:57.155619+00:00",
+  "generated_at": "2026-12-23T06:14:51.722062+00:00",
   "repositories": [
     {
       "repository": "NuvioPlugin/All-in-One-Nuvio",
-      "fetched_at": "2026-12-22T19:27:57.155619+00:00",
+      "fetched_at": "2026-12-23T06:14:51.722062+00:00",
       "open_issues": [
         {
           "number": 59,
@@ -289,8 +289,30 @@
     },
     {
       "repository": "NuvioMedia/NuvioMobile",
-      "fetched_at": "2026-12-22T19:27:57.155619+00:00",
+      "fetched_at": "2026-12-23T06:14:51.722062+00:00",
       "open_issues": [
+        {
+          "number": 3127,
+          "title": "[Feature]: Jellyfin-style UI",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3127",
+          "state": "open",
+          "updated_at": "2026-12-23T03:30:40Z",
+          "created_at": "2026-12-23T03:30:40Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 3125,
+          "title": "[Feature]: Support per-stream audio delay hints (parity with Android TV)",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3125",
+          "state": "open",
+          "updated_at": "2026-12-22T21:01:19Z",
+          "created_at": "2026-12-22T21:00:05Z",
+          "comments": 0,
+          "labels": []
+        },
         {
           "number": 3121,
           "title": "[Bug]: Long loading screen when a .m3u8 address answers with a video file",
@@ -418,73 +440,95 @@
           "labels": [
             "bug"
           ]
-        },
-        {
-          "number": 2594,
-          "title": "[Feature]: Dual subtitle, prefer built-in then add-ons",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/2594",
-          "state": "open",
-          "updated_at": "2026-12-20T13:55:34Z",
-          "created_at": "2026-11-10T04:22:16Z",
-          "comments": 4,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 3091,
-          "title": "[Bug]: Infuse starts from 0:00 when Trakt only has a percentage for the title",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3091",
-          "state": "open",
-          "updated_at": "2026-12-20T13:45:48Z",
-          "created_at": "2026-12-20T13:45:48Z",
-          "comments": 0,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 3090,
-          "title": "[Bug]: [MacOS] Search Auto-Scroll",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3090",
-          "state": "open",
-          "updated_at": "2026-12-20T13:23:52Z",
-          "created_at": "2026-12-20T13:22:26Z",
-          "comments": 0,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 3089,
-          "title": "[Feature]: Add a Wactched section in the library tab",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3089",
-          "state": "open",
-          "updated_at": "2026-12-20T13:15:53Z",
-          "created_at": "2026-12-20T13:15:53Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 3088,
-          "title": "[Feature]: friends section",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3088",
-          "state": "open",
-          "updated_at": "2026-12-20T12:39:46Z",
-          "created_at": "2026-12-20T12:39:46Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
         }
       ]
     },
     {
       "repository": "NuvioMedia/NuvioTV",
-      "fetched_at": "2026-12-22T19:27:57.155619+00:00",
+      "fetched_at": "2026-12-23T06:14:51.722062+00:00",
       "open_issues": [
+        {
+          "number": 2941,
+          "title": "[Feature]: Support Mixed Movie & TV Show Catalogs in a Single Widget",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/2941",
+          "state": "open",
+          "updated_at": "2026-12-23T05:08:24Z",
+          "created_at": "2026-08-06T13:44:03Z",
+          "comments": 2,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 5429,
+          "title": "[Feature]: Built-in Text-to-Speech (TTS) for subtitle cues",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5429",
+          "state": "open",
+          "updated_at": "2026-12-23T02:35:40Z",
+          "created_at": "2026-12-23T02:35:40Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 1916,
+          "title": "[Feature]: Add intro submission option like on mobile",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/1916",
+          "state": "open",
+          "updated_at": "2026-12-23T01:42:09Z",
+          "created_at": "2026-05-17T12:39:16Z",
+          "comments": 5,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 5005,
+          "title": "[Bug]: Emby server SRT subtitles missing from subtitle list in Nuvio Google TV",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5005",
+          "state": "open",
+          "updated_at": "2026-12-23T00:30:37Z",
+          "created_at": "2026-12-03T13:07:25Z",
+          "comments": 1,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 5191,
+          "title": "[Feature]:  Show status indicator next to broken / discontinued addons",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5191",
+          "state": "open",
+          "updated_at": "2026-12-22T23:33:49Z",
+          "created_at": "2026-12-12T04:04:40Z",
+          "comments": 1,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 5424,
+          "title": "[Bug]: Watch party guests do not get the stream's audio delay",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5424",
+          "state": "open",
+          "updated_at": "2026-12-22T20:48:55Z",
+          "created_at": "2026-12-22T20:48:17Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 5423,
+          "title": "[Bug]: no such file or directory",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5423",
+          "state": "open",
+          "updated_at": "2026-12-22T20:14:52Z",
+          "created_at": "2026-12-22T20:14:52Z",
+          "comments": 0,
+          "labels": [
+            "bug"
+          ]
+        },
         {
           "number": 5365,
           "title": "[Bug]: 1.2.0-beta.8 crashes in EglManager::swapBuffers with EGL_BAD_ALLOC (12291) on Mali-G52",
@@ -606,96 +650,12 @@
           "labels": [
             "enhancement"
           ]
-        },
-        {
-          "number": 5388,
-          "title": "[Bug]: Trailer subtitles get cut off by the trailer zoom and hidden behind details page text",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5388",
-          "state": "open",
-          "updated_at": "2026-12-21T12:13:23Z",
-          "created_at": "2026-12-21T12:12:37Z",
-          "comments": 1,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 5386,
-          "title": "[Feature]: Show digital releases of library movies in the calendar",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5386",
-          "state": "open",
-          "updated_at": "2026-12-21T09:25:43Z",
-          "created_at": "2026-12-21T09:25:43Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 5383,
-          "title": "[Bug]: Buttons in the 'Calendar', and in the 'Continue Watching', and various screens with long-press 'Title actions' menus, don't use theme 'accent color'",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5383",
-          "state": "open",
-          "updated_at": "2026-12-21T02:40:58Z",
-          "created_at": "2026-12-21T02:35:34Z",
-          "comments": 0,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 5380,
-          "title": "[Bug]: After a seek the picture can stay at a few frames per second until the next seek",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5380",
-          "state": "open",
-          "updated_at": "2026-12-21T00:51:06Z",
-          "created_at": "2026-12-21T00:51:06Z",
-          "comments": 0,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 5379,
-          "title": "[Bug]: After a frame rate switch ExoPlayer starts before the HDMI audio link is back",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5379",
-          "state": "open",
-          "updated_at": "2026-12-21T00:50:31Z",
-          "created_at": "2026-12-21T00:50:31Z",
-          "comments": 0,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 5375,
-          "title": "[Bug]: Up Next shows episodes that air after midnight local time (date comparison instead of air time)",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5375",
-          "state": "open",
-          "updated_at": "2026-12-20T22:20:02Z",
-          "created_at": "2026-12-20T22:05:08Z",
-          "comments": 1,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 4499,
-          "title": "[Feature - Android TV]: Smarter Stream Selection — Visual Cards, Interactive Filters & Best Match",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/4499",
-          "state": "open",
-          "updated_at": "2026-12-20T22:09:32Z",
-          "created_at": "2026-11-06T11:20:23Z",
-          "comments": 2,
-          "labels": [
-            "enhancement"
-          ]
         }
       ]
     },
     {
       "repository": "michat88/nuvio-providers",
-      "fetched_at": "2026-12-22T19:27:57.155619+00:00",
+      "fetched_at": "2026-12-23T06:14:51.722062+00:00",
       "open_issues": []
     }
   ]
