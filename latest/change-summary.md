@@ -25,4 +25,4 @@ Literal hostnames removed: 0
 
 ## Repository commits
 
-- NuvioMedia/NuvioTV: 903660b958a7fee1f7481c482b4351c7d78e1927 -> d96970ca74498138ffcda781c07507071b1e6dbb
+- NuvioMedia/NuvioTV: d96970ca74498138ffcda781c07507071b1e6dbb -> 29184842c62eedffd60082ff250f060303b7492e
