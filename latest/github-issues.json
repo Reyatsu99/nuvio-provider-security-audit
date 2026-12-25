@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T06:24:15.183881+00:00",
+  "generated_at": "2026-12-25T18:49:11.642550+00:00",
   "repositories": [
     {
       "repository": "NuvioPlugin/All-in-One-Nuvio",
-      "fetched_at": "2026-12-25T06:24:15.183881+00:00",
+      "fetched_at": "2026-12-25T18:49:11.642550+00:00",
       "open_issues": [
         {
           "number": 59,
@@ -289,16 +289,124 @@
     },
     {
       "repository": "NuvioMedia/NuvioMobile",
-      "fetched_at": "2026-12-25T06:24:15.183881+00:00",
+      "fetched_at": "2026-12-25T18:49:11.642550+00:00",
       "open_issues": [
+        {
+          "number": 3184,
+          "title": "[Bug]: Pls fix cloudstream repos",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3184",
+          "state": "open",
+          "updated_at": "2026-12-25T16:25:29Z",
+          "created_at": "2026-12-25T16:25:29Z",
+          "comments": 0,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 3183,
+          "title": "[Bug]: Android libmpv outputs 8-bit SDR instead of 10-bit HDR (missing Vulkan backend and target-colorspace-hint)",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3183",
+          "state": "open",
+          "updated_at": "2026-12-25T16:01:22Z",
+          "created_at": "2026-12-25T16:00:12Z",
+          "comments": 1,
+          "labels": [
+            "bug"
+          ]
+        },
         {
           "number": 3034,
           "title": "[Bug] 4K DV Profile 7 Remux: Black screen with audio only in ExoPlayer (DV7 fallback enabled) & heavy stutter in libmpv (v1.1.0-beta.8)",
           "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3034",
           "state": "open",
-          "updated_at": "2026-12-25T06:01:59Z",
+          "updated_at": "2026-12-25T15:30:35Z",
           "created_at": "2026-12-14T09:45:15Z",
-          "comments": 8,
+          "comments": 13,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 3182,
+          "title": "[Feature]: combine",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3182",
+          "state": "open",
+          "updated_at": "2026-12-25T15:25:55Z",
+          "created_at": "2026-12-25T15:25:55Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 3181,
+          "title": "[Feature]: sync button",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3181",
+          "state": "open",
+          "updated_at": "2026-12-25T15:14:56Z",
+          "created_at": "2026-12-25T15:14:56Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 3179,
+          "title": "[Feature]: currently the hero section looks too empty after the removal of view details button adding play and save button to compensate that emptiness.",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3179",
+          "state": "open",
+          "updated_at": "2026-12-25T13:53:43Z",
+          "created_at": "2026-12-25T13:49:49Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 3176,
+          "title": "My All Addons were removed from my account in latest update",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3176",
+          "state": "open",
+          "updated_at": "2026-12-25T12:45:15Z",
+          "created_at": "2026-12-25T12:45:15Z",
+          "comments": 0,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 3175,
+          "title": "[Feature]:",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3175",
+          "state": "open",
+          "updated_at": "2026-12-25T12:31:43Z",
+          "created_at": "2026-12-25T12:31:43Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 3174,
+          "title": "[Feature]:",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3174",
+          "state": "open",
+          "updated_at": "2026-12-25T12:28:37Z",
+          "created_at": "2026-12-25T12:28:37Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 3172,
+          "title": "[Bug]: Profile switcher says \"Incorrect PIN\" when the PIN can't be checked offline",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3172",
+          "state": "open",
+          "updated_at": "2026-12-25T07:59:45Z",
+          "created_at": "2026-12-25T07:59:45Z",
+          "comments": 0,
           "labels": [
             "bug"
           ]
@@ -374,85 +482,49 @@
           "created_at": "2026-12-24T23:17:23Z",
           "comments": 0,
           "labels": []
+        }
+      ]
+    },
+    {
+      "repository": "NuvioMedia/NuvioTV",
+      "fetched_at": "2026-12-25T18:49:11.642550+00:00",
+      "open_issues": [
+        {
+          "number": 5448,
+          "title": "[Feature]: Optional live per-provider Usenet monitor overlay (Full table & Mini Pill)",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5448",
+          "state": "open",
+          "updated_at": "2026-12-25T18:33:15Z",
+          "created_at": "2026-12-25T18:33:15Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
         },
         {
-          "number": 3091,
-          "title": "[Bug]: Infuse starts from 0:00 when Trakt only has a percentage for the title",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3091",
+          "number": 5423,
+          "title": "[Bug]: no such file or directory",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5423",
           "state": "open",
-          "updated_at": "2026-12-24T18:36:59Z",
-          "created_at": "2026-12-20T13:45:48Z",
+          "updated_at": "2026-12-25T15:25:35Z",
+          "created_at": "2026-12-22T20:14:52Z",
           "comments": 1,
           "labels": [
             "bug"
           ]
         },
         {
-          "number": 3147,
-          "title": "[Bug]: A failed next page is requested again without end in collection folders and comments",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3147",
+          "number": 5403,
+          "title": "[Bug]: 4K H.265 playback stuck when switching between Nuvio and Stremio (Formuler Z11 Pro Max)",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5403",
           "state": "open",
-          "updated_at": "2026-12-24T18:11:06Z",
-          "created_at": "2026-12-24T18:11:06Z",
-          "comments": 0,
-          "labels": []
+          "updated_at": "2026-12-25T11:38:37Z",
+          "created_at": "2026-12-21T21:15:34Z",
+          "comments": 2,
+          "labels": [
+            "bug"
+          ]
         },
-        {
-          "number": 3145,
-          "title": "[Bug]: Player treats the next episode as aired before its release time",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3145",
-          "state": "open",
-          "updated_at": "2026-12-24T18:10:47Z",
-          "created_at": "2026-12-24T18:10:47Z",
-          "comments": 0,
-          "labels": []
-        },
-        {
-          "number": 3144,
-          "title": "[Bug]: Retry on the person and studio pages loads forever",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3144",
-          "state": "open",
-          "updated_at": "2026-12-24T18:10:42Z",
-          "created_at": "2026-12-24T18:10:42Z",
-          "comments": 0,
-          "labels": []
-        },
-        {
-          "number": 3143,
-          "title": "[Bug]: Switching source before the video starts loses the resume position",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3143",
-          "state": "open",
-          "updated_at": "2026-12-24T18:10:38Z",
-          "created_at": "2026-12-24T18:10:38Z",
-          "comments": 0,
-          "labels": []
-        },
-        {
-          "number": 3142,
-          "title": "[Bug]: Add-on cannot be installed when its manifest has \"behaviorHints\": null",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3142",
-          "state": "open",
-          "updated_at": "2026-12-24T18:10:36Z",
-          "created_at": "2026-12-24T18:10:36Z",
-          "comments": 0,
-          "labels": []
-        },
-        {
-          "number": 3139,
-          "title": "[Bug]: iOS treats every episode as already released when the device uses a non-Gregorian calendar",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3139",
-          "state": "open",
-          "updated_at": "2026-12-24T17:53:24Z",
-          "created_at": "2026-12-24T17:53:24Z",
-          "comments": 0,
-          "labels": []
-        }
-      ]
-    },
-    {
-      "repository": "NuvioMedia/NuvioTV",
-      "fetched_at": "2026-12-25T06:24:15.183881+00:00",
-      "open_issues": [
         {
           "number": 5347,
           "title": "[Bug]: TV hard stuck in HDR on player exit / app close",
@@ -485,18 +557,6 @@
           "updated_at": "2026-12-24T20:19:17Z",
           "created_at": "2026-12-17T18:32:19Z",
           "comments": 11,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 5403,
-          "title": "[Bug]: 4K H.265 playback stuck when switching between Nuvio and Stremio (Formuler Z11 Pro Max)",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5403",
-          "state": "open",
-          "updated_at": "2026-12-24T19:45:14Z",
-          "created_at": "2026-12-21T21:15:34Z",
-          "comments": 2,
           "labels": [
             "bug"
           ]
@@ -572,70 +632,12 @@
           "labels": [
             "enhancement"
           ]
-        },
-        {
-          "number": 5429,
-          "title": "[Feature]: Built-in Text-to-Speech (TTS) for subtitle cues",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5429",
-          "state": "open",
-          "updated_at": "2026-12-23T02:35:40Z",
-          "created_at": "2026-12-23T02:35:40Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 1916,
-          "title": "[Feature]: Add intro submission option like on mobile",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/1916",
-          "state": "open",
-          "updated_at": "2026-12-23T01:42:09Z",
-          "created_at": "2026-05-17T12:39:16Z",
-          "comments": 5,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 5191,
-          "title": "[Feature]:  Show status indicator next to broken / discontinued addons",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5191",
-          "state": "open",
-          "updated_at": "2026-12-22T23:33:49Z",
-          "created_at": "2026-12-12T04:04:40Z",
-          "comments": 1,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 5424,
-          "title": "[Bug]: Watch party guests do not get the stream's audio delay",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5424",
-          "state": "open",
-          "updated_at": "2026-12-22T20:48:55Z",
-          "created_at": "2026-12-22T20:48:17Z",
-          "comments": 0,
-          "labels": []
-        },
-        {
-          "number": 5423,
-          "title": "[Bug]: no such file or directory",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5423",
-          "state": "open",
-          "updated_at": "2026-12-22T20:14:52Z",
-          "created_at": "2026-12-22T20:14:52Z",
-          "comments": 0,
-          "labels": [
-            "bug"
-          ]
         }
       ]
     },
     {
       "repository": "michat88/nuvio-providers",
-      "fetched_at": "2026-12-25T06:24:15.183881+00:00",
+      "fetched_at": "2026-12-25T18:49:11.642550+00:00",
       "open_issues": []
     }
   ]
