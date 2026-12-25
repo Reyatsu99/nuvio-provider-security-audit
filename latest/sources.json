@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T18:55:26.071104+00:00",
+  "generated_at": "2026-12-25T06:24:15.183881+00:00",
   "repositories": {
     "all_in_one_scrapers": {
       "repository": "NuvioPlugin/All-in-One-Nuvio",
@@ -11,18 +11,18 @@
       "commit_url": "https://github.com/NuvioPlugin/All-in-One-Nuvio/commit/3f09a6ff4360498895e622877af7a32212f75038",
       "latest_release": null,
       "repository_url": "https://github.com/NuvioPlugin/All-in-One-Nuvio",
-      "stars": 238,
+      "stars": 240,
       "forks": 101,
-      "updated_at": "2026-12-24T16:39:11Z"
+      "updated_at": "2026-12-25T01:10:23Z"
     },
     "nuvio_mobile": {
       "repository": "NuvioMedia/NuvioMobile",
       "role": "official Nuvio mobile client",
       "branch": "cmp-rewrite",
       "default_branch": "cmp-rewrite",
-      "latest_commit": "333093ab112a1663b9f27f40d461ab78e023ff0e",
-      "commit_date": "2026-12-22T08:12:14Z",
-      "commit_url": "https://github.com/NuvioMedia/NuvioMobile/commit/333093ab112a1663b9f27f40d461ab78e023ff0e",
+      "latest_commit": "d1f88ea796741f3196017aa3026efc6de9c62970",
+      "commit_date": "2026-12-25T05:17:14Z",
+      "commit_url": "https://github.com/NuvioMedia/NuvioMobile/commit/d1f88ea796741f3196017aa3026efc6de9c62970",
       "latest_release": {
         "tag": "1.0.1",
         "name": "1.0.1",
@@ -30,9 +30,9 @@
         "url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.0.1"
       },
       "repository_url": "https://github.com/NuvioMedia/NuvioMobile",
-      "stars": 5233,
-      "forks": 1005,
-      "updated_at": "2026-12-24T18:44:58Z"
+      "stars": 5237,
+      "forks": 1008,
+      "updated_at": "2026-12-25T05:56:50Z"
     },
     "nuvio_tv": {
       "repository": "NuvioMedia/NuvioTV",
@@ -49,9 +49,9 @@
         "url": "https://github.com/NuvioMedia/NuvioTV/releases/tag/1.1.1"
       },
       "repository_url": "https://github.com/NuvioMedia/NuvioTV",
-      "stars": 3978,
+      "stars": 3983,
       "forks": 881,
-      "updated_at": "2026-12-24T18:46:25Z"
+      "updated_at": "2026-12-25T06:07:16Z"
     },
     "nuvio_plugin_index": {
       "repository": "NuvioCommunity/plugins",
@@ -91,9 +91,9 @@
       "commit_url": "https://github.com/michat88/nuvio-providers/commit/1f6fd4a3c40d31e9d7a8ed1322ce130d2635242f",
       "latest_release": null,
       "repository_url": "https://github.com/michat88/nuvio-providers",
-      "stars": 11,
+      "stars": 12,
       "forks": 5,
-      "updated_at": "2026-08-28T09:16:50Z"
+      "updated_at": "2026-12-24T21:47:02Z"
     }
   },
   "upstream_tree_sha": "3f09a6ff4360498895e622877af7a32212f75038"
