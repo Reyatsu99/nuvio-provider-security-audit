@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T18:49:11.642550+00:00",
+  "generated_at": "2026-12-26T06:11:38.467663+00:00",
   "repositories": [
     {
       "repository": "NuvioPlugin/All-in-One-Nuvio",
-      "fetched_at": "2026-12-25T18:49:11.642550+00:00",
+      "fetched_at": "2026-12-26T06:11:38.467663+00:00",
       "open_issues": [
         {
           "number": 59,
@@ -289,8 +289,66 @@
     },
     {
       "repository": "NuvioMedia/NuvioMobile",
-      "fetched_at": "2026-12-25T18:49:11.642550+00:00",
+      "fetched_at": "2026-12-26T06:11:38.467663+00:00",
       "open_issues": [
+        {
+          "number": 3187,
+          "title": "[Feature]: Playback speeds up to 4x with a custom speed slider",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3187",
+          "state": "open",
+          "updated_at": "2026-12-25T23:08:41Z",
+          "created_at": "2026-12-25T23:08:41Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 3186,
+          "title": "[Bug]: hdr colors look dull and washed out",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3186",
+          "state": "open",
+          "updated_at": "2026-12-25T22:02:00Z",
+          "created_at": "2026-12-25T22:02:00Z",
+          "comments": 0,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 1574,
+          "title": "[Feature]: AltStore PAL support",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/1574",
+          "state": "open",
+          "updated_at": "2026-12-25T21:04:17Z",
+          "created_at": "2026-07-18T15:56:07Z",
+          "comments": 16,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 3185,
+          "title": "[Feature]: Indicate when playback is from a local downloaded file",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3185",
+          "state": "open",
+          "updated_at": "2026-12-25T19:09:08Z",
+          "created_at": "2026-12-25T19:06:45Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 1140,
+          "title": "[Feature]: Add Episode Metadata to Stream Selection Window",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/1140",
+          "state": "open",
+          "updated_at": "2026-12-25T19:07:38Z",
+          "created_at": "2026-05-20T17:53:44Z",
+          "comments": 4,
+          "labels": [
+            "enhancement"
+          ]
+        },
         {
           "number": 3184,
           "title": "[Bug]: Pls fix cloudstream repos",
@@ -422,73 +480,59 @@
           "labels": [
             "bug"
           ]
-        },
-        {
-          "number": 3164,
-          "title": "[Bug]: Issue triage bot fails on every run, so new issues are not labeled",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3164",
-          "state": "open",
-          "updated_at": "2026-12-24T23:33:57Z",
-          "created_at": "2026-12-24T23:33:57Z",
-          "comments": 0,
-          "labels": []
-        },
-        {
-          "number": 3163,
-          "title": "[Bug]: Plugin fetch() with redirect: 'manual' still follows redirects on iOS",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3163",
-          "state": "open",
-          "updated_at": "2026-12-24T23:17:46Z",
-          "created_at": "2026-12-24T23:17:46Z",
-          "comments": 0,
-          "labels": []
-        },
-        {
-          "number": 3162,
-          "title": "[Bug]: Skip intro stays unavailable for an episode after one failed lookup",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3162",
-          "state": "open",
-          "updated_at": "2026-12-24T23:17:41Z",
-          "created_at": "2026-12-24T23:17:41Z",
-          "comments": 0,
-          "labels": []
-        },
-        {
-          "number": 3161,
-          "title": "[Bug]: Chosen audio track is lost when the Android player falls back to the app decoders",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3161",
-          "state": "open",
-          "updated_at": "2026-12-24T23:17:34Z",
-          "created_at": "2026-12-24T23:17:34Z",
-          "comments": 0,
-          "labels": []
-        },
-        {
-          "number": 3160,
-          "title": "[Bug]: Play or pause from the Android media notification is undone when returning to the app",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3160",
-          "state": "open",
-          "updated_at": "2026-12-24T23:17:28Z",
-          "created_at": "2026-12-24T23:17:28Z",
-          "comments": 0,
-          "labels": []
-        },
-        {
-          "number": 3159,
-          "title": "[Bug]: iOS player starts playing by itself when the app returns to the foreground",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3159",
-          "state": "open",
-          "updated_at": "2026-12-24T23:17:23Z",
-          "created_at": "2026-12-24T23:17:23Z",
-          "comments": 0,
-          "labels": []
         }
       ]
     },
     {
       "repository": "NuvioMedia/NuvioTV",
-      "fetched_at": "2026-12-25T18:49:11.642550+00:00",
+      "fetched_at": "2026-12-26T06:11:38.467663+00:00",
       "open_issues": [
+        {
+          "number": 5452,
+          "title": "​[Feature]: Allow reordering bottom player bar buttons or move Info (i) button to the main row",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5452",
+          "state": "open",
+          "updated_at": "2026-12-26T02:27:55Z",
+          "created_at": "2026-12-26T02:24:28Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 5449,
+          "title": "[Feature]: Native Philips Hue scene triggers for playback lighting",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5449",
+          "state": "open",
+          "updated_at": "2026-12-25T23:57:00Z",
+          "created_at": "2026-12-25T22:42:47Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 5451,
+          "title": "[Feature]: Add IntroHater as a fallback skip source",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5451",
+          "state": "open",
+          "updated_at": "2026-12-25T23:41:36Z",
+          "created_at": "2026-12-25T23:41:36Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 5156,
+          "title": "[Feature]: Remove countdown to play next episode",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5156",
+          "state": "open",
+          "updated_at": "2026-12-25T20:08:50Z",
+          "created_at": "2026-12-10T04:27:47Z",
+          "comments": 7,
+          "labels": [
+            "enhancement"
+          ]
+        },
         {
           "number": 5448,
           "title": "[Feature]: Optional live per-provider Usenet monitor overlay (Full table & Mini Pill)",
@@ -586,18 +630,6 @@
           ]
         },
         {
-          "number": 5433,
-          "title": "[Bug]: Go Back from a playback error plays the episode the session started with, not the current one",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5433",
-          "state": "open",
-          "updated_at": "2026-12-24T06:10:01Z",
-          "created_at": "2026-12-24T06:10:01Z",
-          "comments": 0,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
           "number": 5432,
           "title": "Hero section on grid view would be 10 times better if it presented new and more different options.",
           "url": "https://github.com/NuvioMedia/NuvioTV/issues/5432",
@@ -620,24 +652,12 @@
           "labels": [
             "bug"
           ]
-        },
-        {
-          "number": 2941,
-          "title": "[Feature]: Support Mixed Movie & TV Show Catalogs in a Single Widget",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/2941",
-          "state": "open",
-          "updated_at": "2026-12-23T05:08:24Z",
-          "created_at": "2026-08-06T13:44:03Z",
-          "comments": 2,
-          "labels": [
-            "enhancement"
-          ]
         }
       ]
     },
     {
       "repository": "michat88/nuvio-providers",
-      "fetched_at": "2026-12-25T18:49:11.642550+00:00",
+      "fetched_at": "2026-12-26T06:11:38.467663+00:00",
       "open_issues": []
     }
   ]
