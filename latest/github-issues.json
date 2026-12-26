@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T06:11:38.467663+00:00",
+  "generated_at": "2026-12-26T17:44:12.387916+00:00",
   "repositories": [
     {
       "repository": "NuvioPlugin/All-in-One-Nuvio",
-      "fetched_at": "2026-12-26T06:11:38.467663+00:00",
+      "fetched_at": "2026-12-26T17:44:12.387916+00:00",
       "open_issues": [
         {
           "number": 59,
@@ -289,8 +289,104 @@
     },
     {
       "repository": "NuvioMedia/NuvioMobile",
-      "fetched_at": "2026-12-26T06:11:38.467663+00:00",
+      "fetched_at": "2026-12-26T17:44:12.387916+00:00",
       "open_issues": [
+        {
+          "number": 3202,
+          "title": "[Bug]: SSLHandshakeException on Android 7 with Cloudflare-proxied addons, AIOStreams instances, and modern CDN stream hosts",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3202",
+          "state": "open",
+          "updated_at": "2026-12-26T15:07:03Z",
+          "created_at": "2026-12-26T15:04:28Z",
+          "comments": 0,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 2942,
+          "title": "[Feature]: Add another section in library for Nuvio library alongside Simkl",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/2942",
+          "state": "open",
+          "updated_at": "2026-12-26T10:56:24Z",
+          "created_at": "2026-12-08T03:50:29Z",
+          "comments": 1,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 3199,
+          "title": "[Bug]: Subtitle choice is lost when the Android player falls back to the app decoders",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3199",
+          "state": "open",
+          "updated_at": "2026-12-26T08:27:53Z",
+          "created_at": "2026-12-26T08:27:53Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 3198,
+          "title": "[Bug]: Picking an audio track while the Android player is reloading has no effect",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3198",
+          "state": "open",
+          "updated_at": "2026-12-26T08:27:48Z",
+          "created_at": "2026-12-26T08:27:48Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 3197,
+          "title": "[Bug]: ASS subtitle from an add-on doesn't appear on Android in Video Effect mode when a preferred subtitle language is set",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3197",
+          "state": "open",
+          "updated_at": "2026-12-26T08:27:43Z",
+          "created_at": "2026-12-26T08:27:43Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 3196,
+          "title": "[Bug]: Wrong audio track after a reload on Android when two tracks have the same name and language",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3196",
+          "state": "open",
+          "updated_at": "2026-12-26T08:27:38Z",
+          "created_at": "2026-12-26T08:27:38Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 3195,
+          "title": "[Bug]: Android player can lose the playback position when an ASS subtitle is shown with the Video Effect render mode",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3195",
+          "state": "open",
+          "updated_at": "2026-12-26T08:27:33Z",
+          "created_at": "2026-12-26T08:27:33Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 3194,
+          "title": "[Bug]: Android landscape playback video viewport is constrained to a narrow central area",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3194",
+          "state": "open",
+          "updated_at": "2026-12-26T08:26:13Z",
+          "created_at": "2026-12-26T08:21:29Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 3191,
+          "title": "[Feature]: Built-in Debrid Integration for Instant Results",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3191",
+          "state": "open",
+          "updated_at": "2026-12-26T06:15:05Z",
+          "created_at": "2026-12-26T06:15:05Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
         {
           "number": 3187,
           "title": "[Feature]: Playback speeds up to 4x with a custom speed slider",
@@ -347,18 +443,6 @@
           "comments": 4,
           "labels": [
             "enhancement"
-          ]
-        },
-        {
-          "number": 3184,
-          "title": "[Bug]: Pls fix cloudstream repos",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3184",
-          "state": "open",
-          "updated_at": "2026-12-25T16:25:29Z",
-          "created_at": "2026-12-25T16:25:29Z",
-          "comments": 0,
-          "labels": [
-            "bug"
           ]
         },
         {
@@ -420,73 +504,107 @@
           "labels": [
             "enhancement"
           ]
-        },
-        {
-          "number": 3176,
-          "title": "My All Addons were removed from my account in latest update",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3176",
-          "state": "open",
-          "updated_at": "2026-12-25T12:45:15Z",
-          "created_at": "2026-12-25T12:45:15Z",
-          "comments": 0,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 3175,
-          "title": "[Feature]:",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3175",
-          "state": "open",
-          "updated_at": "2026-12-25T12:31:43Z",
-          "created_at": "2026-12-25T12:31:43Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 3174,
-          "title": "[Feature]:",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3174",
-          "state": "open",
-          "updated_at": "2026-12-25T12:28:37Z",
-          "created_at": "2026-12-25T12:28:37Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 3172,
-          "title": "[Bug]: Profile switcher says \"Incorrect PIN\" when the PIN can't be checked offline",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3172",
-          "state": "open",
-          "updated_at": "2026-12-25T07:59:45Z",
-          "created_at": "2026-12-25T07:59:45Z",
-          "comments": 0,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 2833,
-          "title": "[Bug]: The Fusion Badges URLs are not saving after exiting the app.",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/2833",
-          "state": "open",
-          "updated_at": "2026-12-25T00:32:51Z",
-          "created_at": "2026-11-30T18:03:59Z",
-          "comments": 2,
-          "labels": [
-            "bug"
-          ]
         }
       ]
     },
     {
       "repository": "NuvioMedia/NuvioTV",
-      "fetched_at": "2026-12-26T06:11:38.467663+00:00",
+      "fetched_at": "2026-12-26T17:44:12.387916+00:00",
       "open_issues": [
+        {
+          "number": 3893,
+          "title": "[Feature]: Remaining episodes count in `Continue Watching`",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/3893",
+          "state": "open",
+          "updated_at": "2026-12-26T15:59:23Z",
+          "created_at": "2026-10-06T12:01:26Z",
+          "comments": 3,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 1442,
+          "title": "[Feature] Episodes left to watch with a number on continue watch poster",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/1442",
+          "state": "open",
+          "updated_at": "2026-12-26T15:59:02Z",
+          "created_at": "2026-04-19T05:03:43Z",
+          "comments": 1,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 1009,
+          "title": "[Feature]: please add the number of episodes left in the upnext row",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/1009",
+          "state": "open",
+          "updated_at": "2026-12-26T15:58:31Z",
+          "created_at": "2026-03-23T19:17:51Z",
+          "comments": 4,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 1067,
+          "title": "[Feature]: seasons count on modern view screen",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/1067",
+          "state": "open",
+          "updated_at": "2026-12-26T15:56:00Z",
+          "created_at": "2026-03-25T20:16:26Z",
+          "comments": 1,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 5000,
+          "title": "Add optional external audio URL support to main playback",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5000",
+          "state": "open",
+          "updated_at": "2026-12-26T15:41:36Z",
+          "created_at": "2026-12-02T22:44:05Z",
+          "comments": 1,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 5458,
+          "title": "[Feature]: Separate audio/subtitle language preferences for anime",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5458",
+          "state": "open",
+          "updated_at": "2026-12-26T13:41:22Z",
+          "created_at": "2026-12-26T13:41:22Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 5342,
+          "title": "[Bug]: PGS subtitles are unaffected by Subtitle Appearance settings",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5342",
+          "state": "open",
+          "updated_at": "2026-12-26T13:27:30Z",
+          "created_at": "2026-12-18T16:02:18Z",
+          "comments": 4,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 5457,
+          "title": "Feature Request: Automatic Turkish Translation for Trakt Reviews",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5457",
+          "state": "open",
+          "updated_at": "2026-12-26T13:08:32Z",
+          "created_at": "2026-12-26T13:08:32Z",
+          "comments": 0,
+          "labels": []
+        },
         {
           "number": 5452,
           "title": "​[Feature]: Allow reordering bottom player bar buttons or move Info (i) button to the main row",
@@ -592,72 +710,12 @@
           "labels": [
             "bug"
           ]
-        },
-        {
-          "number": 5303,
-          "title": "Bug: Blue colour tint on integrated trailers on Fire TV",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5303",
-          "state": "open",
-          "updated_at": "2026-12-24T20:19:17Z",
-          "created_at": "2026-12-17T18:32:19Z",
-          "comments": 11,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 5438,
-          "title": "[Bug]: App crashes when searching.",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5438",
-          "state": "open",
-          "updated_at": "2026-12-24T19:02:10Z",
-          "created_at": "2026-12-24T18:18:55Z",
-          "comments": 1,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 5435,
-          "title": "Watch Party: Playback does not start for other participants when host starts",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5435",
-          "state": "open",
-          "updated_at": "2026-12-24T10:35:00Z",
-          "created_at": "2026-12-24T10:34:01Z",
-          "comments": 0,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 5432,
-          "title": "Hero section on grid view would be 10 times better if it presented new and more different options.",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5432",
-          "state": "open",
-          "updated_at": "2026-12-24T05:10:16Z",
-          "created_at": "2026-12-24T05:10:16Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 5431,
-          "title": "HDR10 and SDR 4k always glitches and has image distortion and audio cut out ,but only on p2p links .",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5431",
-          "state": "open",
-          "updated_at": "2026-12-24T05:02:18Z",
-          "created_at": "2026-12-24T05:02:18Z",
-          "comments": 0,
-          "labels": [
-            "bug"
-          ]
         }
       ]
     },
     {
       "repository": "michat88/nuvio-providers",
-      "fetched_at": "2026-12-26T06:11:38.467663+00:00",
+      "fetched_at": "2026-12-26T17:44:12.387916+00:00",
       "open_issues": []
     }
   ]
