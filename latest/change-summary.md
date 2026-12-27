@@ -25,5 +25,5 @@ Literal hostnames removed: 0
 
 ## Repository commits
 
-- NuvioMedia/NuvioMobile: cbebf1c1590d8510113016e6ef2d0bd0f292e1c3 -> a0c3c417f9e158f8077fb9f2a5c59a0d9829d6ca
-- NuvioMedia/NuvioTV: 6e98d46d8eb6b6ab3b857574a066866f67b7d6d4 -> df37f516824935c23b54136262d761a9afa54296
+- NuvioMedia/NuvioMobile: a0c3c417f9e158f8077fb9f2a5c59a0d9829d6ca -> c6079736356ff3294dc3fb44216215f82eada23d
+- NuvioMedia/NuvioTV: df37f516824935c23b54136262d761a9afa54296 -> 6bad4ab699dcb6d77a8b610e62c4fd3c2487cac8

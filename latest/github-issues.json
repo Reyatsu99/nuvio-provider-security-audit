@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T17:44:12.387916+00:00",
+  "generated_at": "2026-12-27T05:58:46.963955+00:00",
   "repositories": [
     {
       "repository": "NuvioPlugin/All-in-One-Nuvio",
-      "fetched_at": "2026-12-26T17:44:12.387916+00:00",
+      "fetched_at": "2026-12-27T05:58:46.963955+00:00",
       "open_issues": [
         {
           "number": 59,
@@ -289,8 +289,18 @@
     },
     {
       "repository": "NuvioMedia/NuvioMobile",
-      "fetched_at": "2026-12-26T17:44:12.387916+00:00",
+      "fetched_at": "2026-12-27T05:58:46.963955+00:00",
       "open_issues": [
+        {
+          "number": 3208,
+          "title": "[Bug]: HLS sources with short-lived links stop after a few minutes",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3208",
+          "state": "open",
+          "updated_at": "2026-12-26T20:50:32Z",
+          "created_at": "2026-12-26T20:50:30Z",
+          "comments": 0,
+          "labels": []
+        },
         {
           "number": 3202,
           "title": "[Bug]: SSLHandshakeException on Android 7 with Cloudflare-proxied addons, AIOStreams instances, and modern CDN stream hosts",
@@ -420,97 +430,71 @@
           "labels": [
             "enhancement"
           ]
-        },
-        {
-          "number": 3185,
-          "title": "[Feature]: Indicate when playback is from a local downloaded file",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3185",
-          "state": "open",
-          "updated_at": "2026-12-25T19:09:08Z",
-          "created_at": "2026-12-25T19:06:45Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 1140,
-          "title": "[Feature]: Add Episode Metadata to Stream Selection Window",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/1140",
-          "state": "open",
-          "updated_at": "2026-12-25T19:07:38Z",
-          "created_at": "2026-05-20T17:53:44Z",
-          "comments": 4,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 3183,
-          "title": "[Bug]: Android libmpv outputs 8-bit SDR instead of 10-bit HDR (missing Vulkan backend and target-colorspace-hint)",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3183",
-          "state": "open",
-          "updated_at": "2026-12-25T16:01:22Z",
-          "created_at": "2026-12-25T16:00:12Z",
-          "comments": 1,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 3034,
-          "title": "[Bug] 4K DV Profile 7 Remux: Black screen with audio only in ExoPlayer (DV7 fallback enabled) & heavy stutter in libmpv (v1.1.0-beta.8)",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3034",
-          "state": "open",
-          "updated_at": "2026-12-25T15:30:35Z",
-          "created_at": "2026-12-14T09:45:15Z",
-          "comments": 13,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 3182,
-          "title": "[Feature]: combine",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3182",
-          "state": "open",
-          "updated_at": "2026-12-25T15:25:55Z",
-          "created_at": "2026-12-25T15:25:55Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 3181,
-          "title": "[Feature]: sync button",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3181",
-          "state": "open",
-          "updated_at": "2026-12-25T15:14:56Z",
-          "created_at": "2026-12-25T15:14:56Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 3179,
-          "title": "[Feature]: currently the hero section looks too empty after the removal of view details button adding play and save button to compensate that emptiness.",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3179",
-          "state": "open",
-          "updated_at": "2026-12-25T13:53:43Z",
-          "created_at": "2026-12-25T13:49:49Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
         }
       ]
     },
     {
       "repository": "NuvioMedia/NuvioTV",
-      "fetched_at": "2026-12-26T17:44:12.387916+00:00",
+      "fetched_at": "2026-12-27T05:58:46.963955+00:00",
       "open_issues": [
+        {
+          "number": 2047,
+          "title": "[Feature]: Add gravatar support for profile avatars",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/2047",
+          "state": "open",
+          "updated_at": "2026-12-27T03:29:02Z",
+          "created_at": "2026-05-24T04:40:42Z",
+          "comments": 1,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 3831,
+          "title": "[Feature]: time remaining",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/3831",
+          "state": "open",
+          "updated_at": "2026-12-27T02:22:10Z",
+          "created_at": "2026-10-02T23:29:03Z",
+          "comments": 2,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 5449,
+          "title": "[Feature]: Native Philips Hue scene triggers for playback lighting",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5449",
+          "state": "open",
+          "updated_at": "2026-12-26T22:31:21Z",
+          "created_at": "2026-12-25T22:42:47Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 5467,
+          "title": "[Bug]: HLS sources with short-lived links stop after a few minutes",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5467",
+          "state": "open",
+          "updated_at": "2026-12-26T21:20:51Z",
+          "created_at": "2026-12-26T20:50:50Z",
+          "comments": 0,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 5342,
+          "title": "[Feature]: Support customizing PGS subtitles",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5342",
+          "state": "open",
+          "updated_at": "2026-12-26T19:29:29Z",
+          "created_at": "2026-12-18T16:02:18Z",
+          "comments": 4,
+          "labels": [
+            "bug"
+          ]
+        },
         {
           "number": 3893,
           "title": "[Feature]: Remaining episodes count in `Continue Watching`",
@@ -584,18 +568,6 @@
           ]
         },
         {
-          "number": 5342,
-          "title": "[Bug]: PGS subtitles are unaffected by Subtitle Appearance settings",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5342",
-          "state": "open",
-          "updated_at": "2026-12-26T13:27:30Z",
-          "created_at": "2026-12-18T16:02:18Z",
-          "comments": 4,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
           "number": 5457,
           "title": "Feature Request: Automatic Turkish Translation for Trakt Reviews",
           "url": "https://github.com/NuvioMedia/NuvioTV/issues/5457",
@@ -616,16 +588,6 @@
           "labels": [
             "enhancement"
           ]
-        },
-        {
-          "number": 5449,
-          "title": "[Feature]: Native Philips Hue scene triggers for playback lighting",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5449",
-          "state": "open",
-          "updated_at": "2026-12-25T23:57:00Z",
-          "created_at": "2026-12-25T22:42:47Z",
-          "comments": 0,
-          "labels": []
         },
         {
           "number": 5451,
@@ -686,36 +648,12 @@
           "labels": [
             "bug"
           ]
-        },
-        {
-          "number": 5347,
-          "title": "[Bug]: TV hard stuck in HDR on player exit / app close",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5347",
-          "state": "open",
-          "updated_at": "2026-12-25T00:04:06Z",
-          "created_at": "2026-12-18T23:34:48Z",
-          "comments": 2,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 5362,
-          "title": "[Bug]: Connecting Bluetooth earphones during playback stalls ExoPlayer in STATE_BUFFERING indefinitely (E-AC-3 5.1, Onn 4K Plus)",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5362",
-          "state": "open",
-          "updated_at": "2026-12-24T22:01:07Z",
-          "created_at": "2026-12-19T23:29:56Z",
-          "comments": 2,
-          "labels": [
-            "bug"
-          ]
         }
       ]
     },
     {
       "repository": "michat88/nuvio-providers",
-      "fetched_at": "2026-12-26T17:44:12.387916+00:00",
+      "fetched_at": "2026-12-27T05:58:46.963955+00:00",
       "open_issues": []
     }
   ]
