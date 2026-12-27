@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T05:58:46.963955+00:00",
+  "generated_at": "2026-12-27T18:07:44.223624+00:00",
   "repositories": [
     {
       "repository": "NuvioPlugin/All-in-One-Nuvio",
-      "fetched_at": "2026-12-27T05:58:46.963955+00:00",
+      "fetched_at": "2026-12-27T18:07:44.223624+00:00",
       "open_issues": [
         {
           "number": 59,
@@ -289,7 +289,7 @@
     },
     {
       "repository": "NuvioMedia/NuvioMobile",
-      "fetched_at": "2026-12-27T05:58:46.963955+00:00",
+      "fetched_at": "2026-12-27T18:07:44.223624+00:00",
       "open_issues": [
         {
           "number": 3208,
@@ -406,37 +406,139 @@
           "created_at": "2026-12-25T23:08:41Z",
           "comments": 0,
           "labels": []
+        }
+      ]
+    },
+    {
+      "repository": "NuvioMedia/NuvioTV",
+      "fetched_at": "2026-12-27T18:07:44.223624+00:00",
+      "open_issues": [
+        {
+          "number": 1173,
+          "title": "NuvioTV Recommendations on Projectivy Launcher",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/1173",
+          "state": "open",
+          "updated_at": "2026-12-27T16:56:32Z",
+          "created_at": "2026-03-30T19:57:13Z",
+          "comments": 11,
+          "labels": [
+            "enhancement"
+          ]
         },
         {
-          "number": 3186,
-          "title": "[Bug]: hdr colors look dull and washed out",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3186",
+          "number": 5478,
+          "title": "[Feature]: Optional 3-second countdown to cancel automatic intro and outro skips",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5478",
           "state": "open",
-          "updated_at": "2026-12-25T22:02:00Z",
-          "created_at": "2026-12-25T22:02:00Z",
+          "updated_at": "2026-12-27T16:38:12Z",
+          "created_at": "2026-12-27T16:38:12Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 5477,
+          "title": "[Feature]: trakt",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5477",
+          "state": "open",
+          "updated_at": "2026-12-27T16:06:27Z",
+          "created_at": "2026-12-27T16:06:27Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 3007,
+          "title": "[Feature]: Integration with self hosted Scrob",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/3007",
+          "state": "open",
+          "updated_at": "2026-12-27T15:41:29Z",
+          "created_at": "2026-08-11T23:49:56Z",
+          "comments": 7,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 5000,
+          "title": "Add optional external audio URL support to main playback",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5000",
+          "state": "open",
+          "updated_at": "2026-12-27T14:47:46Z",
+          "created_at": "2026-12-02T22:44:05Z",
+          "comments": 2,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 5475,
+          "title": "[Bug]: Exo player UI is not responsive in low resolution videos",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5475",
+          "state": "open",
+          "updated_at": "2026-12-27T12:39:02Z",
+          "created_at": "2026-12-27T11:45:17Z",
+          "comments": 5,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 5474,
+          "title": "[Feature]: Automatically delete from TorBox after watching",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5474",
+          "state": "open",
+          "updated_at": "2026-12-27T11:08:59Z",
+          "created_at": "2026-12-27T11:08:59Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 5473,
+          "title": "[Bug]: Nuvio Web browser version has trouble connecting library too MDBlist",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5473",
+          "state": "open",
+          "updated_at": "2026-12-27T09:18:15Z",
+          "created_at": "2026-12-27T09:18:15Z",
           "comments": 0,
           "labels": [
             "bug"
           ]
         },
         {
-          "number": 1574,
-          "title": "[Feature]: AltStore PAL support",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/1574",
+          "number": 5449,
+          "title": "[Feature]: Native Philips Hue scene triggers for playback lighting",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5449",
           "state": "open",
-          "updated_at": "2026-12-25T21:04:17Z",
-          "created_at": "2026-07-18T15:56:07Z",
-          "comments": 16,
+          "updated_at": "2026-12-27T08:35:41Z",
+          "created_at": "2026-12-25T22:42:47Z",
+          "comments": 1,
+          "labels": []
+        },
+        {
+          "number": 5472,
+          "title": "[Feature]: Selecting an actor from cast results in a search of their name",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5472",
+          "state": "open",
+          "updated_at": "2026-12-27T07:49:55Z",
+          "created_at": "2026-12-27T07:49:55Z",
+          "comments": 0,
           "labels": [
             "enhancement"
           ]
-        }
-      ]
-    },
-    {
-      "repository": "NuvioMedia/NuvioTV",
-      "fetched_at": "2026-12-27T05:58:46.963955+00:00",
-      "open_issues": [
+        },
+        {
+          "number": 5471,
+          "title": "[Bug]: Home preview intermittently loses age rating and language after returning from Details",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5471",
+          "state": "open",
+          "updated_at": "2026-12-27T07:07:39Z",
+          "created_at": "2026-12-27T06:58:09Z",
+          "comments": 1,
+          "labels": []
+        },
         {
           "number": 2047,
           "title": "[Feature]: Add gravatar support for profile avatars",
@@ -460,16 +562,6 @@
           "labels": [
             "enhancement"
           ]
-        },
-        {
-          "number": 5449,
-          "title": "[Feature]: Native Philips Hue scene triggers for playback lighting",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5449",
-          "state": "open",
-          "updated_at": "2026-12-26T22:31:21Z",
-          "created_at": "2026-12-25T22:42:47Z",
-          "comments": 0,
-          "labels": []
         },
         {
           "number": 5467,
@@ -544,18 +636,6 @@
           ]
         },
         {
-          "number": 5000,
-          "title": "Add optional external audio URL support to main playback",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5000",
-          "state": "open",
-          "updated_at": "2026-12-26T15:41:36Z",
-          "created_at": "2026-12-02T22:44:05Z",
-          "comments": 1,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
           "number": 5458,
           "title": "[Feature]: Separate audio/subtitle language preferences for anime",
           "url": "https://github.com/NuvioMedia/NuvioTV/issues/5458",
@@ -566,94 +646,12 @@
           "labels": [
             "enhancement"
           ]
-        },
-        {
-          "number": 5457,
-          "title": "Feature Request: Automatic Turkish Translation for Trakt Reviews",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5457",
-          "state": "open",
-          "updated_at": "2026-12-26T13:08:32Z",
-          "created_at": "2026-12-26T13:08:32Z",
-          "comments": 0,
-          "labels": []
-        },
-        {
-          "number": 5452,
-          "title": "​[Feature]: Allow reordering bottom player bar buttons or move Info (i) button to the main row",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5452",
-          "state": "open",
-          "updated_at": "2026-12-26T02:27:55Z",
-          "created_at": "2026-12-26T02:24:28Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 5451,
-          "title": "[Feature]: Add IntroHater as a fallback skip source",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5451",
-          "state": "open",
-          "updated_at": "2026-12-25T23:41:36Z",
-          "created_at": "2026-12-25T23:41:36Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 5156,
-          "title": "[Feature]: Remove countdown to play next episode",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5156",
-          "state": "open",
-          "updated_at": "2026-12-25T20:08:50Z",
-          "created_at": "2026-12-10T04:27:47Z",
-          "comments": 7,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 5448,
-          "title": "[Feature]: Optional live per-provider Usenet monitor overlay (Full table & Mini Pill)",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5448",
-          "state": "open",
-          "updated_at": "2026-12-25T18:33:15Z",
-          "created_at": "2026-12-25T18:33:15Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 5423,
-          "title": "[Bug]: no such file or directory",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5423",
-          "state": "open",
-          "updated_at": "2026-12-25T15:25:35Z",
-          "created_at": "2026-12-22T20:14:52Z",
-          "comments": 1,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 5403,
-          "title": "[Bug]: 4K H.265 playback stuck when switching between Nuvio and Stremio (Formuler Z11 Pro Max)",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5403",
-          "state": "open",
-          "updated_at": "2026-12-25T11:38:37Z",
-          "created_at": "2026-12-21T21:15:34Z",
-          "comments": 2,
-          "labels": [
-            "bug"
-          ]
         }
       ]
     },
     {
       "repository": "michat88/nuvio-providers",
-      "fetched_at": "2026-12-27T05:58:46.963955+00:00",
+      "fetched_at": "2026-12-27T18:07:44.223624+00:00",
       "open_issues": []
     }
   ]
