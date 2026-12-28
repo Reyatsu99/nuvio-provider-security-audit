@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T18:07:44.223624+00:00",
+  "generated_at": "2026-12-28T06:55:12.238752+00:00",
   "repositories": [
     {
       "repository": "NuvioPlugin/All-in-One-Nuvio",
-      "fetched_at": "2026-12-27T18:07:44.223624+00:00",
+      "fetched_at": "2026-12-28T06:55:12.238752+00:00",
       "open_issues": [
         {
           "number": 59,
@@ -289,121 +289,297 @@
     },
     {
       "repository": "NuvioMedia/NuvioMobile",
-      "fetched_at": "2026-12-27T18:07:44.223624+00:00",
+      "fetched_at": "2026-12-28T06:55:12.238752+00:00",
       "open_issues": [
         {
-          "number": 3208,
-          "title": "[Bug]: HLS sources with short-lived links stop after a few minutes",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3208",
+          "number": 3236,
+          "title": "[Feature]: Hide dropped shows from Continue Watching with Nuvio Sync too",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3236",
           "state": "open",
-          "updated_at": "2026-12-26T20:50:32Z",
-          "created_at": "2026-12-26T20:50:30Z",
+          "updated_at": "2026-12-28T02:37:43Z",
+          "created_at": "2026-12-28T02:37:43Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 3213,
+          "title": "[Feature]: Surprise Me – Random Movie Discovery",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3213",
+          "state": "open",
+          "updated_at": "2026-12-27T20:47:07Z",
+          "created_at": "2026-12-27T19:58:13Z",
+          "comments": 2,
+          "labels": []
+        },
+        {
+          "number": 3221,
+          "title": "[Feature]: Subtitle Preview",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3221",
+          "state": "open",
+          "updated_at": "2026-12-27T20:47:04Z",
+          "created_at": "2026-12-27T20:27:25Z",
+          "comments": 1,
+          "labels": []
+        },
+        {
+          "number": 3224,
+          "title": "[Feature]: Semantic Search",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3224",
+          "state": "open",
+          "updated_at": "2026-12-27T20:47:01Z",
+          "created_at": "2026-12-27T20:34:44Z",
+          "comments": 1,
+          "labels": []
+        },
+        {
+          "number": 3235,
+          "title": "[Feature]: Regional Audio Filter – Find Available Dubbed Audio Tracks",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3235",
+          "state": "open",
+          "updated_at": "2026-12-27T20:46:22Z",
+          "created_at": "2026-12-27T20:46:22Z",
           "comments": 0,
           "labels": []
         },
         {
-          "number": 3202,
-          "title": "[Bug]: SSLHandshakeException on Android 7 with Cloudflare-proxied addons, AIOStreams instances, and modern CDN stream hosts",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3202",
+          "number": 3234,
+          "title": "[Feature]: National Cinema Collections – Country of Origin Discovery",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3234",
           "state": "open",
-          "updated_at": "2026-12-26T15:07:03Z",
-          "created_at": "2026-12-26T15:04:28Z",
+          "updated_at": "2026-12-27T20:46:19Z",
+          "created_at": "2026-12-27T20:46:19Z",
           "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 3233,
+          "title": "[Feature]: Group Identical Playback Sources – Duplicate Detection",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3233",
+          "state": "open",
+          "updated_at": "2026-12-27T20:46:15Z",
+          "created_at": "2026-12-27T20:46:15Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 1349,
+          "title": "[Feature]: Advanced Playback Buffer Settings on Mobile",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/1349",
+          "state": "open",
+          "updated_at": "2026-12-27T20:39:50Z",
+          "created_at": "2026-06-14T21:41:23Z",
+          "comments": 2,
           "labels": [
-            "bug"
+            "enhancement"
           ]
         },
         {
-          "number": 2942,
-          "title": "[Feature]: Add another section in library for Nuvio library alongside Simkl",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/2942",
+          "number": 3214,
+          "title": "[Feature]: For You – Personalized Recommendations",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3214",
           "state": "open",
-          "updated_at": "2026-12-26T10:56:24Z",
-          "created_at": "2026-12-08T03:50:29Z",
+          "updated_at": "2026-12-27T20:39:47Z",
+          "created_at": "2026-12-27T19:58:16Z",
+          "comments": 2,
+          "labels": []
+        },
+        {
+          "number": 2971,
+          "title": "[Feature]: Small Suggestion: Add a Nuvio Year Recap officially to Nuvio",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/2971",
+          "state": "open",
+          "updated_at": "2026-12-27T20:39:29Z",
+          "created_at": "2026-12-10T08:20:57Z",
           "comments": 1,
           "labels": [
             "enhancement"
           ]
         },
         {
-          "number": 3199,
-          "title": "[Bug]: Subtitle choice is lost when the Android player falls back to the app decoders",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3199",
+          "number": 3232,
+          "title": "[Feature]: Smart Double Feature – Paired Movie Recommendations",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3232",
           "state": "open",
-          "updated_at": "2026-12-26T08:27:53Z",
-          "created_at": "2026-12-26T08:27:53Z",
+          "updated_at": "2026-12-27T20:38:49Z",
+          "created_at": "2026-12-27T20:38:49Z",
           "comments": 0,
           "labels": []
         },
         {
-          "number": 3198,
-          "title": "[Bug]: Picking an audio track while the Android player is reloading has no effect",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3198",
+          "number": 3231,
+          "title": "[Feature]: Director's Cut Finder – Identify Alternative Movie Editions",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3231",
           "state": "open",
-          "updated_at": "2026-12-26T08:27:48Z",
-          "created_at": "2026-12-26T08:27:48Z",
+          "updated_at": "2026-12-27T20:38:46Z",
+          "created_at": "2026-12-27T20:38:46Z",
           "comments": 0,
           "labels": []
         },
         {
-          "number": 3197,
-          "title": "[Bug]: ASS subtitle from an add-on doesn't appear on Android in Video Effect mode when a preferred subtitle language is set",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3197",
+          "number": 3216,
+          "title": "[Feature]: Native Streaming Provider Integration – Reduce Add-on Dependency",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3216",
           "state": "open",
-          "updated_at": "2026-12-26T08:27:43Z",
-          "created_at": "2026-12-26T08:27:43Z",
+          "updated_at": "2026-12-27T20:35:32Z",
+          "created_at": "2026-12-27T20:02:18Z",
+          "comments": 1,
+          "labels": []
+        },
+        {
+          "number": 3230,
+          "title": "[Feature]: Battery Saver Playback Mode",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3230",
+          "state": "open",
+          "updated_at": "2026-12-27T20:35:05Z",
+          "created_at": "2026-12-27T20:35:05Z",
           "comments": 0,
           "labels": []
         },
         {
-          "number": 3196,
-          "title": "[Bug]: Wrong audio track after a reload on Android when two tracks have the same name and language",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3196",
+          "number": 3229,
+          "title": "[Feature]: Privacy Dashboard",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3229",
           "state": "open",
-          "updated_at": "2026-12-26T08:27:38Z",
-          "created_at": "2026-12-26T08:27:38Z",
+          "updated_at": "2026-12-27T20:35:02Z",
+          "created_at": "2026-12-27T20:35:02Z",
           "comments": 0,
           "labels": []
         },
         {
-          "number": 3195,
-          "title": "[Bug]: Android player can lose the playback position when an ASS subtitle is shown with the Video Effect render mode",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3195",
+          "number": 3228,
+          "title": "[Feature]: Private Personal Movie Notes",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3228",
           "state": "open",
-          "updated_at": "2026-12-26T08:27:33Z",
-          "created_at": "2026-12-26T08:27:33Z",
+          "updated_at": "2026-12-27T20:34:56Z",
+          "created_at": "2026-12-27T20:34:56Z",
           "comments": 0,
           "labels": []
         },
         {
-          "number": 3194,
-          "title": "[Bug]: Android landscape playback video viewport is constrained to a narrow central area",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3194",
+          "number": 3227,
+          "title": "[Feature]: Leaving Soon – Streaming Availability Alerts",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3227",
           "state": "open",
-          "updated_at": "2026-12-26T08:26:13Z",
-          "created_at": "2026-12-26T08:21:29Z",
+          "updated_at": "2026-12-27T20:34:53Z",
+          "created_at": "2026-12-27T20:34:53Z",
           "comments": 0,
           "labels": []
         },
         {
-          "number": 3191,
-          "title": "[Feature]: Built-in Debrid Integration for Instant Results",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3191",
+          "number": 3226,
+          "title": "[Feature]: Smart Watchlist Organizer",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3226",
           "state": "open",
-          "updated_at": "2026-12-26T06:15:05Z",
-          "created_at": "2026-12-26T06:15:05Z",
+          "updated_at": "2026-12-27T20:34:50Z",
+          "created_at": "2026-12-27T20:34:50Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 3225,
+          "title": "[Feature]: Group Recommendations",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3225",
+          "state": "open",
+          "updated_at": "2026-12-27T20:34:47Z",
+          "created_at": "2026-12-27T20:34:47Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 3223,
+          "title": "[Feature]: Spoiler-Free Recap",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3223",
+          "state": "open",
+          "updated_at": "2026-12-27T20:34:42Z",
+          "created_at": "2026-12-27T20:34:42Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 3222,
+          "title": "[Feature]: Quick Resume",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3222",
+          "state": "open",
+          "updated_at": "2026-12-27T20:27:28Z",
+          "created_at": "2026-12-27T20:27:28Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 3220,
+          "title": "[Feature]: option to select the desirable installed external player",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3220",
+          "state": "open",
+          "updated_at": "2026-12-27T20:23:27Z",
+          "created_at": "2026-12-27T20:22:19Z",
           "comments": 0,
           "labels": [
             "enhancement"
           ]
         },
         {
-          "number": 3187,
-          "title": "[Feature]: Playback speeds up to 4x with a custom speed slider",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3187",
+          "number": 3219,
+          "title": "[Feature]: Follow Actors & Directors",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3219",
           "state": "open",
-          "updated_at": "2026-12-25T23:08:41Z",
-          "created_at": "2026-12-25T23:08:41Z",
+          "updated_at": "2026-12-27T20:18:34Z",
+          "created_at": "2026-12-27T20:18:34Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 3218,
+          "title": "[Feature]: Movie Franchise – Watch Order",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3218",
+          "state": "open",
+          "updated_at": "2026-12-27T20:18:31Z",
+          "created_at": "2026-12-27T20:18:31Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 3217,
+          "title": "[Feature]: Coordinated Official Stable Releases Across All Platforms",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3217",
+          "state": "open",
+          "updated_at": "2026-12-27T20:06:59Z",
+          "created_at": "2026-12-27T20:06:59Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 2164,
+          "title": "[Feature]: Add a Dedicated Watched History Section",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/2164",
+          "state": "open",
+          "updated_at": "2026-12-27T19:58:48Z",
+          "created_at": "2026-10-03T14:45:04Z",
+          "comments": 3,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 2841,
+          "title": "[Feature]: Group Search catalogs by streaming service, type, and genre",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/2841",
+          "state": "open",
+          "updated_at": "2026-12-27T19:58:38Z",
+          "created_at": "2026-12-01T02:02:46Z",
+          "comments": 1,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 3215,
+          "title": "[Feature]: Production Budget and Box Office Revenue",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3215",
+          "state": "open",
+          "updated_at": "2026-12-27T19:58:19Z",
+          "created_at": "2026-12-27T19:58:19Z",
           "comments": 0,
           "labels": []
         }
@@ -411,8 +587,270 @@
     },
     {
       "repository": "NuvioMedia/NuvioTV",
-      "fetched_at": "2026-12-27T18:07:44.223624+00:00",
+      "fetched_at": "2026-12-28T06:55:12.238752+00:00",
       "open_issues": [
+        {
+          "number": 5472,
+          "title": "[Feature]: Selecting an actor from cast list results in a search of their name",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5472",
+          "state": "open",
+          "updated_at": "2026-12-28T06:39:14Z",
+          "created_at": "2026-12-27T07:49:55Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 5491,
+          "title": "[Feature]: Hide an item from Continue Watching without deleting its progress",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5491",
+          "state": "open",
+          "updated_at": "2026-12-28T06:36:00Z",
+          "created_at": "2026-12-28T06:36:00Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 5000,
+          "title": "Add optional external audio URL support to main playback",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5000",
+          "state": "open",
+          "updated_at": "2026-12-28T01:19:48Z",
+          "created_at": "2026-12-02T22:44:05Z",
+          "comments": 3,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 5449,
+          "title": "[Feature]: Native Philips Hue scene triggers for playback lighting",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5449",
+          "state": "open",
+          "updated_at": "2026-12-28T00:24:13Z",
+          "created_at": "2026-12-25T22:42:47Z",
+          "comments": 1,
+          "labels": []
+        },
+        {
+          "number": 4789,
+          "title": "[Bug]: Jellyfin stream results disappear or fail to load when used alongside other source addons",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/4789",
+          "state": "open",
+          "updated_at": "2026-12-27T22:02:05Z",
+          "created_at": "2026-11-23T11:19:30Z",
+          "comments": 3,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 5050,
+          "title": "[Feature]: Remember Night Mode settings per movie",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5050",
+          "state": "open",
+          "updated_at": "2026-12-27T20:46:57Z",
+          "created_at": "2026-12-05T13:58:53Z",
+          "comments": 1,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 4141,
+          "title": "[Feature]: Display Active Streaming Quality, Audio Format & Language Beside Movie Title",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/4141",
+          "state": "open",
+          "updated_at": "2026-12-27T20:46:50Z",
+          "created_at": "2026-10-19T13:45:18Z",
+          "comments": 23,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 5191,
+          "title": "[Feature]:  Show status indicator next to broken / discontinued addons",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5191",
+          "state": "open",
+          "updated_at": "2026-12-27T20:39:44Z",
+          "created_at": "2026-12-12T04:04:40Z",
+          "comments": 2,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 1194,
+          "title": "[Feature]: Improve cross-device playback sync for resume progress",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/1194",
+          "state": "open",
+          "updated_at": "2026-12-27T20:39:39Z",
+          "created_at": "2026-03-31T21:41:03Z",
+          "comments": 1,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 4149,
+          "title": "[Feature]: Live Network Speed & buffer Statistics Overlay During Playback",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/4149",
+          "state": "open",
+          "updated_at": "2026-12-27T20:39:36Z",
+          "created_at": "2026-10-20T10:25:08Z",
+          "comments": 1,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 5386,
+          "title": "[Feature]: Show digital releases of library movies in the calendar",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5386",
+          "state": "open",
+          "updated_at": "2026-12-27T20:39:32Z",
+          "created_at": "2026-12-21T09:25:43Z",
+          "comments": 1,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 4909,
+          "title": "[Feature]: Audio subtitles sync throughout video",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/4909",
+          "state": "open",
+          "updated_at": "2026-12-27T20:35:35Z",
+          "created_at": "2026-11-28T16:38:06Z",
+          "comments": 5,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 3377,
+          "title": "[Feature]: AI-translated subtitles",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/3377",
+          "state": "open",
+          "updated_at": "2026-12-27T20:27:42Z",
+          "created_at": "2026-09-04T05:58:12Z",
+          "comments": 2,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 3442,
+          "title": "[Feature]:  Auto-Switching source at Buffering/Playback Error",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/3442",
+          "state": "open",
+          "updated_at": "2026-12-27T20:27:39Z",
+          "created_at": "2026-09-08T07:45:06Z",
+          "comments": 1,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 4784,
+          "title": "[Feature]: Match streams to connection",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/4784",
+          "state": "open",
+          "updated_at": "2026-12-27T20:27:37Z",
+          "created_at": "2026-11-23T08:15:47Z",
+          "comments": 1,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 5091,
+          "title": "[Feature]: Show cast headshots with character names on the pause screen",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5091",
+          "state": "open",
+          "updated_at": "2026-12-27T20:24:59Z",
+          "created_at": "2026-12-07T14:42:55Z",
+          "comments": 3,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 3287,
+          "title": "[Feature]: Auto surround-format handling (per-format passthrough/decode from chain capability) with manual per-format override",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/3287",
+          "state": "open",
+          "updated_at": "2026-12-27T20:21:45Z",
+          "created_at": "2026-08-30T08:36:21Z",
+          "comments": 9,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 4774,
+          "title": "[Feature]: Quick Dislike / Like / Love on titles, stored as a 1–10 rating readable by addons",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/4774",
+          "state": "open",
+          "updated_at": "2026-12-27T19:58:52Z",
+          "created_at": "2026-11-22T11:09:47Z",
+          "comments": 1,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 3222,
+          "title": "[Feature]: Trakt Recommendations",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/3222",
+          "state": "open",
+          "updated_at": "2026-12-27T19:58:45Z",
+          "created_at": "2026-08-27T00:52:15Z",
+          "comments": 1,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 1243,
+          "title": "Feature Request: Add Streaming Service Logos (Netflix, HBO Max, Disney+, Apple TV+)",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/1243",
+          "state": "open",
+          "updated_at": "2026-12-27T19:58:41Z",
+          "created_at": "2026-04-05T18:02:29Z",
+          "comments": 1,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 3743,
+          "title": "[Feature]: Play random title from catalog",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/3743",
+          "state": "open",
+          "updated_at": "2026-12-27T19:58:35Z",
+          "created_at": "2026-09-28T00:46:59Z",
+          "comments": 2,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 681,
+          "title": "[Feature]: Focused poster trailer volume",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/681",
+          "state": "open",
+          "updated_at": "2026-12-27T18:35:14Z",
+          "created_at": "2026-03-07T23:19:30Z",
+          "comments": 5,
+          "labels": [
+            "enhancement"
+          ]
+        },
         {
           "number": 1173,
           "title": "NuvioTV Recommendations on Projectivy Launcher",
@@ -424,16 +862,6 @@
           "labels": [
             "enhancement"
           ]
-        },
-        {
-          "number": 5478,
-          "title": "[Feature]: Optional 3-second countdown to cancel automatic intro and outro skips",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5478",
-          "state": "open",
-          "updated_at": "2026-12-27T16:38:12Z",
-          "created_at": "2026-12-27T16:38:12Z",
-          "comments": 0,
-          "labels": []
         },
         {
           "number": 5477,
@@ -458,200 +886,12 @@
           "labels": [
             "enhancement"
           ]
-        },
-        {
-          "number": 5000,
-          "title": "Add optional external audio URL support to main playback",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5000",
-          "state": "open",
-          "updated_at": "2026-12-27T14:47:46Z",
-          "created_at": "2026-12-02T22:44:05Z",
-          "comments": 2,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 5475,
-          "title": "[Bug]: Exo player UI is not responsive in low resolution videos",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5475",
-          "state": "open",
-          "updated_at": "2026-12-27T12:39:02Z",
-          "created_at": "2026-12-27T11:45:17Z",
-          "comments": 5,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 5474,
-          "title": "[Feature]: Automatically delete from TorBox after watching",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5474",
-          "state": "open",
-          "updated_at": "2026-12-27T11:08:59Z",
-          "created_at": "2026-12-27T11:08:59Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 5473,
-          "title": "[Bug]: Nuvio Web browser version has trouble connecting library too MDBlist",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5473",
-          "state": "open",
-          "updated_at": "2026-12-27T09:18:15Z",
-          "created_at": "2026-12-27T09:18:15Z",
-          "comments": 0,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 5449,
-          "title": "[Feature]: Native Philips Hue scene triggers for playback lighting",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5449",
-          "state": "open",
-          "updated_at": "2026-12-27T08:35:41Z",
-          "created_at": "2026-12-25T22:42:47Z",
-          "comments": 1,
-          "labels": []
-        },
-        {
-          "number": 5472,
-          "title": "[Feature]: Selecting an actor from cast results in a search of their name",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5472",
-          "state": "open",
-          "updated_at": "2026-12-27T07:49:55Z",
-          "created_at": "2026-12-27T07:49:55Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 5471,
-          "title": "[Bug]: Home preview intermittently loses age rating and language after returning from Details",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5471",
-          "state": "open",
-          "updated_at": "2026-12-27T07:07:39Z",
-          "created_at": "2026-12-27T06:58:09Z",
-          "comments": 1,
-          "labels": []
-        },
-        {
-          "number": 2047,
-          "title": "[Feature]: Add gravatar support for profile avatars",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/2047",
-          "state": "open",
-          "updated_at": "2026-12-27T03:29:02Z",
-          "created_at": "2026-05-24T04:40:42Z",
-          "comments": 1,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 3831,
-          "title": "[Feature]: time remaining",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/3831",
-          "state": "open",
-          "updated_at": "2026-12-27T02:22:10Z",
-          "created_at": "2026-10-02T23:29:03Z",
-          "comments": 2,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 5467,
-          "title": "[Bug]: HLS sources with short-lived links stop after a few minutes",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5467",
-          "state": "open",
-          "updated_at": "2026-12-26T21:20:51Z",
-          "created_at": "2026-12-26T20:50:50Z",
-          "comments": 0,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 5342,
-          "title": "[Feature]: Support customizing PGS subtitles",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5342",
-          "state": "open",
-          "updated_at": "2026-12-26T19:29:29Z",
-          "created_at": "2026-12-18T16:02:18Z",
-          "comments": 4,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 3893,
-          "title": "[Feature]: Remaining episodes count in `Continue Watching`",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/3893",
-          "state": "open",
-          "updated_at": "2026-12-26T15:59:23Z",
-          "created_at": "2026-10-06T12:01:26Z",
-          "comments": 3,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 1442,
-          "title": "[Feature] Episodes left to watch with a number on continue watch poster",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/1442",
-          "state": "open",
-          "updated_at": "2026-12-26T15:59:02Z",
-          "created_at": "2026-04-19T05:03:43Z",
-          "comments": 1,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 1009,
-          "title": "[Feature]: please add the number of episodes left in the upnext row",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/1009",
-          "state": "open",
-          "updated_at": "2026-12-26T15:58:31Z",
-          "created_at": "2026-03-23T19:17:51Z",
-          "comments": 4,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 1067,
-          "title": "[Feature]: seasons count on modern view screen",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/1067",
-          "state": "open",
-          "updated_at": "2026-12-26T15:56:00Z",
-          "created_at": "2026-03-25T20:16:26Z",
-          "comments": 1,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 5458,
-          "title": "[Feature]: Separate audio/subtitle language preferences for anime",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5458",
-          "state": "open",
-          "updated_at": "2026-12-26T13:41:22Z",
-          "created_at": "2026-12-26T13:41:22Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
         }
       ]
     },
     {
       "repository": "michat88/nuvio-providers",
-      "fetched_at": "2026-12-27T18:07:44.223624+00:00",
+      "fetched_at": "2026-12-28T06:55:12.238752+00:00",
       "open_issues": []
     }
   ]
