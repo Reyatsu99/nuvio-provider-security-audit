@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:42:59.145135+00:00",
+  "generated_at": "2026-12-31T06:47:46.439630+00:00",
   "upstream_commit": "3f09a6ff4360498895e622877af7a32212f75038",
   "manifest_provider_count": 66,
   "provider_files_scanned": 66,
@@ -312,7 +312,20 @@
         "zinkmovies"
       ]
     },
-    "repositories_changed": [],
+    "repositories_changed": [
+      {
+        "id": "nuvio_mobile",
+        "repository": "NuvioMedia/NuvioMobile",
+        "previous_commit": "ca6a1f1c10e21b6238bf552b2ef2a762b1099e76",
+        "current_commit": "e21694a9e3ae60aa7192f3d899908c7dddf0ebff"
+      },
+      {
+        "id": "nuvio_tv",
+        "repository": "NuvioMedia/NuvioTV",
+        "previous_commit": "3fddb1848eb821abe51a444f8d6f880947455d54",
+        "current_commit": "b1033f1ab6055b042081c66c7761e8a28e94fe30"
+      }
+    ],
     "hostnames_added": [],
     "hostnames_removed": []
   },

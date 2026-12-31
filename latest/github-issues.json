@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30T19:42:59.145135+00:00",
+  "generated_at": "2026-12-31T06:47:46.439630+00:00",
   "repositories": [
     {
       "repository": "NuvioPlugin/All-in-One-Nuvio",
-      "fetched_at": "2026-12-30T19:42:59.145135+00:00",
+      "fetched_at": "2026-12-31T06:47:46.439630+00:00",
       "open_issues": [
         {
           "number": 59,
@@ -289,8 +289,40 @@
     },
     {
       "repository": "NuvioMedia/NuvioMobile",
-      "fetched_at": "2026-12-30T19:42:59.145135+00:00",
+      "fetched_at": "2026-12-31T06:47:46.439630+00:00",
       "open_issues": [
+        {
+          "number": 3270,
+          "title": "[Feature]: Global Anime Release Schedule view inside the Calendar section",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3270",
+          "state": "open",
+          "updated_at": "2026-12-31T03:46:01Z",
+          "created_at": "2026-12-31T03:46:01Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 3269,
+          "title": "[Feature]: Use the existing split player on Android foldables in tabletop mode",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3269",
+          "state": "open",
+          "updated_at": "2026-12-31T01:57:38Z",
+          "created_at": "2026-12-31T01:57:38Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 3267,
+          "title": "[Bug]: Forced subtitles are not detected on iOS or when named \"FRC\"",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3267",
+          "state": "open",
+          "updated_at": "2026-12-31T00:33:07Z",
+          "created_at": "2026-12-31T00:33:05Z",
+          "comments": 0,
+          "labels": []
+        },
         {
           "number": 2282,
           "title": "[Feature]: Player location, i think?",
@@ -466,42 +498,92 @@
           "labels": [
             "bug"
           ]
-        },
-        {
-          "number": 3248,
-          "title": "Preserve add-on metadata when TMDB enrichment fails",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3248",
-          "state": "open",
-          "updated_at": "2026-12-29T10:27:23Z",
-          "created_at": "2026-12-29T10:27:23Z",
-          "comments": 0,
-          "labels": []
-        },
-        {
-          "number": 3246,
-          "title": "[Bug]: Can't scroll the home catalog rows horizontally on Android tablet by using mouse",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3246",
-          "state": "open",
-          "updated_at": "2026-12-29T10:19:33Z",
-          "created_at": "2026-12-29T10:19:14Z",
-          "comments": 0,
-          "labels": [
-            "bug"
-          ]
         }
       ]
     },
     {
       "repository": "NuvioMedia/NuvioTV",
-      "fetched_at": "2026-12-30T19:42:59.145135+00:00",
+      "fetched_at": "2026-12-31T06:47:46.439630+00:00",
       "open_issues": [
         {
-          "number": 5541,
-          "title": "[Bug]: TV can overwrite saved profile settings before downloading them",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5541",
+          "number": 681,
+          "title": "[Feature]: Focused poster trailer volume",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/681",
           "state": "open",
-          "updated_at": "2026-12-30T19:41:39Z",
-          "created_at": "2026-12-30T19:41:39Z",
+          "updated_at": "2026-12-31T06:43:50Z",
+          "created_at": "2026-03-07T23:19:30Z",
+          "comments": 6,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 5264,
+          "title": "[Feature]: \"Sync subtitles to audio\" for built-in subtitles",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5264",
+          "state": "open",
+          "updated_at": "2026-12-31T03:46:35Z",
+          "created_at": "2026-12-16T07:18:16Z",
+          "comments": 1,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 5550,
+          "title": "[Bug]: Seasons missing from multiple shows",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5550",
+          "state": "open",
+          "updated_at": "2026-12-31T01:48:30Z",
+          "created_at": "2026-12-31T01:48:30Z",
+          "comments": 0,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 5549,
+          "title": "[Bug]: Episode left during the credits stays unwatched on Simkl when the IntroDB marker is late",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5549",
+          "state": "open",
+          "updated_at": "2026-12-31T01:46:06Z",
+          "created_at": "2026-12-31T01:46:06Z",
+          "comments": 0,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 4210,
+          "title": "[Feature]: \"History\" item in the menu",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/4210",
+          "state": "open",
+          "updated_at": "2026-12-31T01:34:29Z",
+          "created_at": "2026-10-22T19:28:34Z",
+          "comments": 1,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 197,
+          "title": "[FEATURE] - Advanced Auto Play Feature",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/197",
+          "state": "open",
+          "updated_at": "2026-12-31T01:17:34Z",
+          "created_at": "2026-02-20T14:11:45Z",
+          "comments": 8,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 5546,
+          "title": "[Bug]: Forced subtitles named \"FRC\" are not selected automatically",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5546",
+          "state": "open",
+          "updated_at": "2026-12-31T00:33:13Z",
+          "created_at": "2026-12-31T00:33:09Z",
           "comments": 0,
           "labels": []
         },
@@ -510,9 +592,21 @@
           "title": "[Bug]: 4K H.265 playback stuck when switching between Nuvio and Stremio (Formuler Z11 Pro Max)",
           "url": "https://github.com/NuvioMedia/NuvioTV/issues/5403",
           "state": "open",
-          "updated_at": "2026-12-30T16:31:48Z",
+          "updated_at": "2026-12-30T22:50:28Z",
           "created_at": "2026-12-21T21:15:34Z",
-          "comments": 18,
+          "comments": 19,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 5543,
+          "title": "[Bug]: Player overlay ignores tmdb_use_episodes=false and shows wrong TMDB episode title/description",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5543",
+          "state": "open",
+          "updated_at": "2026-12-30T22:13:15Z",
+          "created_at": "2026-12-30T22:13:15Z",
+          "comments": 0,
           "labels": [
             "bug"
           ]
@@ -600,104 +694,12 @@
           "labels": [
             "bug"
           ]
-        },
-        {
-          "number": 5531,
-          "title": "[Feature]: Support api.tmdb.org fallback (or configurable TMDB base URL)",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5531",
-          "state": "open",
-          "updated_at": "2026-12-30T10:10:34Z",
-          "created_at": "2026-12-30T10:10:34Z",
-          "comments": 0,
-          "labels": []
-        },
-        {
-          "number": 5530,
-          "title": "[Bug]: TMDB trailer lookup ignores the TMDB Enrichment master switch",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5530",
-          "state": "open",
-          "updated_at": "2026-12-30T08:40:00Z",
-          "created_at": "2026-12-30T08:40:00Z",
-          "comments": 0,
-          "labels": []
-        },
-        {
-          "number": 5529,
-          "title": "[Bug]: Trailers NG trailer playback fails on Fire TV Stick 4K Max",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5529",
-          "state": "open",
-          "updated_at": "2026-12-30T07:25:02Z",
-          "created_at": "2026-12-30T07:21:06Z",
-          "comments": 0,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 5510,
-          "title": "Streams take ~14s to start on all my devices (Stremio takes 4s)",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5510",
-          "state": "open",
-          "updated_at": "2026-12-30T04:48:04Z",
-          "created_at": "2026-12-29T05:26:53Z",
-          "comments": 0,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 5528,
-          "title": "[Feature]: Let add-ons provide chapters for any stream (behaviorHints.chapters)",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5528",
-          "state": "open",
-          "updated_at": "2026-12-30T04:24:08Z",
-          "created_at": "2026-12-30T04:24:08Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 5527,
-          "title": "Black scenes look grey in some movies",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5527",
-          "state": "open",
-          "updated_at": "2026-12-30T02:17:24Z",
-          "created_at": "2026-12-30T02:17:24Z",
-          "comments": 0,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 5525,
-          "title": "[Feature]: Native Refract integration with two-way sync",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5525",
-          "state": "open",
-          "updated_at": "2026-12-30T00:19:21Z",
-          "created_at": "2026-12-29T22:10:19Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 1481,
-          "title": "[Feature]: Seek preview thumbnails on scrub",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/1481",
-          "state": "open",
-          "updated_at": "2026-12-29T22:51:55Z",
-          "created_at": "2026-04-21T16:18:35Z",
-          "comments": 8,
-          "labels": [
-            "enhancement"
-          ]
         }
       ]
     },
     {
       "repository": "michat88/nuvio-providers",
-      "fetched_at": "2026-12-30T19:42:59.145135+00:00",
+      "fetched_at": "2026-12-31T06:47:46.439630+00:00",
       "open_issues": []
     }
   ]

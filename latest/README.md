@@ -1,6 +1,6 @@
 # Latest automated research snapshot
 
-- Generated: 2026-12-30T19:42:59.145135+00:00
+- Generated: 2026-12-31T06:47:46.439630+00:00
 - Upstream commit: 3f09a6ff4360498895e622877af7a32212f75038
 - Providers scanned: 66/66
 - Literal hostnames: 116
