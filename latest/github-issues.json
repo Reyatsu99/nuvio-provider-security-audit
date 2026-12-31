@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T06:47:46.439630+00:00",
+  "generated_at": "2026-12-31T19:58:24.922549+00:00",
   "repositories": [
     {
       "repository": "NuvioPlugin/All-in-One-Nuvio",
-      "fetched_at": "2026-12-31T06:47:46.439630+00:00",
+      "fetched_at": "2026-12-31T19:58:24.922549+00:00",
       "open_issues": [
         {
           "number": 59,
@@ -289,8 +289,68 @@
     },
     {
       "repository": "NuvioMedia/NuvioMobile",
-      "fetched_at": "2026-12-31T06:47:46.439630+00:00",
+      "fetched_at": "2026-12-31T19:58:24.922549+00:00",
       "open_issues": [
+        {
+          "number": 3276,
+          "title": "[Feature]: OSD clock and battery percentage in overlay (inbuilt player)",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3276",
+          "state": "open",
+          "updated_at": "2026-12-31T19:58:13Z",
+          "created_at": "2026-12-31T19:58:13Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 3275,
+          "title": "[Feature]: Scroll to top when tapping the iOS status bar",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3275",
+          "state": "open",
+          "updated_at": "2026-12-31T18:42:42Z",
+          "created_at": "2026-12-31T18:42:42Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 3274,
+          "title": "[Bug]: Folder detail screen scroll/fling jank and hidden top catalogs under the cover image",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3274",
+          "state": "open",
+          "updated_at": "2026-12-31T18:17:36Z",
+          "created_at": "2026-12-31T18:17:36Z",
+          "comments": 0,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 3237,
+          "title": "[Feature]: Localize genre names in Discover dropdown menus, as already implemented in Nuvio TV",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3237",
+          "state": "open",
+          "updated_at": "2026-12-31T15:17:28Z",
+          "created_at": "2026-12-28T10:30:12Z",
+          "comments": 2,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 3271,
+          "title": "[Bug]: P2P torrent streams fail to launch in external players",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3271",
+          "state": "open",
+          "updated_at": "2026-12-31T13:41:14Z",
+          "created_at": "2026-12-31T13:41:14Z",
+          "comments": 0,
+          "labels": [
+            "bug"
+          ]
+        },
         {
           "number": 3270,
           "title": "[Feature]: Global Anime Release Schedule view inside the Calendar section",
@@ -438,81 +498,151 @@
           "labels": [
             "enhancement"
           ]
+        }
+      ]
+    },
+    {
+      "repository": "NuvioMedia/NuvioTV",
+      "fetched_at": "2026-12-31T19:58:24.922549+00:00",
+      "open_issues": [
+        {
+          "number": 5566,
+          "title": "[Feature]: reorder profiles / change which one is primary",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5566",
+          "state": "open",
+          "updated_at": "2026-12-31T18:32:27Z",
+          "created_at": "2026-12-31T18:32:27Z",
+          "comments": 0,
+          "labels": []
         },
         {
-          "number": 3251,
-          "title": "[Feature]: Split Continue Watching into TV Shows, Movies, and Anime rails (parity with NuvioDesktop#1031)",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3251",
+          "number": 5565,
+          "title": "[Feature]: Option to fit the subtitle background to each line",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5565",
           "state": "open",
-          "updated_at": "2026-12-29T21:05:58Z",
-          "created_at": "2026-12-29T21:05:58Z",
+          "updated_at": "2026-12-31T17:22:35Z",
+          "created_at": "2026-12-31T17:22:35Z",
           "comments": 0,
           "labels": [
             "enhancement"
           ]
         },
         {
-          "number": 3137,
-          "title": "[Bug]: Heating & battery drain issue",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3137",
+          "number": 5564,
+          "title": "[Feature]: Make focus visible on the selected row in the player's subtitle and audio menus",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5564",
           "state": "open",
-          "updated_at": "2026-12-29T18:24:01Z",
-          "created_at": "2026-12-23T18:53:59Z",
+          "updated_at": "2026-12-31T16:30:46Z",
+          "created_at": "2026-12-31T16:30:46Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 5563,
+          "title": "[Feature]: Artwork feature for Android TV ",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5563",
+          "state": "open",
+          "updated_at": "2026-12-31T16:23:55Z",
+          "created_at": "2026-12-31T16:20:58Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 5560,
+          "title": "[Bug]: TMDB trailer lookup ignores the TMDB Enrichment master switch",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5560",
+          "state": "open",
+          "updated_at": "2026-12-31T14:37:00Z",
+          "created_at": "2026-12-31T14:37:00Z",
+          "comments": 0,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 5559,
+          "title": "[Feature]: Add smaller Home poster size options below the current minimum",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5559",
+          "state": "open",
+          "updated_at": "2026-12-31T13:38:58Z",
+          "created_at": "2026-12-31T13:38:58Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 5558,
+          "title": "[Bug]: Italian translation shows “Aspetto” instead of “Layout” in Settings",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5558",
+          "state": "open",
+          "updated_at": "2026-12-31T13:13:10Z",
+          "created_at": "2026-12-31T12:53:23Z",
           "comments": 1,
           "labels": [
             "bug"
           ]
         },
         {
-          "number": 2753,
-          "title": "[Bug]: Rating provider logos look grainy at badge size (details page and episode cards)",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/2753",
+          "number": 2901,
+          "title": "[Feature]: Adjust scaling of Nuvio",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/2901",
           "state": "open",
-          "updated_at": "2026-12-29T17:49:52Z",
-          "created_at": "2026-11-23T08:25:19Z",
-          "comments": 2,
+          "updated_at": "2026-12-31T13:04:33Z",
+          "created_at": "2026-08-03T19:07:16Z",
+          "comments": 4,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 5557,
+          "title": "[Bug]: 'Start from the Beginning' functionality is broken. When menu item is pressed it just resumes from the latest resume point rather than Start from the beginning",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5557",
+          "state": "open",
+          "updated_at": "2026-12-31T12:52:57Z",
+          "created_at": "2026-12-31T12:52:57Z",
+          "comments": 0,
           "labels": [
             "bug"
           ]
         },
         {
-          "number": 1873,
-          "title": "[Feature]: Search & Filter Streams Option on Stream Selection Screen",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/1873",
+          "number": 5556,
+          "title": "[Feature]: Optional Blu-ray release date from TMDB on the movie details page",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5556",
           "state": "open",
-          "updated_at": "2026-12-29T13:16:35Z",
-          "created_at": "2026-09-03T20:54:28Z",
+          "updated_at": "2026-12-31T12:32:20Z",
+          "created_at": "2026-12-31T12:29:51Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 4724,
+          "title": "[Feature]: Deep link to open a specific profile (nuvio://profile/<n>)",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/4724",
+          "state": "open",
+          "updated_at": "2026-12-31T11:40:01Z",
+          "created_at": "2026-11-20T00:28:15Z",
           "comments": 1,
           "labels": [
             "enhancement"
           ]
         },
         {
-          "number": 3034,
-          "title": "[Bug] 4K DV Profile 7 Remux: Black screen with audio only in ExoPlayer (DV7 fallback enabled) & heavy stutter in libmpv (v1.1.0-beta.8)",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3034",
+          "number": 5553,
+          "title": "[Feature]: Support api.tmdb.org fallback (or configurable TMDB base URL)",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5553",
           "state": "open",
-          "updated_at": "2026-12-29T11:39:45Z",
-          "created_at": "2026-12-14T09:45:15Z",
-          "comments": 15,
-          "labels": [
-            "bug"
-          ]
-        }
-      ]
-    },
-    {
-      "repository": "NuvioMedia/NuvioTV",
-      "fetched_at": "2026-12-31T06:47:46.439630+00:00",
-      "open_issues": [
-        {
-          "number": 681,
-          "title": "[Feature]: Focused poster trailer volume",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/681",
-          "state": "open",
-          "updated_at": "2026-12-31T06:43:50Z",
-          "created_at": "2026-03-07T23:19:30Z",
-          "comments": 6,
+          "updated_at": "2026-12-31T10:12:40Z",
+          "created_at": "2026-12-31T10:12:40Z",
+          "comments": 0,
           "labels": [
             "enhancement"
           ]
@@ -522,9 +652,21 @@
           "title": "[Feature]: \"Sync subtitles to audio\" for built-in subtitles",
           "url": "https://github.com/NuvioMedia/NuvioTV/issues/5264",
           "state": "open",
-          "updated_at": "2026-12-31T03:46:35Z",
+          "updated_at": "2026-12-31T08:56:14Z",
           "created_at": "2026-12-16T07:18:16Z",
-          "comments": 1,
+          "comments": 2,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 681,
+          "title": "[Feature]: Focused poster trailer volume",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/681",
+          "state": "open",
+          "updated_at": "2026-12-31T06:43:50Z",
+          "created_at": "2026-03-07T23:19:30Z",
+          "comments": 6,
           "labels": [
             "enhancement"
           ]
@@ -598,108 +740,12 @@
           "labels": [
             "bug"
           ]
-        },
-        {
-          "number": 5543,
-          "title": "[Bug]: Player overlay ignores tmdb_use_episodes=false and shows wrong TMDB episode title/description",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5543",
-          "state": "open",
-          "updated_at": "2026-12-30T22:13:15Z",
-          "created_at": "2026-12-30T22:13:15Z",
-          "comments": 0,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 4784,
-          "title": "[Feature]: Match streams to connection",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/4784",
-          "state": "open",
-          "updated_at": "2026-12-30T16:31:46Z",
-          "created_at": "2026-11-23T08:15:47Z",
-          "comments": 3,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 5539,
-          "title": "[Feature]: Improve Detail Page > Background Mode",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5539",
-          "state": "open",
-          "updated_at": "2026-12-30T16:16:53Z",
-          "created_at": "2026-12-30T16:16:53Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 2399,
-          "title": "[Feature]: Actor names in hero section",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/2399",
-          "state": "open",
-          "updated_at": "2026-12-30T15:21:07Z",
-          "created_at": "2026-06-20T18:05:36Z",
-          "comments": 1,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 5521,
-          "title": "[Bug]: AFR stays at 60 Hz on slow P2P/torrent streams when the preflight probe times out",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5521",
-          "state": "open",
-          "updated_at": "2026-12-30T15:19:26Z",
-          "created_at": "2026-12-29T19:44:56Z",
-          "comments": 1,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 3287,
-          "title": "[Feature]: Auto surround-format handling (per-format passthrough/decode from chain capability) with manual per-format override",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/3287",
-          "state": "open",
-          "updated_at": "2026-12-30T15:00:34Z",
-          "created_at": "2026-08-30T08:36:21Z",
-          "comments": 10,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 5534,
-          "title": "[Feature]: Filter Library and Trakt Watchlist by addon availability",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5534",
-          "state": "open",
-          "updated_at": "2026-12-30T12:57:15Z",
-          "created_at": "2026-12-30T12:57:15Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 5532,
-          "title": "[Bug]: PGS subtitles are incorrect compared to other apps",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5532",
-          "state": "open",
-          "updated_at": "2026-12-30T11:54:43Z",
-          "created_at": "2026-12-30T11:46:16Z",
-          "comments": 0,
-          "labels": [
-            "bug"
-          ]
         }
       ]
     },
     {
       "repository": "michat88/nuvio-providers",
-      "fetched_at": "2026-12-31T06:47:46.439630+00:00",
+      "fetched_at": "2026-12-31T19:58:24.922549+00:00",
       "open_issues": []
     }
   ]
