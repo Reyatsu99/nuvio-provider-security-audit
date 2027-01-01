@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-01T07:13:15.855813+00:00",
+  "generated_at": "2027-01-01T20:00:41.153260+00:00",
   "repositories": [
     {
       "repository": "NuvioPlugin/All-in-One-Nuvio",
-      "fetched_at": "2027-01-01T07:13:15.855813+00:00",
+      "fetched_at": "2027-01-01T20:00:41.153260+00:00",
       "open_issues": [
         {
           "number": 59,
@@ -289,8 +289,90 @@
     },
     {
       "repository": "NuvioMedia/NuvioMobile",
-      "fetched_at": "2027-01-01T07:13:15.855813+00:00",
+      "fetched_at": "2027-01-01T20:00:41.153260+00:00",
       "open_issues": [
+        {
+          "number": 1574,
+          "title": "[Feature]: AltStore PAL support",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/1574",
+          "state": "open",
+          "updated_at": "2027-01-01T20:00:37Z",
+          "created_at": "2026-07-18T15:56:07Z",
+          "comments": 17,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 3290,
+          "title": "[Bug]: Leaving a paused player overwrites newer progress from another device",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3290",
+          "state": "open",
+          "updated_at": "2027-01-01T17:07:03Z",
+          "created_at": "2027-01-01T17:07:03Z",
+          "comments": 0,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 3288,
+          "title": "Profile avatar images can load late on initial profile selection (Nuvio Mobile)",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3288",
+          "state": "open",
+          "updated_at": "2027-01-01T16:23:15Z",
+          "created_at": "2027-01-01T16:17:32Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 3287,
+          "title": "Bug in hero trailer section in details page of Mobile app",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3287",
+          "state": "open",
+          "updated_at": "2027-01-01T13:43:42Z",
+          "created_at": "2027-01-01T13:43:42Z",
+          "comments": 0,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 3286,
+          "title": "[Bug] Liquid Glass is inconsistent on iPadOS26+ [repost of #2048]",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3286",
+          "state": "open",
+          "updated_at": "2027-01-01T10:35:18Z",
+          "created_at": "2027-01-01T10:35:18Z",
+          "comments": 0,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 3118,
+          "title": "[Feature]: Add Bingers integration",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3118",
+          "state": "open",
+          "updated_at": "2027-01-01T09:51:08Z",
+          "created_at": "2026-12-22T14:56:58Z",
+          "comments": 1,
+          "labels": [
+            "enhancement"
+          ]
+        },
+        {
+          "number": 3285,
+          "title": "[Bug]: Video frame freezes during playback while timer keeps moving",
+          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3285",
+          "state": "open",
+          "updated_at": "2027-01-01T08:28:51Z",
+          "created_at": "2027-01-01T08:28:51Z",
+          "comments": 0,
+          "labels": [
+            "bug"
+          ]
+        },
         {
           "number": 3282,
           "title": "[Bug]: Missing space before the age on the person page",
@@ -396,115 +478,109 @@
           "created_at": "2026-12-31T01:57:38Z",
           "comments": 0,
           "labels": []
-        },
-        {
-          "number": 3267,
-          "title": "[Bug]: Forced subtitles are not detected on iOS or when named \"FRC\"",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3267",
-          "state": "open",
-          "updated_at": "2026-12-31T00:33:07Z",
-          "created_at": "2026-12-31T00:33:05Z",
-          "comments": 0,
-          "labels": []
-        },
-        {
-          "number": 2282,
-          "title": "[Feature]: Player location, i think?",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/2282",
-          "state": "open",
-          "updated_at": "2026-12-30T19:24:19Z",
-          "created_at": "2026-10-16T13:13:37Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 3266,
-          "title": "[Feature]: Support Portrait Video Player Layout (Player at Top of Screen)",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3266",
-          "state": "open",
-          "updated_at": "2026-12-30T19:21:04Z",
-          "created_at": "2026-12-30T19:21:04Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 3265,
-          "title": "[Feature]: Toggle to hide/unhide discover section in search tab.",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3265",
-          "state": "open",
-          "updated_at": "2026-12-30T18:31:17Z",
-          "created_at": "2026-12-30T18:29:49Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 3262,
-          "title": "[Feature]: Per-profile addon / stream source order when using primary addons",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3262",
-          "state": "open",
-          "updated_at": "2026-12-30T14:29:40Z",
-          "created_at": "2026-12-30T14:29:40Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 3261,
-          "title": "[Feature]: Support api.tmdb.org fallback (or configurable TMDB base URL)",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3261",
-          "state": "open",
-          "updated_at": "2026-12-30T10:10:34Z",
-          "created_at": "2026-12-30T10:10:34Z",
-          "comments": 0,
-          "labels": []
-        },
-        {
-          "number": 3260,
-          "title": "[Feature]: Show cinema release dates for library movies in Calendar",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3260",
-          "state": "open",
-          "updated_at": "2026-12-30T08:28:06Z",
-          "created_at": "2026-12-30T08:28:06Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 3259,
-          "title": "[Feature]: Add a dynamic “Your team” home row for SportsHub",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3259",
-          "state": "open",
-          "updated_at": "2026-12-30T08:10:50Z",
-          "created_at": "2026-12-30T08:09:51Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 3258,
-          "title": "[Bug]: iOS shows Hijri release dates instead of Gregorian dates",
-          "url": "https://github.com/NuvioMedia/NuvioMobile/issues/3258",
-          "state": "open",
-          "updated_at": "2026-12-30T07:58:25Z",
-          "created_at": "2026-12-30T07:58:25Z",
-          "comments": 0,
-          "labels": []
         }
       ]
     },
     {
       "repository": "NuvioMedia/NuvioTV",
-      "fetched_at": "2027-01-01T07:13:15.855813+00:00",
+      "fetched_at": "2027-01-01T20:00:41.153260+00:00",
       "open_issues": [
+        {
+          "number": 5579,
+          "title": "[Feature]: Trailer previews: also look up TMDB trailers in the title's original language (Tamil/Malayalam/etc. often have none under en-US)",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5579",
+          "state": "open",
+          "updated_at": "2027-01-01T17:42:11Z",
+          "created_at": "2027-01-01T17:42:11Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 5578,
+          "title": "[Feature]: Send personal ratings from Details to Jellyfin",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5578",
+          "state": "open",
+          "updated_at": "2027-01-01T16:25:00Z",
+          "created_at": "2027-01-01T16:25:00Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 5577,
+          "title": "[Feature]: Option to hide the media server name from Home row titles",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5577",
+          "state": "open",
+          "updated_at": "2027-01-01T16:24:59Z",
+          "created_at": "2027-01-01T16:24:59Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 5576,
+          "title": "Profile avatar images can load late on initial profile selection (NuvioTV)",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5576",
+          "state": "open",
+          "updated_at": "2027-01-01T16:23:14Z",
+          "created_at": "2027-01-01T16:17:31Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 5575,
+          "title": "[Bug]: focus issue in details screen for movies",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5575",
+          "state": "open",
+          "updated_at": "2027-01-01T14:41:44Z",
+          "created_at": "2027-01-01T14:41:44Z",
+          "comments": 0,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 5574,
+          "title": "[Feature]: Continue on phone - pick up what the TV is playing over local Wi-Fi",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5574",
+          "state": "open",
+          "updated_at": "2027-01-01T13:03:51Z",
+          "created_at": "2027-01-01T13:03:51Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 5573,
+          "title": "[Bug]: Home rows from TMDB addon show \"No Content\" on TV (Formuler Z11 Pro Max) but load fine on phone",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5573",
+          "state": "open",
+          "updated_at": "2027-01-01T11:15:17Z",
+          "created_at": "2027-01-01T10:57:54Z",
+          "comments": 1,
+          "labels": [
+            "bug"
+          ]
+        },
+        {
+          "number": 5572,
+          "title": "[Bug]: Handshake failed on Android 7.0 TV with Cloudflare/GTS Root R4 chains (network_security_config missing GTS roots)",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5572",
+          "state": "open",
+          "updated_at": "2027-01-01T09:43:50Z",
+          "created_at": "2027-01-01T09:43:50Z",
+          "comments": 0,
+          "labels": []
+        },
+        {
+          "number": 5571,
+          "title": "[Feature]: reorder profiles / change which one is primary",
+          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5571",
+          "state": "open",
+          "updated_at": "2027-01-01T08:56:17Z",
+          "created_at": "2027-01-01T08:56:17Z",
+          "comments": 0,
+          "labels": [
+            "enhancement"
+          ]
+        },
         {
           "number": 5570,
           "title": "[Feature]:  Modern View Home Page Detail Hero Include Language",
@@ -636,84 +712,12 @@
           "labels": [
             "enhancement"
           ]
-        },
-        {
-          "number": 4724,
-          "title": "[Feature]: Deep link to open a specific profile (nuvio://profile/<n>)",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/4724",
-          "state": "open",
-          "updated_at": "2026-12-31T11:40:01Z",
-          "created_at": "2026-11-20T00:28:15Z",
-          "comments": 1,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 5553,
-          "title": "[Feature]: Support api.tmdb.org fallback (or configurable TMDB base URL)",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5553",
-          "state": "open",
-          "updated_at": "2026-12-31T10:12:40Z",
-          "created_at": "2026-12-31T10:12:40Z",
-          "comments": 0,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 5264,
-          "title": "[Feature]: \"Sync subtitles to audio\" for built-in subtitles",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5264",
-          "state": "open",
-          "updated_at": "2026-12-31T08:56:14Z",
-          "created_at": "2026-12-16T07:18:16Z",
-          "comments": 2,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 681,
-          "title": "[Feature]: Focused poster trailer volume",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/681",
-          "state": "open",
-          "updated_at": "2026-12-31T06:43:50Z",
-          "created_at": "2026-03-07T23:19:30Z",
-          "comments": 6,
-          "labels": [
-            "enhancement"
-          ]
-        },
-        {
-          "number": 5550,
-          "title": "[Bug]: Seasons missing from multiple shows",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5550",
-          "state": "open",
-          "updated_at": "2026-12-31T01:48:30Z",
-          "created_at": "2026-12-31T01:48:30Z",
-          "comments": 0,
-          "labels": [
-            "bug"
-          ]
-        },
-        {
-          "number": 5549,
-          "title": "[Bug]: Episode left during the credits stays unwatched on Simkl when the IntroDB marker is late",
-          "url": "https://github.com/NuvioMedia/NuvioTV/issues/5549",
-          "state": "open",
-          "updated_at": "2026-12-31T01:46:06Z",
-          "created_at": "2026-12-31T01:46:06Z",
-          "comments": 0,
-          "labels": [
-            "bug"
-          ]
         }
       ]
     },
     {
       "repository": "michat88/nuvio-providers",
-      "fetched_at": "2027-01-01T07:13:15.855813+00:00",
+      "fetched_at": "2027-01-01T20:00:41.153260+00:00",
       "open_issues": []
     }
   ]
